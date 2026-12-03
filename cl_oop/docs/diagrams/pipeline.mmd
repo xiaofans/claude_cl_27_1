@@ -1,0 +1,22 @@
+flowchart LR
+  RB(["RawBar<br/>原始K线"]) -->|"Step 1 包含处理<br/>L62 L65"| MB(["MergedBar<br/>合并K线"])
+  MB -->|"Step 2 分型<br/>L62 L77"| FX(["Fractal<br/>顶 / 底分型"])
+  FX -->|"Step 3 笔<br/>L62 L77 · 2007-09-18 · L91"| ST(["Stroke<br/>笔 + L91 笔状态"])
+  ST -->|"Step 4 线段<br/>特征序列 L67 L71 L77 L78"| SG(["Segment<br/>线段 + 确认程度"])
+  SG -->|"Step 5 中枢<br/>L18 L20 L61"| PV(["Pivot<br/>中枢 ZG ZD GG DD<br/>第三类买卖点 + 确认程度"])
+  PV -->|"Step 6 走势类型<br/>标准分解 L17 L18 L20 L29 L43 L99"| TT(["TrendType · PivotGroup<br/>盘整 / 上涨 / 下跌 · 中枢组（扩张）<br/>+ 确认程度"])
+  RB -->|"MACD(12,26,9)<br/>L25 L50"| MC(["MACD<br/>DIF DEA 柱 · 一段的力度"])
+  PV -->|"专题 1 · L25 第7段"| TP(["TrendRun · Signal<br/>两个中枢的趋势<br/>二买 三买 · c 段背驰"])
+  MC --> TP
+  TT -->|"Step 7 背驰<br/>L24 L27 L33 L37 L61"| DV(["DivergenceRecord · Comparison<br/>中枢的一次离开：c 对 b<br/>趋势背驰 / 盘整背驰 · 区间套<br/>当下状态 + 结局"])
+  PV --> DV
+  MC --> DV
+  DV -->|"Step 8 买卖点<br/>L17 L21 L53 L101"| BS(["BSPoint<br/>一 二 三类买卖点 + 盘整背驰点<br/>点位 · 出现 · 成立 · 确认<br/>失效 / 撤销 · 结局"])
+  PV -->|"第三类：L20 第9段"| BS
+  TT -.->|"单图递归（可选）L35"| TT
+  ST -->|"Step 9 多周期联立<br/>L91 第12–20段 · L102 第11段"| ML(["StateMatrix · PairDiag<br/>各周期的笔状态矩阵<br/>相邻两级的组合（等级、阶段）"])
+  DV -->|"Step 9 区间套<br/>L27 第4–5段 · L61"| CN(["CrossNest · ChainNode<br/>跨周期区间套：c → c′ → c″<br/>→ 最小周期的线段层、笔层"])
+  BS -->|"L35 第13段 · L17 第15段 · L44"| CN
+  classDef done fill:#eaf1fb,stroke:#2a78d6,stroke-width:2px;
+  classDef todo fill:#fcfcfb,stroke:#a9a7a0,stroke-dasharray:5 4,color:#52514e;
+  class RB,MB,FX,ST,SG,PV,MC,TP,TT,DV,BS,ML,CN done;

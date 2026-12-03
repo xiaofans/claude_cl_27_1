@@ -1,0 +1,8 @@
+{"theme": "base",
+ "themeVariables": {"fontFamily": "Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif", "fontSize": "14px",
+   "primaryColor": "#f4f4f0", "primaryBorderColor": "#52514e", "primaryTextColor": "#0b0b0b",
+   "secondaryColor": "#eaf1fb", "secondaryBorderColor": "#2a78d6", "tertiaryColor": "#fcfcfb",
+   "lineColor": "#6f6d68", "textColor": "#0b0b0b", "noteBkgColor": "#fff8e6", "noteBorderColor": "#c9a227",
+   "clusterBkg": "#fafaf7", "clusterBorder": "#c3c2b7", "edgeLabelBackground": "#fcfcfb"},
+ "flowchart": {"curve": "basis", "padding": 12, "htmlLabels": true},
+ "class": {"hideEmptyMembersBox": true}}

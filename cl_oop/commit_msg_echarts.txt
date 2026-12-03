@@ -1,0 +1,18 @@
+多级别K线图服务（仿 ESChartService4）
+
+把 Step 9 的级别递归画成和 ESChartService4 一样的图：一张 1 分钟K线上叠各级别的走势
+（线段、1分钟走势、5分钟走势、30分钟走势、日线走势，颜色同 ESChartService4 的五层线段），
+目标级别的中枢框（含次级别、次次级别）和买卖点，MA5、成交量、MACD（可换成目标级别周期的）。
+
+- chanlun_oop/viz/echarts_model.py：从 RecursiveAnalyzer 整理页面数据（紧凑编码，192000 根约 3.7MB）
+- chanlun_oop/viz/templates/echarts_page.html、echarts_page.py：ECharts 页面，切换目标级别、MACD 周期、
+  买卖点、笔不重算
+- chanlun_oop/viz/echarts_server.py、examples/echarts_server.py、run_echarts_server.bat：标准库服务，
+  URL 参数同 server4（/cl?code=&date=&freq=&target=&current=），端口 5004；本地长数据 / 本地数据 / tushare
+- tests/test_echarts_service.py：12 项
+- docs/viz_多级别K线图服务.md、README
+
+ESChartService4.py、server4.py、es_chart_fast.py 没有改动。
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_0179MbzeMJLdiygPVmhMgx5f

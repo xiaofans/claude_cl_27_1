@@ -1,0 +1,131 @@
+2021-05-14 15:30:00 - INFO  - ##############################################################
+
+2021-05-14 15:30:00 - INFO  -  策略思路，缠论日线三买，成交量，macd，深度学习，BERT-pretrained model + few shot meta-learning with texts data,其他， https://github.com/tomcat123a/-chanlun。
+
+2021-05-14 15:30:00 - INFO  - 一天结束
+
+2021-05-14 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621019696, 'order_id': 1621019696, 'time': datetime.datetime(2021, 5, 14, 9, 31), 'amount': 1700, 'price': 9.65})
+
+2021-05-14 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621019695, 'order_id': 1621019695, 'time': datetime.datetime(2021, 5, 14, 9, 31), 'amount': 100, 'price': 128.16})
+
+2021-05-14 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621019694, 'order_id': 1621019694, 'time': datetime.datetime(2021, 5, 14, 9, 31), 'amount': 1500, 'price': 11.1})
+
+2021-05-14 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621019693, 'order_id': 1621019693, 'time': datetime.datetime(2021, 5, 14, 9, 31), 'amount': 2500, 'price': 6.54})
+
+2021-05-14 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621019692, 'order_id': 1621019692, 'time': datetime.datetime(2021, 5, 14, 9, 31), 'amount': 700, 'price': 18.29})
+
+2021-05-14 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621019691, 'order_id': 1621019691, 'time': datetime.datetime(2021, 5, 14, 9, 31), 'amount': 1900, 'price': 6.24})
+
+2021-05-14 15:30:00 - INFO  - --------------盘后--------------
+
+2021-05-14 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621019696 security=603126.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 1700)
+
+2021-05-14 09:31:00 - INFO  - order StockOrder(entrust_id=1621019696 security=603126.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 1700) trade price: 9.65, amount:1700, commission: 8.2025
+
+2021-05-14 09:31:00 - INFO  - 下单检查标的数量：StockOrder(entrust_id=1621019696 security=603126.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 1700)
+
+2021-05-14 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621019696 security=603126.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - 开仓数量必须是100的整数倍，调整为 1700: Order(security=603126.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long margin=False entrust_time=None)
+
+2021-05-14 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621019695 security=603185.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 100)
+
+2021-05-14 09:31:00 - INFO  - order StockOrder(entrust_id=1621019695 security=603185.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 100) trade price: 128.16, amount:100, commission: 6.408
+
+2021-05-14 09:31:00 - INFO  - 下单检查标的数量：StockOrder(entrust_id=1621019695 security=603185.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 100)
+
+2021-05-14 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621019695 security=603185.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - 开仓数量必须是100的整数倍，调整为 100: Order(security=603185.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long margin=False entrust_time=None)
+
+2021-05-14 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621019694 security=600707.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 1500)
+
+2021-05-14 09:31:00 - INFO  - order StockOrder(entrust_id=1621019694 security=600707.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 1500) trade price: 11.1, amount:1500, commission: 8.325
+
+2021-05-14 09:31:00 - INFO  - 下单检查标的数量：StockOrder(entrust_id=1621019694 security=600707.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 1500)
+
+2021-05-14 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621019694 security=600707.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - 开仓数量必须是100的整数倍，调整为 1500: Order(security=600707.XSHG mode=OrderValue: _value=16984.04715000002 style=MarketOrderStyle: _limit_price=0.0 side=long margin=False entrust_time=None)
+
+2021-05-14 09:31:00 - INFO  - 600325.XSHG
+
+2021-05-14 09:31:00 - INFO  - 601288.XSHG
+
+2021-05-14 09:31:00 - INFO  - 600351.XSHG
+
+2021-05-14 09:31:00 - INFO  - 000539.XSHE
+
+2021-05-14 09:31:00 - INFO  - 600396.XSHG
+
+2021-05-14 09:31:00 - INFO  - 603389.XSHG
+
+2021-05-14 09:31:00 - INFO  - 002603.XSHE
+
+2021-05-14 09:31:00 - INFO  - 600320.XSHG
+
+2021-05-14 09:31:00 - INFO  - 601890.XSHG
+
+2021-05-14 09:31:00 - INFO  - 601766.XSHG
+
+2021-05-14 09:31:00 - INFO  - 600343.XSHG
+
+2021-05-14 09:31:00 - INFO  - 603669.XSHG
+
+2021-05-14 09:31:00 - INFO  - 600650.XSHG
+
+2021-05-14 09:31:00 - INFO  - 002925.XSHE
+
+2021-05-14 09:31:00 - INFO  - 600458.XSHG
+
+2021-05-14 09:31:00 - INFO  - 601658.XSHG
+
+2021-05-14 09:31:00 - INFO  - 600573.XSHG
+
+2021-05-14 09:31:00 - INFO  - 300613.XSHE
+
+2021-05-14 09:31:00 - INFO  - 600358.XSHG
+
+2021-05-14 09:31:00 - INFO  - 601579.XSHG
+
+2021-05-14 09:31:00 - INFO  - 600163.XSHG
+
+2021-05-14 09:31:00 - INFO  - 000767.XSHE
+
+2021-05-14 09:31:00 - INFO  - 300529.XSHE
+
+2021-05-14 09:31:00 - INFO  - 600257.XSHG
+
+2021-05-14 09:31:00 - INFO  - 000626.XSHE
+
+2021-05-14 09:31:00 - INFO  - 000516.XSHE
+
+2021-05-14 09:31:00 - INFO  - 688202.XSHG
+
+2021-05-14 09:31:00 - INFO  - Candidate stocks include:
+
+2021-05-14 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621019693 security=600257.XSHG mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - order StockOrder(entrust_id=1621019693 security=600257.XSHG mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=) trade price: 6.54, amount:2500, commission: 24.525000000000002
+
+2021-05-14 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621019693 security=600257.XSHG mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621019692 security=002646.XSHE mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - order StockOrder(entrust_id=1621019692 security=002646.XSHE mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=) trade price: 18.29, amount:700, commission: 19.204500000000003
+
+2021-05-14 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621019692 security=002646.XSHE mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621019691 security=600744.XSHG mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - order StockOrder(entrust_id=1621019691 security=600744.XSHG mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=) trade price: 6.24, amount:1900, commission: 17.784
+
+2021-05-14 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621019691 security=600744.XSHG mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-14 09:31:00 error=)
+
+2021-05-14 09:31:00 - INFO  - --------------盘中--------------
+
+2021-05-14 09:00:00 - INFO  - 当前可用资金:468573.9280000006, 持有股票数量:5
+
+2021-05-14 09:00:00 - INFO  - 函数运行时间(before_market_open)：09:00:00
+
+2021-05-14 09:00:00 - INFO  - --------------盘前--------------

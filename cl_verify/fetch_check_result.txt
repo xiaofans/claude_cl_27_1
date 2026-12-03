@@ -1,0 +1,28 @@
+开始：2026-10-16 15:54:41  Python 3.9.2  C:\Users\zhuanxi\.conda\envs\czsc26\python.exe
+  numpy 1.23.1
+  pandas 1.5.3
+  pyecharts 1.9.0
+  simplejson 3.17.2
+  tushare 1.4.7
+
+==== python es4_fast_verify.py --fetch 001317.SZ 20 ====
+001317.SZ page=20：取到 160000 根（2024-01-12 09:54:00 ~ 2026-10-15 15:00:00），分 2 段，用时 3.7s
+    最新 96000 根与原版 page=12 完全一致：是；时间严格递增无重复：是；datetime 从 0 连续编号：是
+    接缝 20250224：20250224 这天分段结果 241 根，单独取 241 根，一致：是
+    接缝 20250224：20250225 这天分段结果 241 根，单独取 241 根，一致：是
+分段取数正确
+（用时 10.9s）
+
+==== python es4_fast_verify.py 001317.SZ ====
+001317.SZ  30000 根 -> 去包含后 16916 根，各级线段数 [324, 60, 13, 4]
+    原版   make_fenxing  26.35s  buy_sell   0.70s
+    加速版 make_fenxing   0.02s  buy_sell   0.09s
+    make_fenxing:一致  各级别结果:一致  写库参数:一致  控制台输出:一致
+全部一致
+（用时 27.7s）
+
+==== python es4_fast_verify.py --chart 001317.SZ ====
+001317.SZ target=30min  96000 根K线：计算 0.79s  画图 0.67s  生成页面 1.31s  合计 2.78s（不含 tushare 取数），页面 27.0 MB
+（用时 3.5s）
+
+全部结束：2026-10-16 15:55:25

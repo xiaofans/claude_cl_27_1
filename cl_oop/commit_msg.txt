@@ -1,0 +1,30 @@
+Step 9 改为级别递归；Step 10 回测、Step 11 同级别分解跑在递归出的级别上
+
+Step 9 级别递归（L63 第5段、L35 第4–6段、L33 第2段）
+- core/recursion.py：LevelMoveBuilder 把下一级的走势类型连成上一级的次级别走势（LevelMove），
+  9 段中枢按 3+3+3 拆开、分组点优先，尾部到反向极值；逐根与全量一致，确认后不变
+- recursive.py：RecursiveAnalyzer / RecLevel（接口同 ChanAnalyzer），1 分钟、5 分钟、30 分钟、日线……；
+  各级用 Step 5–8 的同一套组件，力度看对应周期的 MACD；区间套复用 live_chain
+- core/divergence.py、bsp.py、same_level.py：说明文字的单位名（线段 / 走势）
+- 回放页 Step 9 "级别递归"（viz/rec_player.py）；Step 11 用递归出的 5 分钟级别
+- 12 项测试；多周期联立保留为对照（tests/test_step09_multilevel.py、docs/step09_对照_多周期联立.md、
+  examples/stats_step09_multi.py）
+
+Step 10 回测（默认 route='recursive'，程式写成 B3@5分钟；route='multi' 为对照）
+- chanlun_oop/backtest：BacktestConfig（A 股规则与成本）、Broker（撮合、T+1、涨跌停、除权缺口复权）、
+  Strategy 接口、Backtester（第 k 根收盘下单、第 k+1 根开盘成交）、ChanProgram（B1/B2/B3/B3A/B3N/PB/NEST，
+  出场 E1–E4、E1N）、SameLevelProgram（L38 第8段）、BuyAndHold、统计量与交易表
+- 回放页 Step 10 标签页（viz/bt_player.py，递归级别按组画K线）、build_replay --bt
+- 29 项测试；26 只股票统计（递归与联立两份：docs/data/step10_*.csv、*_multi.csv）
+
+Step 11 同级别分解
+- core/same_level.py：中枢恰好三段不延伸、允许盘整+盘整（L38 第3、5段）；分段看不创新高、背驰 /
+  盘整背驰、回头、扩张；当下的结束暂定、被越过就推翻（L42 答疑16，不连锁）；可证明的确认
+- backtest：SameLevelProgram(unit='type')（L38@）、L39Program（L39@ / L39s@）；推翻时程式退回（RV、RV-）
+- 回放页 Step 11 标签页；17 项测试；26 只股票统计（docs/data/step11_*.csv）
+
+文档：docs/step09_级别递归与区间套.md（新）、step10_回测.md、step11_同级别分解.md；README、00、01、
+Step 3、5–8 的交叉引用、架构图与流程图更新。全部测试在 Python 3.13 / 3.8 通过。
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_0179MbzeMJLdiygPVmhMgx5f

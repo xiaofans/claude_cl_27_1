@@ -1,0 +1,14 @@
+div class="row">
+					<p>
+						<span>今开</span><span
+							class="{{formartColor(data.f46,data.f60)}}">{{formartData(data.f46,data.f59,3)}}</span>
+					</p>
+					<p>
+						<span>最高</span><span
+							class="{{formartColor(data.f44,data.f60)}}">{{formartData(data.f44,data.f59,3)}}</span>
+					</p>
+					<p>
+						<span>最低</span><span
+							class="{{formartColor(data.f45,data.f60)}}">{{formartData(data.f45,data.f59,3)}}</span>
+					</p>
+				</div>

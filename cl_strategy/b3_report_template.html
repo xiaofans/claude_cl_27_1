@@ -1,0 +1,465 @@
+<title>三买一买回测</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* 版式：单栏报告。顶部结论 → 净值/回撤/分年 → 规则 → 各组对照 → 逐笔交易（日线 + 30 分钟结构图）→ 局限 */
+:root {
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --ink: #18202b;
+  --muted: #5d6877;
+  --line: #d9dee5;
+  --accent: #2c4f86;
+  --accent-soft: #e3eaf5;
+  --up: #d23a3f;
+  --down: #148a5c;
+  --warn: #b7791f;
+  --l2: #2c4f86;
+  --l1: #8b5cf6;
+  --bseg: #b7791f;
+  --cseg: #d23a3f;
+  --pivot: rgba(44, 79, 134, .14);
+  --z3: rgba(183, 121, 31, .13);
+  --f-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --f-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --f-num: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f141c; --panel: #161d28; --ink: #e6ebf2; --muted: #98a3b3; --line: #2a3442;
+    --accent: #8fb0e6; --accent-soft: #1f2b3d; --up: #f0656a; --down: #3fbf86; --warn: #e0a84a;
+    --l2: #8fb0e6; --l1: #b79cff; --bseg: #e0a84a; --cseg: #f0656a;
+    --pivot: rgba(143, 176, 230, .16); --z3: rgba(224, 168, 74, .15);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f141c; --panel: #161d28; --ink: #e6ebf2; --muted: #98a3b3; --line: #2a3442;
+  --accent: #8fb0e6; --accent-soft: #1f2b3d; --up: #f0656a; --down: #3fbf86; --warn: #e0a84a;
+  --l2: #8fb0e6; --l1: #b79cff; --bseg: #e0a84a; --cseg: #f0656a;
+  --pivot: rgba(143, 176, 230, .16); --z3: rgba(224, 168, 74, .15);
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.65; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 36px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: .01em; }
+h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.25; }
+h2 { font-size: 22px; line-height: 1.35; }
+h3 { font-size: 16px; font-family: var(--f-body); font-weight: 700; }
+p { margin: 0; max-width: 72ch; }
+.muted { color: var(--muted); }
+.num { font-family: var(--f-num); font-variant-numeric: tabular-nums; }
+.up { color: var(--up); } .down { color: var(--down); }
+section { display: grid; gap: 14px; min-width: 0; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+header { display: grid; gap: 10px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; }
+.verdict { font-size: 16px; max-width: 80ch; }
+.notice { font-size: 13px; color: var(--warn); border: 1px solid var(--warn); border-radius: 6px; padding: 6px 10px; max-width: 80ch; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line);
+  border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.kpi { background: var(--panel); padding: 14px 16px; display: grid; gap: 2px; }
+.kpi .v { font-family: var(--f-num); font-size: 24px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.kpi .k { font-size: 12px; color: var(--muted); }
+.kpi .s { font-size: 12px; color: var(--muted); font-family: var(--f-num); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; min-width: 0; }
+.chart { width: 100%; height: 340px; }
+.chart.sm { height: 220px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.rule { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 8px; align-content: start; }
+.rule .tag { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: .06em; }
+.rule ol, .rule ul { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { padding: 8px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); }
+th { font-weight: 500; color: var(--muted); font-size: 12px; background: var(--panel); position: sticky; top: 0; }
+td.l, th.l { text-align: left; }
+tbody tr:last-child td { border-bottom: none; }
+tr.main td { background: var(--accent-soft); }
+#trades tbody tr { cursor: pointer; }
+#trades tbody tr:hover td { background: var(--accent-soft); }
+#trades tbody tr.sel td { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+#trades tbody tr:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; background: var(--accent-soft); color: var(--accent); }
+.pill.bad { background: transparent; color: var(--down); border: 1px solid var(--down); }
+.pill.good { background: transparent; color: var(--up); border: 1px solid var(--up); }
+.detail { display: grid; gap: 12px; }
+.detail .head { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); }
+.legend i { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; border-radius: 2px; }
+.legend i.box { height: 10px; }
+.chart.k { height: 380px; }
+.note { font-size: 13px; color: var(--muted); }
+.limits { display: grid; gap: 8px; padding-left: 20px; margin: 0; max-width: 80ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; min-width: 0; }
+.controls select { flex: 1 1 12rem; min-width: 0; width: 0; max-width: 32rem; }
+select { max-width: 100%; font: inherit; font-size: 13px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+.empty { padding: 24px; text-align: center; color: var(--muted); }
+.funnels { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.funnel { display: grid; gap: 10px; align-content: start; }
+.fstep { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: 13px; }
+.fstep .bar { grid-column: 1 / -1; height: 8px; border-radius: 4px; background: var(--accent-soft); overflow: hidden; }
+.fstep .bar i { display: block; height: 100%; background: var(--accent); border-radius: 4px; min-width: 2px; }
+.fstep .n { font-family: var(--f-num); font-variant-numeric: tabular-nums; font-weight: 500; }
+.fstep.last .bar i { background: var(--up); }
+@media (max-width: 560px) { .chart { height: 280px; } .chart.k { height: 320px; } .kpi .v { font-size: 20px; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">缠论 · 日线三买 + 次级别一买 · 区间套</div>
+    <h1 id="title">日线三买、次级别一买入场的回测</h1>
+    <div class="meta" id="meta"></div>
+    <p class="verdict" id="verdict"></p>
+    <p class="notice" id="notice" hidden></p>
+  </header>
+
+  <section>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section>
+    <h2>三买、一买各出现了多少次</h2>
+    <p class="muted">样本里所有股票、整个回测期加总。同一个日线中枢、同一段回抽算一次三买；一买按满足入场条件的次数计。</p>
+    <div class="funnels">
+      <div class="panel funnel"><h3>按 YQQJT2026_8 的筛选信号</h3><div id="funnel-flag" class="funnel"></div></div>
+      <div class="panel funnel"><h3>回抽中直接找（不等引擎标三买）</h3><div id="funnel-early" class="funnel"></div></div>
+    </div>
+    <p class="note" id="funnel-note"></p>
+  </section>
+
+  <section>
+    <div class="controls"><h2 style="margin-right:auto">净值</h2>
+      <label for="cmp">对照组</label>
+      <select id="cmp"></select></div>
+    <div class="panel"><div id="eq" class="chart"></div></div>
+    <div class="grid2">
+      <div class="panel"><h3>回撤</h3><div id="dd" class="chart sm"></div></div>
+      <div class="panel"><h3>分年收益</h3><div id="yr" class="chart sm"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>规则</h2>
+    <div class="rules">
+      <div class="rule"><div class="tag">建仓前提 · 日线三买</div>
+        <p>筛选同 YQQJT2026_8：日线级别（L3）最后的信号是三买，从离开段起点往后，次级别（L2）恰好两个依次抬高的中枢。</p>
+        <ul>
+          <li>记下日线中枢 ZG、ZD 和离开段高点 H。</li>
+          <li>回抽的实际最低价（1 分钟最低价）和现价都要高于 ZG；一碰 ZG 就是中枢扩张，这个三买作废，不做。</li>
+          <li>回抽结束（L3 出现新的向上段）后不再找入场。</li>
+        </ul></div>
+      <div class="rule"><div class="tag">入场 · 回抽里的次级别一买</div>
+        <ol>
+          <li>L2 背驰：回抽里至少一个 L2 中枢。离开最后一个中枢 B 的走势 c 跌破 B 的 ZD、低于进入 B 的那段 b 的低点，且力度弱于 b（B 从回抽高点直接开始时，b 取 B 的第一段）。两个依次走低的中枢是趋势背驰，一个是盘整背驰。</li>
+          <li>L1 区间套：走到同一个低点的 L1 段，相对前一个 L1 下跌段也背驰（对照组 A1：L1 已从低点掉头也算）。</li>
+          <li>L0 转折：最新 1 分钟线段已从这个低点掉头向上（或 L1 已掉头）。</li>
+        </ol>
+        <p class="note">力度 = 涨跌幅 ÷ 经历的 1 分钟 K 线根数（对照组 M 用 30 分钟 MACD 柱面积）。低点用 1 分钟实际最低价。信号出现后下一根 1 分钟 K 线开盘买入。</p></div>
+      <div class="rule"><div class="tag">出场 · 三买买卖法</div>
+        <ul>
+          <li>一买失败：跌破背驰段（c）最低价 0.3%。</li>
+          <li>三买失败：没过 H 就出现次级别卖点——入场后新出现 L2 一卖、日线级别出现新的向下段，或入场后最近一段 L2 下跌段的低点被跌破。</li>
+          <li>上移背驰：过 H 后新出现 L2 一卖，或 L2、L1 同时向上背驰。</li>
+          <li>结构破坏：过 H 后，入场后最近一段 L2 下跌段的低点被跌破。</li>
+          <li>卖点：入场后新出现 L2 三卖，或日线一卖、三卖。</li>
+        </ul>
+        <p class="note" id="costnote"></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>各组对照</h2>
+    <p class="muted">每次只改一处。“三买”是满足筛选的不同三买（同一中枢、同一段回抽算一次），“信号”是满足入场条件的次数，“成交”是资金和持仓上限允许实际买入的笔数。</p>
+    <div class="tbl-wrap"><table id="combos"></table></div>
+  </section>
+
+  <section>
+    <div class="grid2">
+      <div><h2>出场原因</h2><div class="tbl-wrap" style="margin-top:14px"><table id="reasons"></table></div></div>
+      <div><h2>每笔收益分布</h2><div class="panel" style="margin-top:14px"><div id="hist" class="chart sm"></div></div></div>
+    </div>
+  </section>
+
+  <section id="trade-sec">
+    <h2>逐笔交易</h2>
+    <p class="muted">点一行看这笔交易：左边日线级别（三买结构），右边 30 分钟（回抽里的次级别一买）。图上的线段、中枢都是入场那一刻引擎给出的结果，没有用到之后的数据。</p>
+    <div class="controls" id="tset-wrap"><label for="tset">看哪一组的交易</label><select id="tset"></select></div>
+    <div class="tbl-wrap" style="max-height:360px; overflow:auto"><table id="trades"></table></div>
+    <div class="panel detail" id="detail"></div>
+  </section>
+
+  <section>
+    <h2>局限</h2>
+    <ul class="limits" id="limits"></ul>
+  </section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+<script>
+const D = /*__DATA__*/null;
+const $ = (s) => document.querySelector(s);
+const pct = (x, d = 1) => (x === null || x === undefined || isNaN(x)) ? '–' : (x * 100).toFixed(d) + '%';
+const sgn = (x) => x > 0 ? 'up' : (x < 0 ? 'down' : '');
+const num = (x, d = 2) => (x === null || x === undefined) ? '–' : Number(x).toFixed(d);
+const tok = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const charts = {};
+const main = D.combos.find(c => c.id === D.main);
+const ms = main.stats;
+
+function header() {
+  if (D.notice) { $('#notice').innerHTML = D.notice; $('#notice').hidden = false; }
+  $('#meta').innerHTML = [
+    `回测期 ${fmtD(D.period[0])} ~ ${fmtD(D.period[1])}`,
+    `沪深主板随机抽样 ${D.n_stocks} 只（不含创业板、科创板）`,
+    `逐时点重算缠论结构，每次只用当时之前的 28.8 万根 1 分钟线`,
+    `生成于 ${D.generated}`].map(s => `<span>${s}</span>`).join('');
+  const hs = D.bench['沪深300'];
+  const hsR = hs ? hs[hs.length - 1] - 1 : null;
+  const yrs = ms.years;
+  const hsC = hs ? Math.pow(hs[hs.length - 1], 1 / yrs) - 1 : null;
+  if (D.verdict_html) { $('#verdict').innerHTML = D.verdict_html; }
+  else $('#verdict').innerHTML = ms.n_trades === 0
+    ? '主策略在回测期内没有成交，见下方对照组。'
+    : `主策略年化 <b class="num ${sgn(ms.cagr)}">${pct(ms.cagr)}</b>，同期沪深300 年化 <span class="num ${sgn(hsC)}">${pct(hsC)}</span>。`
+      + ` ${ms.n_trades} 笔交易，胜率 ${pct(ms.win_rate)}，平均持仓 ${num(ms.exposure * 10, 1)} 只（上限 10 只）。`
+      + (ms.n_trades < 30 ? ' 笔数少，年化数字的偶然性很大。' : '');
+  $('#costnote').textContent = `成本：买入 ${pct(D.params.cost_buy, 3)}、卖出 ${pct(D.params.cost_sell, 3)}（佣金、印花税、滑点）。T+1，跌停开盘顺延。100 万本金，最多 ${D.params.max_pos} 只，每只按净值 1/${D.params.max_pos} 买入。`;
+}
+function fmtD(s) { return s.slice(0, 4) + '-' + s.slice(4, 6) + '-' + s.slice(6, 8); }
+
+function kpis() {
+  const items = [
+    ['年化收益', pct(ms.cagr), sgn(ms.cagr), `总收益 ${pct(ms.total_return)}`],
+    ['最大回撤', pct(ms.max_dd), 'down', `卡玛 ${num(ms.calmar)}`],
+    ['夏普', num(ms.sharpe), '', `${num(ms.years, 1)} 年`],
+    ['成交笔数', ms.n_trades, '', `信号 ${ms.n_signals} · 三买 ${ms.n_setups}`],
+    ['胜率', pct(ms.win_rate), '', `盈亏比 ${num(ms.profit_factor)}`],
+    ['平均每笔', pct(ms.avg_ret, 2), sgn(ms.avg_ret), `持有 ${num(ms.avg_hold_days, 1)} 天`],
+  ];
+  $('#kpis').innerHTML = items.map(([k, v, c, s]) =>
+    `<div class="kpi"><span class="k">${k}</span><span class="v ${c}">${v}</span><span class="s">${s}</span></div>`).join('');
+}
+
+function base() {
+  return {
+    textStyle: { fontFamily: tok('--f-body'), color: tok('--muted') },
+    grid: { left: 52, right: 16, top: 30, bottom: 30, containLabel: false },
+    tooltip: { trigger: 'axis', backgroundColor: tok('--panel'), borderColor: tok('--line'), textStyle: { color: tok('--ink'), fontSize: 12 } },
+  };
+}
+function axisX(data) {
+  return { type: 'category', data, boundaryGap: false, axisLine: { lineStyle: { color: tok('--line') } },
+    axisLabel: { color: tok('--muted'), fontSize: 11 }, axisTick: { show: false } };
+}
+function axisY(fmt) {
+  return { type: 'value', scale: true, splitLine: { lineStyle: { color: tok('--line'), opacity: .6 } },
+    axisLabel: { color: tok('--muted'), fontSize: 11, formatter: fmt } };
+}
+function mk(id) { if (charts[id]) charts[id].dispose(); charts[id] = echarts.init(document.getElementById(id)); return charts[id]; }
+
+function eqChart() {
+  const cmpId = $('#cmp').value;
+  const cmp = D.combos.find(c => c.id === cmpId);
+  const ser = [{ name: '主策略 ' + main.id, data: main.curve, color: tok('--accent'), width: 2.4 }];
+  if (cmp && cmp.id !== main.id) ser.push({ name: cmp.id, data: cmp.curve, color: tok('--warn'), width: 1.6 });
+  const greys = { '沪深300': tok('--up'), '上证指数': tok('--down'), '样本等权持有': tok('--muted') };
+  for (const [k, v] of Object.entries(D.bench)) ser.push({ name: k, data: v, color: greys[k], width: 1.2, dash: true });
+  const c = mk('eq');
+  c.setOption(Object.assign(base(), {
+    legend: { top: 0, textStyle: { color: tok('--muted'), fontSize: 12 }, itemWidth: 16, itemHeight: 3 },
+    xAxis: axisX(D.dates), yAxis: axisY(v => v.toFixed(2)),
+    tooltip: Object.assign(base().tooltip, { valueFormatter: v => v == null ? '–' : (v * 100 - 100).toFixed(1) + '%' }),
+    series: ser.map(s => ({ type: 'line', name: s.name, data: s.data, showSymbol: false, color: s.color,
+      lineStyle: { width: s.width, type: s.dash ? 'dashed' : 'solid' }, emphasis: { disabled: true } })),
+  }));
+  // 回撤
+  const dd = [];
+  let pk = -Infinity;
+  for (const v of main.curve) { pk = Math.max(pk, v); dd.push(v / pk - 1); }
+  const ddMin = Math.min(...dd);
+  mk('dd').setOption(Object.assign(base(), {
+    xAxis: axisX(D.dates), yAxis: axisY(v => (v * 100).toFixed(ddMin > -0.05 ? 1 : 0) + '%'),
+    tooltip: Object.assign(base().tooltip, { valueFormatter: v => (v * 100).toFixed(1) + '%' }),
+    series: [{ type: 'line', name: '回撤', data: dd, showSymbol: false, color: tok('--down'),
+      lineStyle: { width: 1.2 }, areaStyle: { opacity: .18 } }],
+  }));
+  // 分年
+  const years = Object.keys(main.stats.yearly);
+  const hs = D.bench['沪深300'] || [];
+  const hsY = years.map(y => {
+    let a = null, b = null;
+    D.dates.forEach((d, i) => { if (d.slice(0, 4) === y) { if (a === null) a = i; b = i; } });
+    const prev = a > 0 ? hs[a - 1] : 1;
+    return hs.length ? hs[b] / prev - 1 : null;
+  });
+  mk('yr').setOption(Object.assign(base(), {
+    legend: { top: 0, textStyle: { color: tok('--muted'), fontSize: 12 }, itemWidth: 12, itemHeight: 8 },
+    xAxis: Object.assign(axisX(years), { boundaryGap: true }), yAxis: axisY(v => (v * 100).toFixed(0) + '%'),
+    tooltip: Object.assign(base().tooltip, { valueFormatter: v => v == null ? '–' : (v * 100).toFixed(1) + '%' }),
+    series: [
+      { type: 'bar', name: '主策略', data: years.map(y => main.stats.yearly[y]), color: tok('--accent'), barMaxWidth: 26 },
+      { type: 'bar', name: '沪深300', data: hsY, color: tok('--muted'), barMaxWidth: 26 }],
+  }));
+}
+
+function combosTable() {
+  const h = ['三买怎么认', '入场', '三买', '信号', '成交', '年化', '总收益', '最大回撤', '夏普', '胜率', '平均每笔', '盈亏比', '持有天数'];
+  const rows = D.combos.map(c => {
+    const s = c.stats;
+    return `<tr class="${c.id === main.id ? 'main' : ''}"><td class="l"><b>${c.screen}</b> · ${c.screen_desc}</td><td class="l"><b>${c.entry}</b> · ${c.entry_desc}</td>
+      <td class="num">${s.n_setups}</td><td class="num">${s.n_signals}</td><td class="num">${s.n_trades}</td>
+      <td class="num ${sgn(s.cagr)}">${pct(s.cagr)}</td><td class="num ${sgn(s.total_return)}">${pct(s.total_return)}</td>
+      <td class="num">${pct(s.max_dd)}</td><td class="num">${num(s.sharpe)}</td><td class="num">${pct(s.win_rate)}</td>
+      <td class="num ${sgn(s.avg_ret)}">${pct(s.avg_ret, 2)}</td><td class="num">${num(s.profit_factor)}</td><td class="num">${num(s.avg_hold_days, 1)}</td></tr>`;
+  }).join('');
+  $('#combos').innerHTML = `<thead><tr>${h.map((x, i) => `<th class="${i < 2 ? 'l' : ''}">${x}</th>`).join('')}</tr></thead><tbody>${rows}</tbody>`;
+  const sel = $('#cmp');
+  sel.innerHTML = '<option value="">不叠加</option>' + D.combos.filter(c => c.id !== main.id)
+    .map(c => `<option value="${c.id}">${c.id} · ${c.entry_desc}</option>`).join('');
+  sel.addEventListener('change', eqChart);
+}
+
+function reasonsTable() {
+  const r = ms.reasons || {};
+  const rows = Object.entries(r).sort((a, b) => b[1].n - a[1].n).map(([k, v]) =>
+    `<tr><td class="l">${k}</td><td class="num">${v.n}</td><td class="num ${sgn(v.avg)}">${pct(v.avg, 2)}</td></tr>`).join('');
+  $('#reasons').innerHTML = `<thead><tr><th class="l">出场原因</th><th>笔数</th><th>平均收益</th></tr></thead><tbody>${rows || '<tr><td class="l" colspan="3">没有交易</td></tr>'}</tbody>`;
+  const rets = D.trades.map(t => t.ret);
+  const edges = [];
+  for (let x = -0.15; x <= 0.40001; x += 0.025) edges.push(+x.toFixed(3));
+  const cnt = new Array(edges.length + 1).fill(0);
+  for (const v of rets) { let k = edges.findIndex(e => v < e); if (k < 0) k = edges.length; cnt[k]++; }
+  const labels = cnt.map((_, i) => i === 0 ? '<' + (edges[0] * 100).toFixed(0) + '%' : (i === edges.length ? '≥' + (edges[edges.length - 1] * 100).toFixed(0) + '%' : (edges[i - 1] * 100).toFixed(1) + '%'));
+  mk('hist').setOption(Object.assign(base(), {
+    xAxis: Object.assign(axisX(labels), { boundaryGap: true, axisLabel: { color: tok('--muted'), fontSize: 10, interval: 3 } }),
+    yAxis: axisY(v => v), grid: { left: 36, right: 12, top: 16, bottom: 30 },
+    series: [{ type: 'bar', data: cnt.map((v, i) => ({ value: v, itemStyle: { color: (i === 0 || edges[i - 1] < 0) ? tok('--down') : tok('--up') } })), barCategoryGap: '12%' }],
+  }));
+}
+
+let selIdx = 0;
+let TR = [];
+function tradeSets() {
+  const ids = Object.keys(D.trade_sets || {});
+  const sel = $('#tset');
+  const label = (id) => { const c = D.combos.find(x => x.id === id); return c ? `${id} · ${c.entry_desc}（${D.trade_sets[id].length} 笔）` : id; };
+  sel.innerHTML = ids.map(id => `<option value="${id}">${label(id)}${id === D.main ? ' · 主策略' : ''}</option>`).join('');
+  const first = ids.includes(D.main) ? D.main : ids[0];
+  if (first) sel.value = first;
+  $('#tset-wrap').hidden = ids.length < 2;
+  sel.addEventListener('change', () => { TR = D.trade_sets[sel.value] || []; tradesTable(); });
+  TR = first ? D.trade_sets[first] : [];
+}
+function tradesTable() {
+  const h = ['代码', '名称', '入场', '出场', '入场价', '出场价', '收益', '持有', '最大浮盈', 'L2 背驰', '出场原因'];
+  $('#detail').hidden = !TR.length;
+  if (!TR.length) { $('#trades').innerHTML = '<tbody><tr><td class="empty">没有成交</td></tr></tbody>'; return; }
+  $('#trades').innerHTML = `<thead><tr>${h.map((x, i) => `<th class="${[0, 1, 9, 10].includes(i) ? 'l' : ''}">${x}</th>`).join('')}</tr></thead><tbody>` +
+    TR.map((t, i) => `<tr data-i="${i}" tabindex="0"><td class="l num">${t.code}</td><td class="l">${t.name}</td><td class="num">${t.entry}</td><td class="num">${t.exit}</td>
+      <td class="num">${num(t.entry_px)}</td><td class="num">${num(t.exit_px)}</td><td class="num ${sgn(t.ret)}">${pct(t.ret, 2)}</td>
+      <td class="num">${t.hold}</td><td class="num">${pct(t.mfe, 1)}</td><td class="l">${t.kind2}</td><td class="l">${t.reason}</td></tr>`).join('') + '</tbody>';
+  select(0);
+}
+$('#trades').addEventListener('click', e => { const tr = e.target.closest('tr[data-i]'); if (tr) select(+tr.dataset.i); });
+$('#trades').addEventListener('keydown', e => { if (e.key === 'Enter') { const tr = e.target.closest('tr[data-i]'); if (tr) select(+tr.dataset.i); } });
+
+function select(i) {
+  selIdx = i;
+  document.querySelectorAll('#trades tbody tr').forEach(r => r.classList.toggle('sel', +r.dataset.i === i));
+  const t = TR[i];
+  const fx = (f) => f && f[0] != null ? `b ${(f[0] * 1e4).toFixed(2)} → c ${(f[1] * 1e4).toFixed(2)}（万分之/根）` : '';
+  $('#detail').innerHTML = `
+    <div class="head"><h3>${t.code} ${t.name}</h3>
+      <span class="num ${sgn(t.ret)}">${pct(t.ret, 2)}</span>
+      <span class="pill">${t.kind2}${t.npiv2 ? '（回抽里 ' + t.npiv2 + ' 个 L2 中枢）' : ''}</span>
+      <span class="pill ${t.ret > 0 ? 'good' : 'bad'}">${t.reason}</span></div>
+    <div class="note">日线中枢 ZG ${num(t.zg)} / ZD ${num(t.zd)}，离开段高点 H ${num(t.H)}；背驰段低点（止损）${num(t.stop)}。
+      L2 力度 ${fx(t.f2)}；L1 ${t.kind1} ${fx(t.f1)}。入场 ${t.entry} @ ${num(t.entry_px)}，出场 ${t.exit} @ ${num(t.exit_px)}，持有 ${t.hold} 个交易日。</div>
+    <div class="grid2">
+      <div><div class="legend"><span><i style="background:${tok('--l2')}"></i>日线级别线段（L3）</span><span><i class="box" style="background:${tok('--z3')}"></i>日线中枢</span><span><i style="background:${tok('--warn')}"></i>H</span></div>
+        <div id="kD" class="chart k"></div></div>
+      <div><div class="legend"><span><i style="background:${tok('--l2')}"></i>L2 线段</span><span><i style="background:${tok('--l1')}"></i>L1 线段</span><span><i style="background:${tok('--bseg')}"></i>b 段</span><span><i style="background:${tok('--cseg')}"></i>c 段</span><span><i class="box" style="background:${tok('--pivot')}"></i>L2 中枢</span></div>
+        <div id="k30" class="chart k"></div></div>
+    </div>`;
+  drawK('kD', t.chart.daily, true);
+  drawK('k30', t.chart.m30, false);
+}
+
+function drawK(id, c, daily) {
+  const cats = c.k.map(x => x[0]);
+  const vals = c.k.map(x => [x[1], x[2], x[3], x[4]]);
+  const at = (i) => cats[Math.max(0, Math.min(cats.length - 1, i))];
+  const hl = (y, name, color, type) => ({ yAxis: y, name, lineStyle: { color, type: type || 'dashed', width: 1 }, label: { formatter: name + ' ' + y.toFixed(2), color, fontSize: 10, position: 'insideEndTop' } });
+  const areas = [];
+  const lines = [];
+  if (daily) {
+    areas.push([{ xAxis: at(c.z3[0]), yAxis: c.z3[2], itemStyle: { color: tok('--z3') } }, { xAxis: at(c.z3[1]), yAxis: c.z3[3] }]);
+    lines.push(hl(c.z3[2], 'ZG', tok('--warn'), 'dotted'), hl(c.H, 'H', tok('--warn')));
+  } else {
+    for (const p of c.piv2) areas.push([{ xAxis: at(p[0]), yAxis: p[2], itemStyle: { color: tok('--pivot') } }, { xAxis: at(p[1]), yAxis: p[3] }]);
+    lines.push(hl(c.zg, '日线 ZG', tok('--warn'), 'dotted'), hl(c.H, 'H', tok('--warn')), hl(c.stop, '止损', tok('--down')));
+  }
+  const pts = [{ coord: [at(c.entry[0]), c.entry[1]], value: '买', itemStyle: { color: tok('--up') } }];
+  if (c.exit) pts.push({ coord: [at(c.exit[0]), c.exit[1]], value: '卖', itemStyle: { color: tok('--down') }, symbolRotate: 180, label: { offset: [0, 6] } });
+  const seg = (p, name, color, w, dash) => ({ type: 'line', name, data: p.map(q => [at(q[0]), q[1]]), showSymbol: false, color,
+    lineStyle: { width: w, type: dash ? 'dashed' : 'solid' }, z: 5, emphasis: { disabled: true }, tooltip: { show: false } });
+  const series = [{ type: 'candlestick', name: 'K', data: vals,
+    itemStyle: { color: tok('--up'), color0: tok('--down'), borderColor: tok('--up'), borderColor0: tok('--down') },
+    markArea: { silent: true, data: areas }, markLine: { silent: true, symbol: 'none', data: lines },
+    markPoint: { symbol: 'pin', symbolSize: 34, label: { color: '#fff', fontSize: 11 }, data: pts } }];
+  if (daily) series.push(seg(c.l3, 'L3', tok('--l2'), 1.8));
+  else {
+    series.push(seg(c.l1, 'L1', tok('--l1'), 1, true));
+    series.push(seg(c.l2, 'L2', tok('--l2'), 2));
+    if (c.b) series.push(seg(c.b, 'b', tok('--bseg'), 3));
+    if (c.c) series.push(seg(c.c, 'c', tok('--cseg'), 3));
+  }
+  const ch = mk(id);
+  ch.setOption({
+    textStyle: { fontFamily: tok('--f-body'), color: tok('--muted') },
+    animation: false,
+    grid: { left: 48, right: 12, top: 12, bottom: 56 },
+    tooltip: { trigger: 'axis', axisPointer: { type: 'cross' }, backgroundColor: tok('--panel'), borderColor: tok('--line'), textStyle: { color: tok('--ink'), fontSize: 12 },
+      formatter: (ps) => { const p = ps.find(x => x.seriesType === 'candlestick'); if (!p) return ''; const v = p.data; return `${p.name}<br>开 ${v[1]} 收 ${v[2]}<br>低 ${v[3]} 高 ${v[4]}`; } },
+    xAxis: Object.assign(axisX(cats), { boundaryGap: true }),
+    yAxis: axisY(v => v.toFixed(2)),
+    dataZoom: [{ type: 'inside', start: daily ? 0 : 0, end: 100 }, { type: 'slider', height: 18, bottom: 8, borderColor: tok('--line'), textStyle: { color: tok('--muted') } }],
+    series,
+  });
+}
+
+function limits() {
+  const L = [
+    `样本是 ${D.n_stocks} 只主板股票（2017 年以前上市、现在仍在交易、不是 ST），有幸存者偏差：期间退市的股票不在里面。`,
+    `“恰好两个上涨的次级别中枢”加上“日线三买”本身很少同时出现，成交笔数有限，年化收益对个别大赚或大亏的交易很敏感，换一批样本结果可能差别很大。每笔只用 1/10 仓位、大部分时间空仓，所以组合年化接近 0 并不等于每笔交易都接近 0，可以同时看“平均每笔”。`,
+    `“回抽中直接找”那几组判断离开段里的次级别中枢时，只能用记录里保留的最近 4 个 L2 中枢，个数可能少算。`,
+    `每个判断时点都用当时之前的 28.8 万根 1 分钟线重算一遍引擎（和每天筛选时一样），所以没有未来数据；但引擎的线段、中枢会随新 K 线修正，图上画的是入场那一刻的结构，之后可能被改写。`,
+    `判断时点是每天收盘，以及最近 30 个交易日出现过三买筛选信号的股票当天的 10:30、11:30、14:00；“回抽中直接找”的那几组多数时候只有收盘时点。止损按 1 分钟最低价逐根检查。比实盘盯盘粗一些。`,
+    `出场用到了引擎在入场之后新出现的 L2、L3 卖点信号；引擎会随新 K 线修正结构，这些信号在实盘里同样可能出现后又消失。`,
+    `没有考虑停牌期间的资金占用、大单冲击和最小交易单位（100 股）。`,
+  ];
+  if (D.n_skipped) L.push(`主策略有 ${D.n_skipped} 次信号因为已满 ${D.params.max_pos} 只或现金不够没有买。`);
+  $('#limits').innerHTML = L.map(x => `<li>${x}</li>`).join('');
+}
+
+function funnels() {
+  const draw = (id, steps) => {
+    const top = Math.max(1, ...steps.map(x => x[1] || 0));
+    $(id).innerHTML = steps.map((x, i) => `<div class="fstep ${i === steps.length - 1 ? 'last' : ''}"><span>${x[0]}</span><span class="n">${x[1] == null ? '–' : x[1]}</span>
+      <div class="bar"><i style="width:${(100 * (x[1] || 0) / top).toFixed(1)}%"></i></div></div>`).join('');
+  };
+  if (D.funnel) { draw('#funnel-flag', D.funnel.flag); draw('#funnel-early', D.funnel.early); }
+  if (D.funnel_note) $('#funnel-note').innerHTML = D.funnel_note;
+}
+function renderAll() { kpis(); eqChart(); reasonsTable(); if (TR.length) select(selIdx); }
+header(); funnels(); combosTable(); tradeSets(); tradesTable(); limits(); renderAll();
+window.addEventListener('resize', () => Object.values(charts).forEach(c => c.resize()));
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+(mq.addEventListener ? mq.addEventListener('change', renderAll) : mq.addListener(renderAll));
+new MutationObserver(renderAll).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+</script>

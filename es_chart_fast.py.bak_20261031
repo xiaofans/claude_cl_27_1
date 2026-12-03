@@ -1,0 +1,347 @@
+# -*- coding: utf-8 -*-
+"""
+ESChartService4 用到的两个加速件：
+
+1. FastGrid：pyecharts Grid 的子类，用法完全一样，图表配置（option）的内容不变，只是
+   - 第一次 add 时不再 deepcopy 9.6 万行的大数组（之后不会再被修改，直接共用同一份）；
+   - 输出紧凑 JSON。原版 dump_options 用 indent=4，每个数字单独占一行（1 分钟 9.6 万根时页面 180MB+），
+     而且 indent 模式下 simplejson 只能走纯 Python 编码；这里大数组整体交给 simplejson 的 C 编码器；
+   - share_js_array()：同一个列表对象在配置里出现多次时（4 个 K 线系列用的都是 data["datas"]），
+     改为引用页面里已经定义、内容完全相同的 JS 变量（barData），页面里只保留一份数据。
+   浏览器拿到的 option 对象与原版逐值相同。
+
+2. get_stock_info_freq：与 TSDataSource.getStockInfoFreq(code, start, end, freq, page=N) 返回同样的数据，全程单线程：
+   - 所有 tushare 请求都通过 tsds.getStockInfoFreq 发出，一页一页按顺序取，本模块不开任何线程；
+   - page <= 12：直接调用 getStockInfoFreq，与原来完全一样；
+   - 分钟线 page > 12：tushare 同一个查询最多只能往回翻 10 万行（12 页 × 8000 = 9.6 万），超过 12 页时
+     分段调用 getStockInfoFreq——每段最多 12 页，取完把这一段最早那天（可能只取到半天）去掉，下一段的
+     end_date 设成那天的后一天，从那天整天开始继续往前取；最后按时间拼起来，截取最新的 page × 8000 根。
+     结果就是没有 10 万行限制时应该拿到的那 page × 8000 根。只有 getStockInfoFreq 还是核对过的那一版
+     （源码 SHA1 一致）才这样分段；你改过它（比如换成通达信）就把 page 原样交给改过的版本；
+   - 同一进程内短时间缓存（TS_CACHE_SECONDS），同一只股票同一天切换 target 查看时不必重新下载
+     （tushare 分钟线 end_date 当天不含，end_date 不晚于今天时都是已收盘的数据，不会变；
+     end_date 在今天之后不缓存；current=1 的当日实时数据本来就在这之后另取，不走缓存）。
+"""
+import datetime
+import hashlib
+import inspect
+import re
+import threading
+import time
+from collections import OrderedDict
+
+import numpy as np
+import pandas as pd
+import pyecharts
+import simplejson
+from pyecharts import options as opts
+from pyecharts.charts import Grid
+from pyecharts.charts.base import default as _pye_default
+from pyecharts.commons import utils as _pye_utils
+from pyecharts.render.engine import RenderEngine
+
+# ---------------------------------------------------------------- 可调参数
+TS_PAGE_SIZE = 8000       # tushare 每页行数（与 getStockInfoFreq 相同）
+TS_WINDOW_PAGES = 12      # 同一个查询最多翻到第 10 万行，一段最多取 12 页（9.6 万行），超过就分段
+TS_CACHE_SECONDS = 600    # 历史 K 线在进程内缓存的秒数；0 = 不缓存
+TS_CACHE_MAX_ITEMS = 8    # 最多缓存几份
+TS_CACHE_MAX_ROWS = 400000  # 缓存总行数上限（9.6 万行 1 分钟线约占 25MB 内存）
+
+# FastGrid 的改写是对着 pyecharts 1.9 的 Grid.add / dump_options / render_embed 核对的；
+# 其它版本（比如 2.x）FastGrid 自动退回原样的 Grid 行为，结果不受影响，只是不提速。
+_FAST_RENDER = pyecharts.__version__.split('.')[:2] == ['1', '9']
+
+_PLACEHOLDER = '--x_x--0_0--'
+_BIG = 1000               # 长度超过这个数的 data 数组走快速通道
+_SCALAR_TYPES = {str, int, float, bool, type(None), np.float64, np.float32, np.int64, np.int32}
+_SEQ_TYPES = (list, tuple)
+
+
+# ================================================================ FastGrid
+def _elem_types(lst):
+    """返回 (顶层元素类型集合, 嵌套一层的元素类型集合)；只用 C 层的 map/type，9.6 万行几十毫秒。"""
+    top = set(map(type, lst))
+    inner = set()
+    if list in top or tuple in top:
+        upd = inner.update
+        for v in lst:
+            if type(v) in _SEQ_TYPES:
+                upd(map(type, v))
+    return top, inner
+
+
+def _plain_array(lst, _memo):
+    """只含标量、或由标量组成的 list/tuple：pyecharts 的 remove_key_with_none_value 对这种数组不做任何改动，
+    可以跳过清理直接编码。"""
+    key = id(lst)
+    if key not in _memo:
+        top, inner = _elem_types(lst)
+        _memo[key] = (top - {list, tuple}) <= _SCALAR_TYPES and inner <= _SCALAR_TYPES
+    return _memo[key]
+
+
+def _js_literal_same(lst):
+    """str(lst)（Python 写法，如 barData）当作 JS 字面量求值后，是否与 JSON 编码的结果逐值相同：
+    元素只能是 int / float / numpy.float64（numpy 1.x 下其 repr 与 float 完全相同），或由它们组成的 list，
+    且全部是有限数（Python 写法的 nan/inf 不是合法 JS）。"""
+    if repr(np.float64(0.5)) != '0.5':      # numpy 2.x 的 repr 是 np.float64(0.5)，不是合法 JS，不共用
+        return False
+    ok = {int, float, np.float64}
+    top, inner = _elem_types(lst)
+    if not ((top - {list}) <= ok and inner <= ok):
+        return False
+    try:
+        arr = np.asarray(lst, dtype=np.float64)
+    except (ValueError, TypeError):          # 各行长度不一：逐个检查
+        vals = [x for v in lst for x in (v if type(v) is list else (v,))]
+        arr = np.asarray(vals, dtype=np.float64)
+    return bool(np.isfinite(arr).all())
+
+
+def _dumps(obj):
+    return simplejson.dumps(obj, default=_pye_default, ignore_nan=True, separators=(',', ':'))
+
+
+def _replace_placeholder(s):
+    # 与 pyecharts utils.replace_placeholder 相同；字符串里没有占位符时 re.sub 本来就原样返回
+    if _PLACEHOLDER not in s:
+        return s
+    return _pye_utils.replace_placeholder(s)
+
+
+class FastGrid(Grid):
+
+    def __init__(self, init_opts=opts.InitOpts()):
+        super().__init__(init_opts=init_opts)
+        self._shared_js = []
+
+    def share_js_array(self, pylist, js_name):
+        """配置里凡是"就是 pylist 这个对象"的 data，输出时写成 JS 变量名 js_name。
+        调用方保证该变量已用 add_js_funcs("var js_name = {}".format(pylist)) 定义；
+        输出前会检查 pylist 只含有限的数字，否则不引用、照常输出。"""
+        self._shared_js.append((pylist, js_name))
+        return self
+
+    def add(self, chart, grid_opts, *, grid_index=0, is_control_axis_index=False):
+        if self.options is not None or not _FAST_RENDER:
+            return super().add(chart, grid_opts, grid_index=grid_index,
+                               is_control_axis_index=is_control_axis_index)
+        # 第一次 add：父类会 copy.deepcopy(chart.options)。先把大数组摘下来，复制完再原样挂回去（两边共用）。
+        stash = []
+        for key in ('series', 'xAxis', 'yAxis'):
+            items = chart.options.get(key)
+            if not isinstance(items, list):
+                continue
+            for pos, item in enumerate(items):
+                if isinstance(item, dict) and isinstance(item.get('data'), list) and len(item['data']) >= _BIG:
+                    stash.append((key, pos, item['data']))
+                    item['data'] = None
+        try:
+            ret = super().add(chart, grid_opts, grid_index=grid_index, is_control_axis_index=is_control_axis_index)
+        finally:
+            for key, pos, value in stash:
+                chart.options[key][pos]['data'] = value
+                if self.options is not None:
+                    self.options[key][pos]['data'] = value
+        return ret
+
+    def _big_arrays(self):
+        """(key, 序号, 数组) —— series / xAxis / yAxis 里长度 >= _BIG 的 data 数组"""
+        out = []
+        for key in ('series', 'xAxis', 'yAxis'):
+            items = self.options.get(key)
+            if not isinstance(items, list):
+                continue
+            for pos, item in enumerate(items):
+                data = item.get('data') if isinstance(item, dict) else None
+                if isinstance(data, list) and len(data) >= _BIG:
+                    out.append((key, pos, data))
+        return out
+
+    def dump_options(self):
+        if not _FAST_RENDER:
+            return super().dump_options()
+        memo = {}
+        big = [(k, p, d) for k, p, d in self._big_arrays() if _plain_array(d, memo)]
+        shared = {}
+        for lst, name in self._shared_js:
+            if _js_literal_same(lst):
+                shared[id(lst)] = name
+        # 同一个数组对象出现多次（如 3 个 x 轴共用的时间轴）：定义一次 JS 变量，各处引用
+        count = {}
+        for _, _, d in big:
+            count[id(d)] = count.get(id(d), 0) + 1
+        n_var = 0
+        for _, _, d in big:
+            if count[id(d)] > 1 and id(d) not in shared:
+                name = 'es4Shared%d' % n_var
+                n_var += 1
+                self.js_functions.add('var %s = %s;' % (name, _dumps(d)))
+                shared[id(d)] = name
+
+        pieces = {}
+        skeleton = dict(self.options)
+        for key in ('series', 'xAxis', 'yAxis'):
+            if isinstance(skeleton.get(key), list):
+                skeleton[key] = list(skeleton[key])
+        for key, pos, d in big:
+            token = '__es4_big_%d__' % len(pieces)
+            pieces[token] = shared[id(d)] if id(d) in shared else _dumps(d)
+            item = dict(skeleton[key][pos])
+            item['data'] = token
+            skeleton[key][pos] = item
+        # 骨架（不含大数组）走 pyecharts 原来的清理 + 占位符替换，再把大数组按原位置拼回去
+        text = _replace_placeholder(_dumps(_pye_utils.remove_key_with_none_value(skeleton)))
+        if not pieces:
+            return text
+        parts = re.split(r'"(__es4_big_\d+__)"', text)
+        for i in range(1, len(parts), 2):
+            parts[i] = pieces[parts[i]]
+        return ''.join(parts)
+
+    def render_embed(self, template_name="simple_chart.html", env=None, **kwargs):
+        # 与 pyecharts 的 render_embed -> RenderEngine.render_chart_to_template 相同，
+        # 只是整页没有占位符时跳过那一遍全文正则替换
+        if not _FAST_RENDER:
+            return super().render_embed(template_name, env, **kwargs)
+        self._prepare_render()
+        engine = RenderEngine(env)
+        tpl = engine.env.get_template(template_name)
+        return _replace_placeholder(tpl.render(chart=engine.generate_js_link(self), **kwargs))
+
+
+# ================================================================ tushare 取数（单线程）
+_cache = OrderedDict()
+_cache_lock = threading.Lock()   # 只防 Flask 同时处理两个请求时缓存读写冲突；本模块不开任何线程
+
+_BARS_PER_DAY = {'1min': 241, '5min': 48, '15min': 16, '30min': 8, '60min': 4}
+
+# 分段取数是照着下面这一版 TSDataSource.getStockInfoFreq 写的（2026-10-15 的 tushare 分页版，源码 SHA1）。
+# 你以后改了 getStockInfoFreq（比如换成通达信数据），源码对不上，就不再分段，page 原样交给改过的版本。
+_VERIFIED_FETCH_SHA1 = 'c3f14359ea349bcdf257bc7c942e9805b4f30ace'
+_verified_memo = {}
+
+
+def _fetch_is_verified(tsds):
+    fn = getattr(type(tsds), 'getStockInfoFreq', None)
+    if fn not in _verified_memo:
+        try:
+            src = inspect.getsource(fn)
+            ok = hashlib.sha1(src.encode('utf-8')).hexdigest() == _VERIFIED_FETCH_SHA1
+        except (OSError, TypeError):
+            ok = False
+        if not ok:
+            print('es_chart_fast: TSDataSource.getStockInfoFreq 已改动，page 原样交给它，不分段')
+        _verified_memo[fn] = ok
+    return _verified_memo[fn]
+
+
+def _cacheable(endDate):
+    """end_date 当天的分钟线不含在结果里，end_date 不晚于今天时取到的都是已收盘的历史数据，不会再变；
+    end_date 在今天之后（可能含当天盘中数据）不缓存。"""
+    return str(endDate).replace('-', '')[:8] <= time.strftime('%Y%m%d')
+
+
+def _print_first_last(df):
+    # 与 getStockInfoFreq 里的两行打印内容相同（df.values[-1][1] 要把整张表转成二维数组，这里直接取那一格）
+    print('LAST DATE:', df.iloc[-1, 1])
+    print('FIRST DATE:', df.iloc[0, 1])
+
+
+def _windowed_fetch(tsds, code, startDate, endDate, freq, page):
+    """分钟线 page > 12：分段调用 getStockInfoFreq，取 [startDate, endDate] 内最新的 page × 8000 根，
+    返回时间正序、datetime 从 0 编号的表（与 getStockInfoFreq 的返回格式相同）。
+
+    第 1 段就是原来的那次请求（同样的 start/end），只是最多 12 页；一段取满了说明更早还有数据：
+    去掉这段最早那天（可能只取到半天），下一段 end_date 设成那天的后一天，那天会在下一段里整天重新取到。
+    下一段只保留早于已保留部分第一根的行，所以不管 tushare 把 end_date 当天算不算在内，
+    段与段之间都不会重复、也不会缺。各段依次取，一次只有一个请求。
+    """
+    want = page * TS_PAGE_SIZE
+    margin = 2 * _BARS_PER_DAY.get(freq, 241)      # 去掉的半天 + 可能重叠的一天
+    parts = []                                      # 新的在前
+    kept = 0
+    end = endDate
+    cut_time = None                                 # 已保留部分最早那根的时间
+    n_window = 0
+    while kept < want:
+        n_window += 1
+        pages = TS_WINDOW_PAGES if n_window == 1 else \
+            min(TS_WINDOW_PAGES, -(-(want - kept + margin) // TS_PAGE_SIZE))
+        w = tsds.getStockInfoFreq(code, startDate, end, freq, page=pages)
+        if w is None or len(w) == 0:
+            break
+        full = len(w) >= pages * TS_PAGE_SIZE       # 这一段取满了：更早可能还有
+        if cut_time is not None:
+            w = w[w['trade_time'].astype(str) < cut_time]
+        if len(w) == 0:
+            break
+        if not full:
+            parts.append(w)
+            kept += len(w)
+            break
+        first_day = str(w['trade_date'].iloc[0])
+        rest = w[w['trade_date'].astype(str) != first_day]
+        if len(rest) == 0:                          # 一段只有一天（不会发生），防死循环
+            parts.append(w)
+            kept += len(w)
+            break
+        parts.append(rest)
+        kept += len(rest)
+        cut_time = str(rest['trade_time'].iloc[0])
+        next_end = (datetime.datetime.strptime(first_day[:8], '%Y%m%d') + datetime.timedelta(days=1)).strftime('%Y%m%d')
+        print('tushare 分段取数：第 %d 段 end_date=%s 取到 %d 行%s' % (
+            n_window, end, len(w), '，下一段从 %s 整天往前取' % first_day if kept < want else ''))
+        if next_end >= str(end).replace('-', '')[:8]:   # 没有往前推进（不会发生），防死循环
+            break
+        end = next_end
+    if not parts:
+        return None
+    df = pd.concat(parts[::-1], ignore_index=True)
+    if len(df) > want:
+        df = df.iloc[len(df) - want:]
+    df = df.reset_index(drop=True)
+    df['datetime'] = df.index
+    return df
+
+
+def _cache_put(key, df):
+    with _cache_lock:
+        _cache[key] = (time.time(), df)
+        _cache.move_to_end(key)
+        while len(_cache) > 1 and (len(_cache) > TS_CACHE_MAX_ITEMS or
+                                   sum(len(v[1]) for v in _cache.values()) > TS_CACHE_MAX_ROWS):
+            _cache.popitem(last=False)
+
+
+def get_stock_info_freq(tsds, code, startDate, endDate, freq, page=1):
+    """等价于 tsds.getStockInfoFreq(code, startDate, endDate, freq, page=page)；单线程；分钟线 page 可以大于 12。"""
+    use_cache = TS_CACHE_SECONDS > 0 and _cacheable(endDate)
+    key = (code, startDate, endDate, freq, page)
+    if use_cache:
+        with _cache_lock:
+            hit = _cache.get(key)
+            if hit is not None and time.time() - hit[0] > TS_CACHE_SECONDS:
+                hit = None
+            if hit is not None:
+                _cache.move_to_end(key)
+        if hit is not None:
+            print('K线缓存命中:', key)
+            _print_first_last(hit[1])
+            return hit[1].copy()
+
+    t0 = time.time()
+    if page > TS_WINDOW_PAGES and 'min' in freq and _fetch_is_verified(tsds):
+        df = _windowed_fetch(tsds, code, startDate, endDate, freq, page)
+        if df is None:                  # 一页数据都没有：与原来一样返回空表
+            return pd.DataFrame()
+        _print_first_last(df)
+    else:
+        df = tsds.getStockInfoFreq(code, startDate, endDate, freq, page=page)
+    if df is None or len(df) == 0:
+        return df
+    print('取数 %d 行，用时 %.2fs' % (len(df), time.time() - t0))
+    if use_cache:
+        _cache_put(key, df)
+        return df.copy()                # 缓存里那份不交给调用方，免得被改
+    return df

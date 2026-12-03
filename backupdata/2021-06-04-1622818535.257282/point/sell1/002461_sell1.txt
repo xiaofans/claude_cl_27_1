@@ -1,0 +1,9 @@
+ zd:9.39 zg:11.85 dd:8.78 gg:13.0 leave_d:-1 prev2_leave_force:5.282738095238094 leave_force:2.2944406830662762
+  start_time:456  leave_start_time:1818  leave_end_time:1889  prev2_end_price:10.47  leave_end_price:11.44
+  size: 19 finished: 0 trend:-1 level:2
+tails:[1818, 12.66, 1889, 11.44, -1]
+nowlow           11.88
+high          11.94
+od             0.00
+datetime    1918.00
+Name: 1097, dtype: float64

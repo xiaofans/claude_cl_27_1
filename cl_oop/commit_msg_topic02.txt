@@ -1,0 +1,28 @@
+专题 2：L25 入场点在递归出的 30 分钟级别上的交易程式；长数据；复权数据不再找除权缺口
+
+程式（chanlun_oop/backtest/l25.py）
+- L25Program：入场 B2（依据一买、不低于一买）、第一个中枢的 B3、背驰出场后 B 的三买回补 B3R（L25 第7段、
+  L79 第14段、L24 第10段）；离点位不远（价格不过离开段高点、点位之后那段向上还没走完，L49 第7段）；
+  同一个依据只做一次（L79 第15段）
+- 出场 X0（30 分钟K线收盘跌回 ZG / 跌破一买，实现约定）、E3、XN（区间套，L27 第5段、L61）、
+  XS（30 分钟一卖 / 盘卖）、E1（只看入场后第一段向上，L79 第12–13段）；三买改动时跟到新点（MV）
+- 开关 -n / -f / -r / -s、L25B3 / L25B2；l25_strategies() 加 Step 10 的 B3、B3+x 与买入持有
+- 12 项测试（tests/test_topic02_l25_strategy.py）
+
+数据
+- LocalCsvSource.long()：clfree/cl_testdata_long（cl_fetch_longdata.py 取的 98 只、2019-01 至 2026-10 的
+  1 分钟K线与复权因子），读取时按 tushare 官方算法前复权（qfq_frame）
+- 回测器：数据带 attrs['adjust'] 时不再找除权缺口（复权价四舍五入让涨跌停开盘多 1 分钱，原来会把
+  2020-02-03、2024-10-08 等真实跳空当成除权抹掉）
+
+统计与可视化
+- examples/stats_topic02.py（--cache、--figure）；docs/data/topic02_*.csv（98 只 × 10 个程式）
+- docs/img/topic02_rules.png、topic02_stats.png、topic02_600188SH.png、topic02_688019SH.png
+- 回放页 Step 10 认 L25@级别、出场代码与原文依据；build_replay.py / 本地服务 / step10_backtest_demo.py
+  加 long 数据源；docs/html/缠论算法回放_600188SH_L25.html
+
+文档：docs/topic02_L25_30分钟策略.md（新）；README、00、01、Step 10、专题 1 的交叉引用。
+全部测试在 Python 3.13 / 3.8 通过（285 项）。
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_0179MbzeMJLdiygPVmhMgx5f

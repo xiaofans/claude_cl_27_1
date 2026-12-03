@@ -1,0 +1,9 @@
+ zd:18.81 zg:19.68 dd:18.63 gg:19.68 leave_d:1 prev2_leave_force:3.315335796154212 leave_force:1.6740755822502746
+  start_time:1758  leave_start_time:1840  leave_end_time:1917  prev2_end_price:19.68  leave_end_price:20.29
+  size: 3 finished: 0 trend:0 level:1
+tails:[1840, 18.81, 1917, 20.29, 1]
+nowlow           19.90
+high          20.09
+od             0.00
+datetime    1918.00
+Name: 1200, dtype: float64

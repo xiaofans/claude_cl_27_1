@@ -1,0 +1,19 @@
+flowchart TD
+  S(["一根 1 分钟K线<br/>RecursiveAnalyzer.feed"]) --> A0["第 1 级（1 分钟）ChanAnalyzer：包含 → 分型 → 笔 → 线段<br/>→ 1 分钟中枢 → 走势类型 → 背驰（1 分钟 MACD）→ 买卖点<br/>只有这里画笔、线段（L63 第5段、2007-07-11 答疑7）"]
+  S --> MAC["各级的 MACD 每根都更新：5 分钟、30 分钟、日线<br/>（在 1 分钟K线上按交易时段分组，L63 第6段）"]
+  A0 --> T1{"线段变了吗？"}
+  T1 -- "没变" --> SKIP["上面各级不动"]
+  T1 -- "变了" --> MB["LevelMoveBuilder：1 分钟走势类型的分界点<br/>+ 9 段中枢 3+3+3 的分组点（L33 第2段）<br/>+ 最后一段之后到当下的极值 → 转折点（一上一下）"]
+  MB --> L2["第 2 级（5 分钟）：次级别走势（LevelMove，实体原地更新）<br/>→ PivotDetector：三段重叠 = 5 分钟中枢（L35 第4段）<br/>→ TrendTypeBuilder → DivergenceTracker（5 分钟 MACD，c 的下一层 = 1 分钟线段）→ BSPTracker"]
+  L2 --> T2{"5 分钟级别的<br/>次级别走势变了吗？"}
+  T2 -- "变了" --> L3["第 3 级（30 分钟）：5 分钟走势类型 → 次级别走势 → 中枢 → … （同一套组件）"]
+  L3 --> L4["第 4 级（日线）……数据够长才有中枢"]
+  L2 --> NEST["区间套 nest()：最高一级当下的离开 c → 下一级终点是同一个极值的 c′<br/>→ … → 1 分钟图里 c 的线段层、笔层（L27 第5段）"]
+  L3 --> NEST
+  NEST -.-> POST["事后：chain() 某一级的背驰点往下逐级同一个极值上的背驰点<br/>（L35 第13段 买卖点级别定理）"]
+  classDef act fill:#eaf1fb,stroke:#2a78d6,stroke-width:1.5px,color:#0b0b0b;
+  classDef warn fill:#fdf1ea,stroke:#eb6834,stroke-width:1.5px,color:#0b0b0b;
+  classDef post fill:#fafaf7,stroke:#c3c2b7,stroke-width:1.2px,color:#0b0b0b;
+  class A0,MB,L2,L3,L4,NEST,MAC act;
+  class SKIP warn;
+  class POST post;

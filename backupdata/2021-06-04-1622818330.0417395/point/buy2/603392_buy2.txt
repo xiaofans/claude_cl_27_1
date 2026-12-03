@@ -1,0 +1,9 @@
+ zd:214.0 zg:229.98 dd:204.27 gg:240.0 leave_d:-1 prev2_leave_force:3.1053424935501623 leave_force:3.6111111111111094
+  start_time:1698  leave_start_time:1837  leave_end_time:1886  prev2_end_price:204.27  leave_end_price:214.0
+  size: 3 finished: 0 trend:1 level:1
+tails:[1837, 240.0, 1886, 214.0, -1]
+nowlow          223.72
+high         224.81
+od             0.00
+datetime    1918.00
+Name: 1215, dtype: float64

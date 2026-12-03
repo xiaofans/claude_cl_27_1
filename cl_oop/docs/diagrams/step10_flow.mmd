@@ -1,0 +1,24 @@
+flowchart TD
+  S(["第 k 根 1 分钟K线<br/>Backtester.run 的一次循环"]) --> D{"新的一天？"}
+  D -- "是" --> AD["除权缺口检查：开盘越过涨跌停范围 → 自动后复权<br/>各账户 T+1 解冻、按昨收盘算涨跌停价"]
+  D -- "否" --> M
+  AD --> M["① 开盘撮合（每个策略自己的 Broker）<br/>买单过期？0 成交量？一字涨跌停？→ 先卖后买<br/>开盘价 ± 1 个价位，一手，佣金 / 印花税 / 过户费"]
+  M --> F["on_fill：程式记下成交"]
+  M --> ML["② RecursiveAnalyzer.feed：各级结构更新到第 k 根收盘<br/>（只在 1 分钟K线上画线段，级别由递归得到，Step 9；<br/>route=multi 时是多周期联立，对照）"]
+  ML --> MK["③ 收盘计价：权益 = 现金 + 持股 × 收盘价"]
+  MK --> ST["④ 每个策略的 on_bar(ctx)：只看第 k 根收盘及以前的结构"]
+  ST --> CP{"ChanProgram"}
+  CP -- "空仓" --> IN["入场：这根K线上刚成立的买点<br/>B1 · B2 · B3（第一个中枢）· B3A · PB<br/>B3N（小一级的买点 = 三买的回试低点）· NEST（区间套）"]
+  CP -- "持仓" --> EX["出场，按顺序：E4 依据没有了 / 点位被跌破<br/>（E1N 小一级提前看到不能新高）<br/>E3 二卖、三卖 · E2 一卖、盘卖先卖一半<br/>E1 新的次级别向上不能新高或盘整背驰"]
+  ST --> SL["SameLevelProgram：L38 第8段<br/>次级别走势结束 → 向上段 / 向下段的下一步"]
+  IN --> O["下单 → 第 k+1 根开盘成交"]
+  EX --> O
+  SL --> O
+  O -.-> M
+  ST -.-> N["ctx.note：每个决定的理由（引用原文）<br/>→ 报告、回放页 Step 10"]
+  classDef act fill:#eaf1fb,stroke:#2a78d6,stroke-width:1.5px,color:#0b0b0b;
+  classDef warn fill:#fdf1ea,stroke:#eb6834,stroke-width:1.5px,color:#0b0b0b;
+  classDef post fill:#fafaf7,stroke:#c3c2b7,stroke-width:1.2px,color:#0b0b0b;
+  class M,ML,MK,ST,IN,SL act;
+  class EX,AD warn;
+  class N,F post;

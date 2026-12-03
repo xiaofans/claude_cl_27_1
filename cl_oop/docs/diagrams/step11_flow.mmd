@@ -1,0 +1,27 @@
+flowchart TD
+  S(["次级别走势变了一次（1 分钟级别是线段，往上是下一级走势类型的连接）<br/>SameLevelTracker.update(走势, MACD, at)"]) --> K["从变化的那段线段往回：后一段已结束、决定它的线段在变化之前、<br/>MACD 已走完的段原样保留，其余重算"]
+  K --> SC["scan_unit：从一段的第一段线段 x1 起（方向 d）"]
+  SC --> MIN{"x1 x2 x3 重叠，且 x3 对 x1<br/>不创新高 / 盘整背驰？"}
+  MIN -- "是" --> E1["最小的一段：结束于 x3<br/>（六段 = 3 + 3，L38 第3段）"]
+  MIN -- "否" --> PV{"(x2, x3, x4) 下上下重叠？"}
+  PV -- "否" --> SH["往后挪两段，进入段换成 x3<br/>（L39 第4段）"] --> PV
+  PV -- "是" --> EXP{"与前一个中枢的<br/>震荡区间重叠？"}
+  EXP -- "是" --> E4["扩张：结束于两者之间的极值<br/>（L38 答疑12）"]
+  EXP -- "否" --> CMP{"离开段 c 对进入段 b"}
+  CMP -- "不创新高" --> E2["结束于此前的极值<br/>（2007-05-21 答疑4）"]
+  CMP -- "创新高、力度弱" --> E3["背驰：结束于 c<br/>一个中枢盘整背驰 / 两个以上趋势背驰"]
+  CMP -- "力度不弱" --> R{"回头 r 碰到<br/>震荡区间？"}
+  R -- "是" --> E5["结束于 c：回到中枢 / 回到震荡区间<br/>（L43 第13段）"]
+  R -- "否：第三类买点" --> PV
+  E1 & E2 & E3 & E4 & E5 --> OV{"下一段结束之前，价格越过<br/>这段的极值？"}
+  OV -- "是" --> RS["推翻：这段继续，下一段作废；<br/>越过之前的位置不能再结束；不连锁<br/>（L42 答疑16）"] --> SC
+  OV -- "否" --> NX["下一段从这段的终点开始（方向 −d）"] --> SC
+  NX -.-> CF["确认：后一段已结束、线段已确认、MACD 已走完"]
+  RS -.-> EV["事件：ended · overturned · removed · opened · confirmed<br/>→ ChanAnalyzer 'same_level'、程式（RV / RV-）、回放页 Step 11"]
+  CF -.-> EV
+  classDef act fill:#eaf1fb,stroke:#2a78d6,stroke-width:1.5px,color:#0b0b0b;
+  classDef warn fill:#fdf1ea,stroke:#eb6834,stroke-width:1.5px,color:#0b0b0b;
+  classDef post fill:#fafaf7,stroke:#c3c2b7,stroke-width:1.2px,color:#0b0b0b;
+  class E1,E2,E3,E4,E5 act;
+  class RS warn;
+  class EV,CF post;

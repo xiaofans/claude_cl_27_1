@@ -1,0 +1,57 @@
+sequenceDiagram
+  autonumber
+  participant U as 调用者（回测 / 实盘 / 可视化）
+  participant A as ChanAnalyzer
+  participant M as KLineMerger
+  participant F as FractalDetector
+  participant S as StrokeBuilder
+  participant G as SegmentBuilder
+  participant P as PivotDetector
+  participant T as TrendTypeBuilder
+  participant D as DivergenceTracker
+  participant B as BSPTracker
+  participant L as 订阅者（策略）
+  U->>A: feed(bar)
+  A->>A: 规整价格（price_decimals）、编号 → RawBar
+  A->>A: MACD：K线图周期 + 背驰用的周期（auto：5min→30min）各更新一根
+  A->>M: update(raw)
+  alt 与最后一根合并K线有包含
+    M-->>A: MergeEvent(MERGE)：只改最后一根
+  else 无包含
+    M-->>A: MergeEvent(NEW)：前一根定型（final），追加新K线
+  end
+  A->>F: update(bars, event)
+  opt event 是 NEW，且倒数第二根是方向转折
+    F-->>A: 新 Fractal（一经出现永不改变）
+  end
+  A->>S: update(bars, merge_event, fractal)
+  opt 有新分型
+    S->>S: L77 步骤：START / MOVE_START / EXTEND / NEW / UNDO / IGNORE
+  end
+  S->>S: 计算 L91 笔状态，StateTracker 记录变化
+  S-->>A: StrokeUpdate(event, state, state_changed)
+  opt 笔的划分变了（新笔 / 延伸 / 撤销）
+    A->>G: update(stroke_builder)
+    G->>G: 找到第一个变了的端点，退回"第一次读它之前"的快照，往后重新划分
+    G->>G: 端点 P[0..f] 不会再变（笔的确认定理）→ f+1 处快照里固定的线段 = 已确认
+    G-->>A: SegmentEvent（新结束 / 推翻 / 继续 / 确认……，都是当时的快照）
+  end
+  opt 线段变了
+    A->>P: update(segments, at)
+    P->>P: 从尾部找第一个变了的段，只保留完全依赖它之前各段的中枢，从最后保留的那个的回试段起重新检测
+    P->>P: 回试段已确认 → 中枢已确认；前三段已确认 → 区间不再变
+    P-->>A: PivotEvent（成立 / 延伸 / 离开 / 第三类买卖点 / 结束 / 确认……，都是当时的快照）
+    A->>T: update(segments, pivots, at)
+    T-->>A: TrendEvent（从第一个没确认的走势类型接着分解）
+  end
+  opt 笔变了
+    A->>D: update(segments, strokes, pivots, trend_types, at)
+    D->>D: 最后一个中枢的离开：c 对 b、趋势 / 盘整、状态、区间套；上一次离开的结局
+    D-->>A: DivergenceEvent（每条记录的变化，带出处）
+    A->>B: update(segments, pivots, divergence_tracker, event, at)
+    B->>B: 当下的离开与还在看的离开 → 第一类 / 盘整背驰点、第二类；从第一个没定局的中枢起 → 第三类
+    B-->>A: BSPEvent（出现 / 移动 / 成立 / 确认 / 失效 / 撤销 / 改类 / 结局，带出处）
+  end
+  A-->>L: 事件 'fractal' / 'stroke' / 'stroke_state' / 'segment' / 'pivot' / 'trend_type' / 'divergence' / 'bsp' / 'bar'
+  A-->>U: UpdateResult(raw, merge, fractal, stroke, state, segment, pivot, trend, divergence, bsp)
+  Note over U,B: 多周期联立（Step 9，MultiLevelAnalyzer）：最小周期的 ChanAnalyzer 处理完这一根 → BarAggregator 交出走完的大周期K线 → 那一级的 ChanAnalyzer 也走一遍上面这一套 → StateMatrix 记下各级笔状态的变化，live_chain 重算当下的区间套 → 事件 'matrix' / 'nest' / 'bar'

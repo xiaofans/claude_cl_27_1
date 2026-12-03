@@ -1,0 +1,9 @@
+ zd:85.9 zg:94.93 dd:80.45 gg:108.44 leave_d:1 prev2_leave_force:2.544166250564711 leave_force:2.09953465537862
+  start_time:1367  leave_start_time:1744  leave_end_time:1904  prev2_end_price:108.44  leave_end_price:100.55
+  size: 7 finished: 0 trend:0 level:1
+tails:[1744, 80.45, 1904, 100.55, 1]
+nowlow           92.50
+high          93.64
+od             0.00
+datetime    1918.00
+Name: 1330, dtype: float64

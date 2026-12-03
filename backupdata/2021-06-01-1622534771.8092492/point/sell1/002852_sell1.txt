@@ -1,0 +1,9 @@
+ zd:12.96 zg:14.32 dd:11.28 gg:14.32 leave_d:1 prev2_leave_force:7.092198581560288 leave_force:4.490487755515077
+  start_time:1634  leave_start_time:1787  leave_end_time:1885  prev2_end_price:14.32  leave_end_price:16.51
+  size: 3 finished: 0 trend:-1 level:1
+tails:[1787, 12.96, 1885, 16.51, 1]
+nowlow           15.22
+high          15.34
+od             0.00
+datetime    1918.00
+Name: 1085, dtype: float64

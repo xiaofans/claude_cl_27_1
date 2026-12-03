@@ -1,0 +1,38 @@
+flowchart TD
+  S(["新分型 c（Step 2 刚确认）"]) --> P0{"已有端点？"}
+  P0 -- 没有 --> START["START<br/>c 作为第一笔的候选起点"]
+  P0 -- 有 --> T{"c 与最后端点 E<br/>同类？"}
+  T -- 同类 --> B{"c 比 E<br/>更极端？"}
+  B -- "否（含相等）" --> IG1["IGNORE 不比 E 更极端<br/>相等保留先出现的（L77 第19、21段）"]
+  B -- 是 --> H{"已有笔？"}
+  H -- 没有 --> MS["MOVE_START<br/>候选起点移到 c"]
+  H -- 有 --> V1{"前一端点 → c<br/>仍能成笔？"}
+  V1 -- 是 --> EXT["EXTEND<br/>最后一笔延伸到 c（L77 步骤二）"]
+  V1 -- 否 --> IG2["IGNORE 延伸后不成笔（罕见）"]
+  T -- 反类 --> C{"E → c 能成一笔？<br/>距离 · 价格 · 极值"}
+  C -- 是 --> NEW["NEW<br/>新的一笔 E → c（L77 步骤三）"]
+  C -- 否 --> X{"c 越过了<br/>最后一笔的起点？"}
+  X -- 否 --> IG3["IGNORE 给出原因<br/>（L69 第2段：打 X）"]
+  X -- 是 --> F{"最后一笔是第一笔？"}
+  F -- 是 --> US["UNDO_START<br/>撤销第一笔，候选起点移到 c"]
+  F -- 否 --> Q{"最后一笔终点越过<br/>再前一笔的起点？"}
+  Q -- 是 --> IG4["IGNORE 撤销做不成<br/>（前一笔的起点会不是极值）"]
+  Q -- 否 --> V2{"再前一端点 → c<br/>能成笔？"}
+  V2 -- 否 --> IG5["IGNORE 撤销做不成<br/>（延伸后不成笔）"]
+  V2 -- 是 --> UNDO["UNDO（边角情形①）<br/>撤销最后一笔，前一笔延伸到 c"]
+  START --> R
+  MS --> R
+  EXT --> R
+  NEW --> R
+  US --> R
+  UNDO --> R["端点变了：重算 E 之后的区间极值；<br/>刷新各笔状态（进行中 / 已结束 / 已确认）"]
+  R --> E2(["返回 StrokeEvent；之后计算 L91 笔状态"])
+  IG1 --> E2
+  IG2 --> E2
+  IG3 --> E2
+  IG4 --> E2
+  IG5 --> E2
+  classDef act fill:#eaf1fb,stroke:#2a78d6,stroke-width:1.5px,color:#0b0b0b;
+  classDef ign fill:#f4f4f0,stroke:#a9a7a0,color:#52514e;
+  class START,MS,EXT,NEW,US,UNDO act;
+  class IG1,IG2,IG3,IG4,IG5 ign;

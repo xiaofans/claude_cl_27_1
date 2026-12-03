@@ -1,0 +1,33 @@
+classDiagram
+  direction LR
+  class DataSource {
+    <<abstract>>
+    +get_bars(code, freq, start, end) DataFrame
+  }
+  class LocalCsvSource {
+    +root
+    +available_codes()
+  }
+  class TushareSource {
+    <<adapter>>
+    +pages
+    +fast
+  }
+  class TSDataSource {
+    <<clfree 现有>>
+    +getStockInfoFreq(code, s, e, freq, page)
+  }
+  class Resampler {
+    +resample(df, freq)$ DataFrame
+  }
+  class normalize_frame {
+    <<function>>
+    time open high low close volume
+  }
+  DataSource <|-- LocalCsvSource
+  DataSource <|-- TushareSource
+  TushareSource o-- TSDataSource : 委托（token、分页不重写）
+  LocalCsvSource ..> Resampler : 1min 合成其它周期
+  TushareSource ..> Resampler : 周线、月线由前复权日线合成
+  LocalCsvSource ..> normalize_frame
+  TushareSource ..> normalize_frame

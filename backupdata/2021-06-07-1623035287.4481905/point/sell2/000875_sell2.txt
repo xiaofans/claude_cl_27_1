@@ -1,0 +1,9 @@
+ zd:4.43 zg:4.45 dd:4.24 gg:5.77 leave_d:1 prev2_leave_force:8.175218107498015 leave_force:2.1389089161259296
+  start_time:1180  leave_start_time:1716  leave_end_time:1892  prev2_end_price:5.77  leave_end_price:5.27
+  size: 6 finished: 0 trend:0 level:1
+tails:[1716, 4.38, 1892, 5.27, 1]
+nowlow            5.11
+high           5.15
+od             0.00
+datetime    1918.00
+Name: 834, dtype: float64

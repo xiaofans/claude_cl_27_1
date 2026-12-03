@@ -1,0 +1,10 @@
+安装mysql
+    https://www.runoob.com/mysql/mysql-install.html
+安装java
+    https://cloud.tencent.com/developer/article/1447083
+安装conda
+    https://www.jianshu.com/p/47ed480daccc
+
+安装python3.6
+
+开启端口

@@ -1,0 +1,206 @@
+classDiagram
+  direction TB
+  class Stage~T~ {
+    <<abstract>>
+    +ChanConfig config
+    +items: List~T~
+    +update(change)*
+    +reset()
+  }
+  class KLineMerger {
+    +bars: List~MergedBar~
+    +update(raw) MergeEvent
+  }
+  class FractalDetector {
+    +fractals: List~Fractal~
+    +update(bars, event) Fractal
+  }
+  class StrokeBuilder {
+    +StrokeRule rule
+    +StateTracker tracker
+    +strokes, endpoints, state
+    +counts
+    +update(bars, merge_event, fractal) StrokeUpdate
+    +process(bars, fractals) List~Stroke~
+  }
+  class StrokeRule {
+    <<strategy>>
+    +gap_problem(a, b) IgnoreReason or None
+  }
+  class StateTracker {
+    +state: StrokeState
+    +log: List~StateTransition~
+    +record(at, state) bool
+    +segments()
+  }
+  class StrokeEvent {
+    <<value object>>
+    +action, fractal, anchor
+    +stroke, removed, replaced
+    +reason, undo_note
+    +explain()
+  }
+  class OldStrokeRule
+  class NewStrokeRule
+  class SegmentBuilder {
+    +segments, endpoints, stats, counts
+    +update(stroke_builder, at) SegmentUpdate
+    +process(endpoints, permanent) List~Segment~
+    -_sync() 退回快照
+    -_run() 划分过程
+    -_publish() 线段对象与事件
+  }
+  class SegmentEvent {
+    <<value object>>
+    +ended, removed, confirmed
+    +opened, extended, reopened
+    +revoked, kept, kept_start
+    +explain()
+  }
+  class _State {
+    <<snapshot>>
+    +legs, fixed
+    +s, d, peak, over, k
+  }
+  class PivotDetector {
+    +source: segment / stroke
+    +level, pivots, counts
+    +update(moves, at) PivotUpdate
+    +process(moves) List~Pivot~
+    -_refresh() 状态、第三类买卖点、关系
+    -_event() 与上一次的快照比较
+  }
+  class PivotEvent {
+    <<value object>>
+    +formed, removed, extended
+    +left, third, ended, reopened
+    +zone_confirmed, confirmed, upgraded
+    +explain()
+  }
+  class TrendTypeBuilder {
+    +level, trend_types, groups, counts
+    +decomposer（默认 decompose：标准分解）
+    +update(segments, pivots, at) TrendUpdate
+    +process(segments, pivots)
+    +decomposition() 盘整+盘整合成扩张
+    -_decompose() 从第一个没确认的接着分解
+    -_refresh() 进行中 / 已结束 / 已确认
+    -_event() 与上一次的快照比较
+  }
+  class TrendEvent {
+    <<value object>>
+    +formed, removed, changed
+    +ended, reopened, confirmed, grouped
+    +explain()
+  }
+  class MacdCalculator {
+    +period, base（大周期时按组）
+    +update(raw) MacdPoint
+    +force(a, b, d) Force
+    +extreme(a, b), series()
+  }
+  class DivergenceTracker {
+    +macd（中枢层、线段层）, inner_macd（笔层）
+    +zero_ratio, records, current, leave
+    +update(segments, strokes, pivots, units, at) DivergenceUpdate
+    -_outcome() 回到中枢 / 扩张 / 延伸 / 反向 / 撤销
+  }
+  class DivergenceEvent {
+    <<value object>>
+    +opened, changed, rekinded
+    +nested, closed, settled
+    +text（带出处）
+  }
+  class BSPTracker {
+    +macd（线段层，跟背驰跟踪器）
+    +points, live, of_kind()
+    +update(segments, pivots, divergence, event, at) BSPUpdate
+    -_record() 第一类、盘整背驰点、第二类
+    -_thirds() 第三类
+  }
+  class BSPEvent {
+    <<value object>>
+    +added, moved, changed
+    +rekinded, settled
+    +text（带出处）
+  }
+  class ChanAnalyzer {
+    <<facade>>
+    +feed(bar) UpdateResult
+    +feed_dataframe(df)
+    +on(event, callback)
+    +merged_bars, fractals, ...
+  }
+  class MultiLevelAnalyzer {
+    <<facade>>
+    +freqs, levels: 每个周期一个 ChanAnalyzer
+    +aggs: 每个大周期一个 BarAggregator
+    +matrix: StateMatrix
+    +feed(bar) MultiUpdate
+    +iter_feed(df), feed_dataframe(df)
+    +pairs(), nest(), chain(), links()
+    +turn_checks(), sweep(), small_to_large()
+    +bar_span(), base_index(), level_index(), extreme_base()
+  }
+  class BarAggregator {
+    +freq, pending
+    +update(bar, index) 走完的大周期K线
+    +flush()
+  }
+  class StateMatrix {
+    +states, log, by_level
+    +record(), state_at(), visited()
+    +pairs() 相邻两级的组合
+  }
+  class ChanConfig {
+    <<frozen dataclass>>
+    +price_decimals
+    +first_merge_direction
+    +stroke_mode
+    +stroke_undo_on_exceed
+    +stroke_require_extreme_end
+    +segment_extreme_endpoints
+    +stroke_pivots
+    +macd, divergence_macd
+    +divergence_zero_ratio
+  }
+  Stage <|-- KLineMerger
+  Stage <|-- FractalDetector
+  Stage <|-- StrokeBuilder
+  Stage <|-- SegmentBuilder
+  Stage <|-- PivotDetector
+  Stage <|-- TrendTypeBuilder
+  Stage <|-- MacdCalculator
+  Stage <|-- DivergenceTracker
+  Stage <|-- BSPTracker
+  StrokeRule <|-- OldStrokeRule
+  StrokeRule <|-- NewStrokeRule
+  StrokeBuilder o-- StrokeRule
+  StrokeBuilder *-- StateTracker
+  StrokeBuilder ..> StrokeEvent : 每个分型产生一个
+  SegmentBuilder ..> SegmentEvent : 笔每变一次产生一个
+  SegmentBuilder *-- _State : 当前状态 + 每个端点第一次读之前的快照
+  SegmentBuilder ..> StrokeBuilder : 读端点、笔的确认程度
+  PivotDetector ..> PivotEvent : 段每变一次产生一个
+  PivotDetector ..> SegmentBuilder : 读线段（Move 接口；笔的类中枢读笔）
+  TrendTypeBuilder ..> PivotDetector : 读线段与中枢
+  TrendTypeBuilder ..> TrendEvent : 线段每变一次产生一个
+  DivergenceTracker ..> TrendTypeBuilder : 读线段、笔、中枢、走势类型
+  DivergenceTracker o-- MacdCalculator : 两个周期
+  DivergenceTracker ..> DivergenceEvent : 笔每变一次产生一个
+  BSPTracker ..> DivergenceTracker : 读当下的离开、记录与事件
+  BSPTracker ..> PivotDetector : 读中枢与第三类买卖点
+  BSPTracker ..> BSPEvent : 笔每变一次产生一个
+  ChanAnalyzer *-- KLineMerger
+  ChanAnalyzer *-- FractalDetector
+  ChanAnalyzer *-- StrokeBuilder
+  ChanAnalyzer *-- SegmentBuilder
+  ChanAnalyzer *-- PivotDetector : 线段中枢 + 可选的笔类中枢
+  ChanAnalyzer *-- TrendTypeBuilder
+  ChanAnalyzer *-- MacdCalculator : K线图周期 + 背驰用的周期
+  ChanAnalyzer *-- DivergenceTracker
+  ChanAnalyzer *-- BSPTracker
+  ChanAnalyzer --> ChanConfig
+  MultiLevelAnalyzer *-- ChanAnalyzer : 每个周期一个
+  MultiLevelAnalyzer *-- BarAggregator : 每个大周期一个
+  MultiLevelAnalyzer *-- StateMatrix : L91 笔状态矩阵

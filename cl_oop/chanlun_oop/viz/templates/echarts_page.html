@@ -1,0 +1,451 @@
+<title>__TITLE__</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* 布局：上面一条工具栏（可换行），下面整块是图（同 ESChartService4：K线 + 各级线段 + 中枢框 / 成交量 / MACD 三层）。
+   只有一套浅色：底色、K线红绿都沿用 ESChartService4，所以不跟随深色主题。 */
+:root {
+  --bg: #e4e4e4;          /* ESChartService4 的 bg_color */
+  --bar: #d9d9db;         /* 工具栏 */
+  --line: #c4c5c9;
+  --fg: #1f2329;
+  --muted: #555b63;
+  --field: #f7f7f8;
+  --accent: #3F48CC;      /* lines_l1 的蓝 */
+  --up: #ef232a;
+  --down: #14b143;
+  --ui: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", system-ui, sans-serif;
+  color-scheme: light;
+}
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 13px/1.45 var(--ui); }
+.app { display: flex; flex-direction: column; height: 100%; }
+.bar { background: var(--bar); border-bottom: 1px solid var(--line);
+  padding-block: 6px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.grp { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; min-width: 0; }
+.grp + .grp { border-left: 1px solid var(--line); padding-left: 14px; }
+label { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); white-space: nowrap; }
+input, select, button { font: inherit; color: var(--fg); background: var(--field); border: 1px solid var(--line); border-radius: 3px; padding: 2px 6px; height: 26px; box-sizing: border-box; }
+input[type=checkbox] { height: auto; accent-color: var(--accent); }
+input#f-code { width: 7.5em; } input#f-date { width: 6.5em; } input#f-bars { width: 6.5em; }
+button { background: var(--accent); color: #fff; border-color: var(--accent); cursor: pointer; padding: 2px 12px; }
+button.plain { background: var(--field); color: var(--fg); border-color: var(--line); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.info { padding-block: 3px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap; gap: 2px 18px; }
+.info b { color: var(--fg); font-weight: 600; }
+.legend-key { display: inline-flex; align-items: center; gap: 4px; }
+.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; vertical-align: middle; }
+.box { display: inline-block; width: 12px; height: 9px; vertical-align: middle; }
+#chart { flex: 1 1 0; min-height: 520px; min-width: 0; overflow: hidden; }
+.static-note { color: var(--muted); }
+@media (max-width: 640px) { .grp + .grp { border-left: 0; padding-left: 0; } }
+</style>
+
+<div class="app">
+  <form class="bar" id="form" method="get" action="cl" autocomplete="off">
+    <div class="grp" id="g-data">
+      <label for="f-code">代码</label><input id="f-code" name="code" list="codes" value="">
+      <datalist id="codes"></datalist>
+      <label for="f-date">日期</label><input id="f-date" name="date" placeholder="YYYYMMDD" value="">
+      <label for="f-freq">周期</label><select id="f-freq" name="freq"><option>1min</option><option>5min</option><option>30min</option></select>
+      <label for="f-src">数据</label><select id="f-src" name="src"><option value="auto">自动</option><option value="long">本地长数据</option><option value="local">本地数据</option><option value="tushare">tushare</option></select>
+      <label for="f-bars">根数</label><input id="f-bars" name="bars" value="">
+      <label for="f-depth">级别数</label><select id="f-depth" name="depth"><option>3</option><option>4</option><option>5</option></select>
+      <label for="f-bi">笔</label><select id="f-bi" name="bi"><option value="old">旧笔</option><option value="new">新笔</option></select>
+      <label for="f-seg" title="线段的划分方式：标准模式按原文 L79、L81 的例题（分型成立线段就结束，新的一段出生就是三笔）；旧做法是 2026-11-13 之前的暂定结束、可推翻">线段</label><select id="f-seg" name="seg"><option value="std">标准模式</option><option value="std0">标准·不并第三元素</option><option value="old">旧做法</option><option value="v3">chan_v3</option></select>
+      <label for="f-start" title="划分从哪里开始（L78 第8段）。填开始日期（YYYYMMDD）：从那天的最高点或最低点开始——取此前更久没出现过的那个（那天是新低就从最低点，是新高就从最高点），换结束日期起点不变，取数从开始日期前 60 个交易日起、根数不再截；空着：数据前 1/4 的最高点、最低点里此后一直没被越过的那个（显著高低点，换日期时可能换）；填 first：从第一根K线开始。之前的K线照画、不参与划分">开始日期</label><input id="f-start" name="start" placeholder="空着=显著高低点" size="12" value="">
+      <input type="hidden" name="target" id="h-target"><input type="hidden" name="macd" id="h-macd">
+      <input type="hidden" name="bsp" id="h-bsp"><input type="hidden" name="strokes" id="h-strokes"><input type="hidden" name="labels" id="h-labels">
+      <input type="hidden" name="marks" id="h-marks">
+      <button type="submit" id="f-go">载入</button>
+    </div>
+    <div class="grp" id="g-view">
+      <label for="v-target">目标级别</label><select id="v-target"></select>
+      <label for="v-macd">MACD</label><select id="v-macd"><option value="bar">K线周期</option><option value="level">目标级别周期</option></select>
+      <label for="v-bsp">买卖点</label><select id="v-bsp"><option value="live">有效的</option><option value="all">含失效</option><option value="none">不显示</option></select>
+      <label><input type="checkbox" id="v-strokes">笔</label>
+      <label><input type="checkbox" id="v-labels">价格标注</label>
+      <label title="线段的终点（起点）不是段内最高、最低点时，把那个点画成小菱形"><input type="checkbox" id="v-marks">段内极值</label>
+      <button type="button" class="plain" id="v-now">回到当下结构</button>
+    </div>
+  </form>
+  <div class="info" id="info"></div>
+  <div id="chart"></div>
+</div>
+
+__ECHARTS__
+<script>
+const MODEL = __MODEL__;
+const BOOT = __BOOT__;
+
+/* ------------------------------------------------------------ 解码（与 echarts_model.decode_bars 相同） */
+const pad = (x) => (x < 10 ? '0' : '') + x;
+function decodeBars(b) {
+  const n = b.dt.length, sc = Math.pow(10, b.dec);
+  const t = new Array(n), o = new Float64Array(n), h = new Float64Array(n), l = new Float64Array(n), c = new Float64Array(n);
+  let m = b.t0, acc = 0, day = -1, dayStr = '';
+  for (let i = 0; i < n; i++) {
+    if (i) m += b.dt[i];
+    const d = Math.floor(m / 1440);
+    if (d !== day) { const dt = new Date(d * 86400000); dayStr = dt.getUTCFullYear() + '-' + pad(dt.getUTCMonth() + 1) + '-' + pad(dt.getUTCDate()); day = d; }
+    const mm = m - d * 1440;
+    t[i] = dayStr + ' ' + pad(Math.floor(mm / 60)) + ':' + pad(mm % 60);
+    acc += b.c[i];
+    c[i] = acc / sc; o[i] = (acc + b.o[i]) / sc; h[i] = (acc + b.h[i]) / sc; l[i] = (acc + b.l[i]) / sc;
+  }
+  return { t, o, h, l, c, v: b.v, n, dec: b.dec };
+}
+/* 与 core/macd.py（echarts_model.macd_series）相同：EMA 从第一组收盘价起算，DIF₀ = DEA₀ = 0，柱子 = 2 × (DIF − DEA)。
+   groups 给出时（级别对应的周期），每组用最后一根的收盘价，组内各根都画这一组的值。 */
+function macdSeries(close, groups) {
+  const n = close.length;
+  let first;
+  if (!groups) { first = null; } else { first = new Int32Array(groups.length); let a = 0; for (let g = 0; g < groups.length; g++) { a += groups[g]; first[g] = a; } }
+  const G = first ? first.length : n;
+  const gd = new Float64Array(G), ge = new Float64Array(G);
+  const lastOf = (g) => (first ? (g + 1 < G ? first[g + 1] - 1 : n - 1) : g);
+  const af = 2 / 13, as = 2 / 27, ag = 2 / 10;
+  let ef = close[lastOf(0)], es = ef, eg = 0;
+  for (let g = 1; g < G; g++) {
+    const x = close[lastOf(g)];
+    ef += af * (x - ef); es += as * (x - es);
+    const d = ef - es; eg += ag * (d - eg);
+    gd[g] = d; ge[g] = eg;
+  }
+  const dif = new Array(n), dea = new Array(n), hist = new Array(n);
+  let g = 0;
+  for (let i = 0; i < n; i++) {
+    if (first) { while (g + 1 < G && first[g + 1] <= i) g++; } else { g = i; }
+    dif[i] = +gd[g].toFixed(5); dea[i] = +ge[g].toFixed(5); hist[i] = +(2 * (gd[g] - ge[g])).toFixed(5);
+  }
+  return { dif, dea, hist };
+}
+
+const B = decodeBars(MODEL.bars);
+const META = MODEL.meta, LEVELS = MODEL.levels, LINES = MODEL.lines;
+const candles = new Array(B.n), ma5 = new Array(B.n), up = new Uint8Array(B.n);
+{
+  let s = 0;
+  for (let i = 0; i < B.n; i++) {
+    candles[i] = [B.o[i], B.c[i], B.l[i], B.h[i]];
+    up[i] = B.c[i] > B.o[i] ? 1 : 0;                       // ESChartService4：收 > 开 为红
+    s += B.c[i]; if (i >= 5) s -= B.c[i - 5];
+    ma5[i] = i >= 4 ? +(s / 5).toFixed(B.dec) : '-';
+  }
+}
+const macdCache = {};
+function macdOf(key) {
+  if (!macdCache[key]) {
+    const lv = key === 'bar' ? null : LEVELS[+key];
+    macdCache[key] = macdSeries(B.c, lv ? lv.groups : null);
+  }
+  return macdCache[key];
+}
+
+/* ------------------------------------------------------------ 状态 */
+const KIND = { B1: '一买', S1: '一卖', B2: '二买', S2: '二卖', B3: '三买', S3: '三卖', PB: '盘买', PS: '盘卖' };
+const KIND_FULL = { B1: '第一类买点', S1: '第一类卖点', B2: '第二类买点', S2: '第二类卖点', B3: '第三类买点', S3: '第三类卖点', PB: '盘整背驰买点', PS: '盘整背驰卖点' };
+const BSP_STATE = ['候选', '已成立', '已确认', '失效', '撤销'];
+const PSTATE = ['延伸中', '已结束', '已确认'];
+const WIDTH = [1, 1.5, 2, 2.5, 3, 3, 3];
+const PIVOT_COLORS = [['#3396ff', '#9292D0'], ['#807900', '#92B9D0'], ['#c8b6ff', '#92bbd0']];   // 同 ESChartService4：目标 / 次级别 / 次次级别
+
+const ALIAS = { '1min': '1分钟', '5min': '5分钟', '15min': '15分钟', '30min': '30分钟', '60min': '60分钟', 'D': '日线', 'W': '周线', 'M': '月线' };
+function levelIndex(name) {
+  const nm = ALIAS[name] || name;
+  return LEVELS.findIndex((lv) => lv.name === nm);
+}
+const S = Object.assign({ target: '', macd: 'bar', bsp: 'live', strokes: false, labels: true, marks: true, zoom: null }, BOOT.state || {});
+let note = '';
+{
+  let ti = levelIndex(S.target || '30分钟');
+  const reached = META.reached;
+  if (ti < 0 || !LEVELS[ti].pivots.length) {           // 没有这一级或这一级还没有中枢：退到有中枢的最高一级
+    const want = S.target;
+    ti = reached.length ? levelIndex(reached[reached.length - 1]) : 0;
+    if (want) note = '（' + want + ' 级别' + (levelIndex(want) < 0 ? '没有递归到' : '还没有中枢') + '，改看 ' + LEVELS[ti].name + '）';
+  }
+  S.ti = ti;
+}
+
+/* ------------------------------------------------------------ 图元 */
+const fmt = (x) => (+x).toFixed(B.dec);
+function lineItems(k, labeled) {
+  const out = [];
+  for (const it of LINES[k].items) {
+    const [x0, y0, x1, y1, st, , sub] = it;
+    const a = { coord: [x0, y0], name: (sub ? '连接 ' : '') + fmt(y0) + '→' + fmt(y1) };
+    if (LINES[k].kind !== 'segment') {               // 线段一律实线（同 ESChartService4）
+      if (st === 0) a.lineStyle = { type: 'dashed' };               // 每层最后一段：还在走，虚线
+      else if (st === 1) a.lineStyle = { opacity: 0.5 };            // 已经结束、还没确认：实线，淡一些
+      if (sub) a.lineStyle = Object.assign(a.lineStyle || {}, { type: 'dotted', width: Math.max(1, WIDTH[k] - 0.5) });   // 连接：点线
+    }
+    out.push([a, { coord: [x1, y1] }]);
+  }
+  return out;
+}
+/* 线段里不在端点上的段内最高、最低点（echarts_model._segment_marks）：标准模式下线段的终点可以不是段内极值
+   （出生时合并成第一笔的那几笔里有更极端的价格，L79 上图的 4），出生后起点被越过的线段起点也不是（L78 第16段）。
+   画成线段颜色的空心小菱形；目标级别是最低一级、又开着价格标注时标出价格。 */
+function segmentMarks(ln, withPrice) {
+  return (ln.marks || []).map(([x, y, side, atStart]) => ({
+    coord: [x, y], symbolOffset: [0, side > 0 ? -5 : 5],
+    name: (side > 0 ? '段内最高 ' : '段内最低 ') + fmt(y) + (atStart ? '（起点一侧，L78）' : '（并入出生时的第一笔，L79）'),
+    label: { show: withPrice, formatter: fmt(y), position: side > 0 ? 'top' : 'bottom', distance: 2, fontSize: 9, color: ln.color },
+  }));
+}
+function strokeItems() {
+  return (MODEL.strokes || []).map(([x0, y0, x1, y1, st]) => [
+    Object.assign({ coord: [x0, y0], name: fmt(y0) + '→' + fmt(y1) }, st !== 2 ? { lineStyle: { type: 'dashed' } } : {}),
+    { coord: [x1, y1] }]);
+}
+/* 中枢框：目标级别的全部中枢；它最后一段次级别走势里的次级别中枢；次级别最后一段里的再下一级中枢（同 ESChartService4 target=30min）。 */
+function shownPivots(ti) {
+  const out = LEVELS[ti].pivots.map((p) => [0, ti, p]);
+  let k = ti;
+  for (let depth = 1; depth <= 2 && k - depth >= 0; depth++) {
+    const sub = ti - depth;
+    const own = LINES[sub + 1].items;                    // 构成第 sub+1 级中枢的走势；最后一段里看第 sub 级的中枢
+    if (!own.length) break;
+    let since = own[own.length - 1][0];
+    const subMoves = LINES[sub].items.filter((m) => m[0] >= since).length;
+    if (depth === 1 && subMoves < 3 && own.length >= 2) since = own[own.length - 2][0];   // ESChartService4：不到 3 段就从倒数第二段算
+    for (const p of LEVELS[sub].pivots) if (p[0] >= since) out.push([depth, sub, p]);
+  }
+  return out;
+}
+function pivotAreas(ti) {
+  const areas = [];
+  for (const [depth, li, p] of shownPivots(ti)) {
+    const [x0, x1, zd, zg, dd, gg, st, upg, idx, cnt] = p;
+    const [core, wave] = PIVOT_COLORS[depth];
+    areas.push([{ coord: [x0, zd], itemStyle: { color: core, opacity: depth ? 0.32 : 0.38 }, label: { show: false } },
+                { coord: [x1, zg] }]);
+    const name = 'ZG: ' + fmt(zg) + ' ZD: ' + fmt(zd) + '\n\nGG: ' + fmt(gg) + ' DD: ' + fmt(dd) + (upg ? '  9段+' : '');
+    areas.push([{ coord: [x0, dd], name, itemStyle: { color: wave, opacity: depth ? 0.18 : 0.26 }, label: { show: depth === 0 } },
+                { coord: [x1, gg] }]);
+  }
+  return areas;
+}
+function bspPoints(ti) {
+  if (S.bsp === 'none') return [];
+  const out = [];
+  for (const [x, price, kind, st, idx] of LEVELS[ti].bsps) {
+    if (st >= 3 && S.bsp !== 'all') continue;
+    const buy = kind[0] === 'B' || kind === 'PB';
+    const dead = st >= 3;
+    out.push({
+      coord: [x, price], value: KIND[kind] + (st === 0 ? '?' : dead ? '×' : ''),
+      name: LEVELS[ti].name + KIND_FULL[kind] + ' #' + idx + '（' + BSP_STATE[st] + '）',
+      symbolRotate: buy ? 180 : 0, symbolOffset: [0, buy ? '50%' : '-50%'],
+      label: { offset: [0, buy ? 4 : -2] },
+      itemStyle: { color: dead ? '#8a8f96' : buy ? '#d62728' : '#2ca02c', opacity: st === 0 || dead ? 0.55 : 1 },
+    });
+  }
+  return out;
+}
+
+/* 划分起点（META.start，L78 第8段）：一道竖的虚线；之前的K线照画、不参与划分。 */
+function startLine() {
+  const st = META.start;
+  if (!st || !(st[0] > 0) || st[0] >= B.t.length) return { data: [] };
+  const what = st[2] > 0 ? '最高点' : st[2] < 0 ? '最低点' : '';
+  return { animation: false, silent: true, symbol: ['none', 'none'],
+    label: { show: true, position: 'insideEndTop', formatter: '划分起点 ' + what, color: '#5a5f66', fontSize: 10 },
+    lineStyle: { color: '#7a7f86', width: 1, type: 'dashed', opacity: 0.9 }, data: [{ xAxis: B.t[st[0]] }] };
+}
+
+/* ------------------------------------------------------------ ECharts 配置 */
+function volLabel(v) { return v >= 1e8 ? (v / 1e8).toFixed(1) + '亿' : v >= 1e4 ? (v / 1e4).toFixed(0) + '万' : v; }
+function tooltip(params) {
+  const k = params.find((p) => p.seriesType === 'candlestick');
+  if (!k) return '';
+  const i = k.dataIndex;
+  const pc = i > 0 ? B.c[i - 1] : B.o[i];
+  const pct = ((B.c[i] / pc - 1) * 100).toFixed(2);
+  const col = B.c[i] >= pc ? 'var(--up)' : 'var(--down)';
+  const m = macdOf(S.macd === 'level' ? String(S.ti) : 'bar');
+  return '<div style="font-variant-numeric:tabular-nums">' + B.t[i] + '<br>' +
+    '开 ' + fmt(B.o[i]) + '　高 ' + fmt(B.h[i]) + '<br>低 ' + fmt(B.l[i]) + '　收 <b style="color:' + col + '">' + fmt(B.c[i]) +
+    '</b>（' + (pct > 0 ? '+' : '') + pct + '%）<br>量 ' + volLabel(B.v[i]) + '　MA5 ' + ma5[i] + '<br>' +
+    'DIF ' + m.dif[i] + '　DEA ' + m.dea[i] + '　柱 ' + m.hist[i] + '</div>';
+}
+function buildOption(zoom) {
+  const ti = S.ti;
+  const macdKey = S.macd === 'level' ? String(ti) : 'bar';
+  const m = macdOf(macdKey);
+  const lineSeries = [];
+  const legend = [];
+  if ((MODEL.strokes || []).length) {
+    legend.push('笔');
+    lineSeries.push({ name: '笔', type: 'line', data: [], silent: true, color: '#8a8a8a',
+      markLine: { animation: false, silent: true, symbol: ['none', 'none'], label: { show: false },
+        lineStyle: { color: '#8a8a8a', width: 1, opacity: 0.8, type: 'solid' }, data: S.strokes ? strokeItems() : [] } });
+  }
+  LINES.forEach((ln, k) => {
+    legend.push(ln.name);
+    const series = { name: ln.name, type: 'line', data: [], color: ln.color,
+      markLine: { animation: false, symbol: ['circle', 'none'], symbolSize: 3 + WIDTH[k],
+        label: { show: S.labels && k >= ti, position: 'middle', formatter: '{b}', color: 'blue', fontSize: 10 },
+        lineStyle: { color: ln.color, width: WIDTH[k], opacity: 0.95, type: 'solid' }, data: lineItems(k) } };   // ECharts 的 markLine 默认是虚线
+    if (S.marks && (ln.marks || []).length) {
+      series.markPoint = { animation: false, silent: true, symbol: 'diamond', symbolSize: 7,
+        itemStyle: { color: '#e4e4e4', borderColor: ln.color, borderWidth: 1.2 }, data: segmentMarks(ln, S.labels && k >= ti) };
+    }
+    lineSeries.push(series);
+  });
+  legend.push('MA5');
+  const selected = { '笔': S.strokes };
+  const wide = chart.getWidth() >= 900;                 // 窄屏不画图例（说明行里有），免得压住标题
+  return {
+    animation: false,
+    backgroundColor: '#e4e4e4',
+    title: { text: META.date + '-' + META.code + '-' + META.freq + (META.name ? ' ' + META.name : ''), left: 8, top: 4,
+      textStyle: { fontSize: 15, color: '#1f2329' },
+      subtext: '目标级别 ' + LEVELS[ti].name + note + '：' + (META.now[LEVELS[ti].name] || ''),
+      subtextStyle: { color: '#3a3f45', fontSize: 12, width: Math.max(200, chart.getWidth() - 40), overflow: 'break' } },
+    legend: { show: wide, data: legend, selected, right: 10, top: 6, itemWidth: 18, itemHeight: 8, textStyle: { fontSize: 11, color: '#1f2329' } },
+    tooltip: { trigger: 'axis', axisPointer: { type: 'line' }, formatter: tooltip, confine: true,
+      backgroundColor: 'rgba(250,250,250,0.94)', borderColor: '#c4c5c9', textStyle: { color: '#1f2329', fontSize: 12 } },
+    axisPointer: { link: [{ xAxisIndex: 'all' }] },
+    grid: [
+      { left: 62, right: 14, top: wide ? 64 : 92, bottom: '33%' },
+      { left: 62, right: 14, top: '70%', height: '9%' },
+      { left: 62, right: 14, top: '81%', height: '13%' },
+    ],
+    xAxis: [0, 1, 2].map((g) => ({ type: 'category', data: B.t, gridIndex: g, boundaryGap: false, scale: true,
+      axisLine: { onZero: false }, splitLine: { show: false }, min: 'dataMin', max: 'dataMax',
+      axisLabel: { show: g === 0, color: '#3a3f45' }, axisTick: { show: g === 0 } })),
+    yAxis: [
+      { scale: true, splitLine: { show: true, lineStyle: { color: '#cfd0d4' } }, axisLabel: { color: '#3a3f45' } },
+      { scale: true, gridIndex: 1, splitNumber: 2, splitLine: { show: false }, axisLabel: { color: '#3a3f45', formatter: volLabel } },
+      { scale: true, gridIndex: 2, splitNumber: 3, splitLine: { show: false }, axisLabel: { color: '#3a3f45' } },
+    ],
+    dataZoom: [
+      { type: 'inside', xAxisIndex: [0, 1, 2], start: zoom[0], end: zoom[1] },
+      { type: 'slider', xAxisIndex: [0, 1, 2], top: '96%', height: 18, start: zoom[0], end: zoom[1], textStyle: { color: '#3a3f45' } },
+    ],
+    series: [
+      { name: 'K线', type: 'candlestick', data: candles,
+        itemStyle: { color: '#ef232a', color0: '#14b143', borderColor: '#ef232a', borderColor0: '#14b143' },
+        markArea: { silent: true, animation: false, label: { color: '#1a1a6e', fontSize: 10 }, data: pivotAreas(ti) },
+        markPoint: { animation: false, symbol: 'pin', symbolSize: 34, label: { color: '#fff', fontSize: 10, formatter: '{c}' },
+          data: bspPoints(ti) },
+        markLine: startLine() },
+      ...lineSeries,
+      { name: 'MA5', type: 'line', data: ma5, smooth: true, showSymbol: false, lineStyle: { opacity: 0.5, width: 1 }, color: '#5470c6' },
+      { name: '成交量', type: 'bar', xAxisIndex: 1, yAxisIndex: 1, data: B.v,
+        itemStyle: { color: (p) => (up[p.dataIndex] ? '#ef232a' : '#14b143') } },
+      { name: 'MACD', type: 'bar', xAxisIndex: 2, yAxisIndex: 2, data: m.hist,
+        itemStyle: { color: (p) => (p.data >= 0 ? '#ef232a' : '#14b143') } },
+      { name: 'DIF', type: 'line', xAxisIndex: 2, yAxisIndex: 2, data: m.dif, showSymbol: false, lineStyle: { width: 1 }, color: '#2f2f2f' },
+      { name: 'DEA', type: 'line', xAxisIndex: 2, yAxisIndex: 2, data: m.dea, showSymbol: false, lineStyle: { width: 1 }, color: '#d48a00' },
+    ],
+  };
+}
+
+/* 默认视窗：目标级别倒数第二个中枢开始的地方（与 echarts_model.default_zoom 相同）。 */
+function defaultZoom(ti) {
+  const n = B.n, P = LEVELS[ti].pivots;
+  let x0 = 0;
+  if (P.length >= 2) x0 = P[P.length - 2][0];
+  else if (P.length) x0 = P[P.length - 1][0];
+  else { const it = LINES[ti].items; x0 = it.length >= 2 ? it[it.length - 2][0] : 0; }
+  return [Math.max(0, Math.floor(1000 * (x0 - 0.04 * (n - x0)) / Math.max(n, 1)) / 10), 100];
+}
+
+/* ------------------------------------------------------------ 页面 */
+const chart = echarts.init(document.getElementById('chart'), null, { renderer: 'canvas' });
+function currentZoom() {
+  const dz = (chart.getOption() || {}).dataZoom;
+  return dz && dz.length ? [dz[0].start, dz[0].end] : defaultZoom(S.ti);
+}
+function render(zoom) {
+  const z = zoom || currentZoom();
+  fillInfo();                                             // 先填说明行（它的高度决定图的高度）
+  syncHidden();
+  chart.setOption(buildOption(z), { notMerge: true, lazyUpdate: false });
+}
+function fillInfo() {
+  const lv = LEVELS[S.ti];
+  const live = lv.bsps.filter((b) => b[3] <= 2).slice(-3).map((b) => KIND[b[2]] + ' ' + B.t[b[0]] + ' ' + fmt(b[1]) + '（' + BSP_STATE[b[3]] + '）');
+  const srcName = { long: '本地长数据（前复权）', local: '本地数据', tushare: 'tushare' }[META.src] || META.src || '';
+  const key = LINES.map((ln) => '<span class="legend-key"><span class="sw" style="border-color:' + ln.color + '"></span>' + ln.name +
+    (ln.of ? '（构成' + ln.of + '中枢）' : '') + '</span>').join(' ');
+  const parts = [
+    '<span>数据 <b>' + srcName + '</b> ' + META.first + ' 至 ' + META.last + '，' + META.bars.toLocaleString() + ' 根' +
+      (META.seconds != null ? '，计算 ' + META.seconds + ' 秒' : '') + '</span>',
+    '<span>级别 ' + LEVELS.map((l) => l.name + '（' + l.pivots.length + ' 个中枢）').join(' → ') + '</span>',
+    segmentInfo(),
+    '<span>' + lv.name + ' 最近买卖点：' + (live.length ? live.join('；') : '无') + '</span>',
+    '<span>' + key + '　线段一律实线；走势：实线 已确认 · 淡色实线 已结束、待确认 · 虚线 最后一段还在走 · 点线 连接（次级别以下，不算一段走势）　' +
+      '<span class="box" style="background:#3396ff88"></span> ZG–ZD <span class="box" style="background:#9292D066"></span> GG–DD（目标级别）' +
+      ' <span class="box" style="background:#80790088"></span> 次级别 <span class="box" style="background:#c8b6ffaa"></span> 次次级别　' +
+      'MACD：' + (S.macd === 'level' ? lv.macd : LEVELS[0].macd + '（K线周期）') + '，柱子 = 2×(DIF−DEA)</span>',
+  ];
+  for (const n of META.notes || []) parts.push('<span>' + n + '</span>');
+  document.getElementById('info').innerHTML = parts.join('');
+}
+/* 说明行里的一项：线段用的是哪种划分，多少段的终点、起点不是段内极值。 */
+function segmentInfo() {
+  if (!META.segment_label) return '';
+  const [n, endOff, startOff] = META.segments || [LINES[0].items.length, 0, 0];
+  let text = '线段划分 <b>' + META.segment_label + '</b>，' + n.toLocaleString() + ' 段';
+  if (endOff || startOff) {
+    text += '；' + [endOff ? endOff + ' 段的终点' : '', startOff ? startOff + ' 段的起点' : ''].filter(Boolean).join('、') +
+      '不是段内极值' + (S.marks ? '（◇ 是段内的最高、最低点）' : '');
+  }
+  return '<span>' + text + '</span>';
+}
+function syncHidden() {
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v; };
+  set('h-target', LEVELS[S.ti].name); set('h-macd', S.macd); set('h-bsp', S.bsp);
+  set('h-strokes', S.strokes ? '1' : '0'); set('h-labels', S.labels ? '1' : '0'); set('h-marks', S.marks ? '1' : '0');
+}
+
+/* 工具栏 */
+{
+  const sel = document.getElementById('v-target');
+  LEVELS.forEach((lv, k) => { const o = document.createElement('option'); o.value = k; o.textContent = lv.name + (lv.pivots.length ? '' : '（无中枢）'); sel.appendChild(o); });
+  sel.value = S.ti;
+  sel.onchange = () => { S.ti = +sel.value; note = ''; render(); };
+  const mac = document.getElementById('v-macd'); mac.value = S.macd; mac.onchange = () => { S.macd = mac.value; render(); };
+  const bsp = document.getElementById('v-bsp'); bsp.value = S.bsp; bsp.onchange = () => { S.bsp = bsp.value; render(); };
+  const stk = document.getElementById('v-strokes'); stk.checked = !!S.strokes; stk.disabled = !(MODEL.strokes || []).length;
+  stk.onchange = () => { S.strokes = stk.checked; render(); };
+  const lab = document.getElementById('v-labels'); lab.checked = !!S.labels; lab.onchange = () => { S.labels = lab.checked; render(); };
+  const mk = document.getElementById('v-marks'); mk.checked = !!S.marks; mk.disabled = !(LINES[0].marks || []).length;
+  mk.onchange = () => { S.marks = mk.checked; render(); };
+  document.getElementById('v-now').onclick = () => render(defaultZoom(S.ti));
+  chart.on('legendselectchanged', (e) => { if (e.name === '笔') { S.strokes = e.selected['笔']; stk.checked = S.strokes; render(); } });
+
+  const P = BOOT.params || {};
+  const val = (id, v) => { const el = document.getElementById(id); if (el && v != null && v !== '') el.value = v; };
+  val('f-code', P.code || META.code); val('f-date', P.date || META.date); val('f-freq', P.freq || META.freq);
+  val('f-src', P.src || 'auto'); val('f-bars', P.bars || META.bars); val('f-depth', P.depth || META.depth); val('f-bi', P.bi || META.stroke_mode);
+  val('f-seg', P.seg || META.segment_mode);
+  val('f-start', P.start && P.start !== 'ext' ? P.start : '');
+  const dl = document.getElementById('codes');
+  for (const c of BOOT.codes || []) { const o = document.createElement('option'); o.value = c; dl.appendChild(o); }
+  if (!BOOT.server) {                                     // 静态页面：没有服务，换股票、换数据要用服务
+    const g = document.getElementById('g-data');
+    g.querySelectorAll('input,select,button').forEach((el) => { el.disabled = true; });
+    const s = document.createElement('span'); s.className = 'static-note'; s.textContent = '静态页面：换股票、日期要在本地服务里打开';
+    g.appendChild(s);
+    document.getElementById('form').addEventListener('submit', (e) => e.preventDefault());
+  } else {
+    document.getElementById('form').addEventListener('submit', () => { const b = document.getElementById('f-go'); b.textContent = '计算中…'; });
+  }
+}
+render(S.zoom != null && S.zoom !== '' ? [+S.zoom, 100] : defaultZoom(S.ti));
+chart.resize();
+let lastWide = chart.getWidth() >= 900;
+function onResize() {
+  chart.resize();
+  const wide = chart.getWidth() >= 900;
+  if (wide !== lastWide) { lastWide = wide; render(); }   // 宽窄切换：图例、标题的排法跟着变
+}
+if (window.ResizeObserver) new ResizeObserver(onResize).observe(document.getElementById('chart'));
+else window.addEventListener('resize', onResize);
+</script>

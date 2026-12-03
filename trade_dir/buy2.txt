@@ -1,0 +1,12 @@
+ zd:21.43 zg:23.27 dd:21.18 gg:24.49 leave_d:-1 prev2_leave_force:2.302954172313862 leave_force:2.154292392390982
+  start_time:1664  leave_start_time:1826  leave_end_time:1919  prev2_end_price:21.18  leave_end_price:21.43
+  size: 3 finished: 0 trend:1 level:1
+tails:[1826, 24.49, 1919, 21.43, -1]
+nowlow                          21.43
+high                         21.55
+od                               0
+datetime                      1919
+datetimeOri    2021-11-25 15:00:00
+open                         21.52
+close                        21.54
+Name: 1215, dtype: object

@@ -1,0 +1,9 @@
+ zd:10.24 zg:10.95 dd:10.24 gg:11.96 leave_d:-1 prev2_leave_force:2.0392922794117645 leave_force:9.646118721461185
+  start_time:1720  leave_start_time:1847  leave_end_time:1879  prev2_end_price:10.95  leave_end_price:9.26
+  size: 3 finished: 1 trend:1 level:1
+tails:[1879, 9.26, 1909, 9.8, 1]
+nowlow            9.50
+high           9.62
+od             0.00
+datetime    1918.00
+Name: 1060, dtype: float64

@@ -1,0 +1,9 @@
+ zd:35.12 zg:43.61 dd:32.96 gg:44.9 leave_d:-1 prev2_leave_force:6.818571183827307 leave_force:2.741973510404321
+  start_time:1644  leave_start_time:1788  leave_end_time:1898  prev2_end_price:32.96  leave_end_price:35.12
+  size: 3 finished: 0 trend:1 level:1
+tails:[1788, 43.61, 1898, 35.12, -1]
+nowlow           36.56
+high          37.25
+od             0.00
+datetime    1918.00
+Name: 1229, dtype: float64

@@ -1,0 +1,9 @@
+ zd:85.1 zg:85.3 dd:79.34 gg:94.8 leave_d:-1 prev2_leave_force:7.7657223226843435 leave_force:1.593640093786635
+  start_time:1752  leave_start_time:1855  leave_end_time:1904  prev2_end_price:79.34  leave_end_price:80.95
+  size: 4 finished: 0 trend:-1 level:1
+tails:[1855, 85.3, 1904, 80.95, -1]
+nowlow           85.67
+high          86.49
+od             0.00
+datetime    1918.00
+Name: 1116, dtype: float64

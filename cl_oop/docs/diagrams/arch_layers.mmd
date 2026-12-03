@@ -1,0 +1,41 @@
+flowchart TB
+  subgraph APP["应用层"]
+    direction LR
+    A1["策略接口 Strategy<br/>原文的操作程式 ChanProgram · SameLevelProgram · L39Program"]
+    A2["回测 Backtester<br/>逐K线、无未来函数、A 股规则"]
+    A3["可视化<br/>静态图 · 算法回放（Step 1–11）· 交互图"]
+    A4["服务<br/>本地回放服务 · 交互图表"]
+    A5["专题 topics<br/>L25 两个中枢的趋势 · 入场点"]
+  end
+  subgraph FACADE["门面层"]
+    direction LR
+    F1["ChanAnalyzer<br/>单一周期：feed(bar) → 各级结构"]
+    F2["RecursiveAnalyzer<br/>级别递归：1 分钟线段 → 5 分钟、30 分钟、日线级别<br/>各级视图接口同 ChanAnalyzer · 区间套"]
+    F3["MultiLevelAnalyzer（对照）<br/>多周期联立：每个周期一个 ChanAnalyzer · L91 笔状态矩阵"]
+  end
+  subgraph STAGES["处理组件层（Stage，每级一个类，增量更新）"]
+    direction LR
+    S0["MacdCalculator<br/>MACD · 一段的力度"]
+    S1["KLineMerger<br/>包含处理"] --> S2["FractalDetector<br/>分型"] --> S3["StrokeBuilder<br/>笔"] --> S4["SegmentBuilder<br/>线段"] --> S5["PivotDetector<br/>中枢"] --> S6["TrendTypeBuilder<br/>走势类型"] --> S7["DivergenceTracker<br/>背驰（当下跟踪）"] --> S8["BSPTracker<br/>买卖点（当下跟踪）"]
+    S9["SameLevelTracker<br/>同级别分解（可选）"]
+    S10["LevelMoveBuilder<br/>走势类型 → 上一级的次级别走势（3+3+3）"]
+  end
+  subgraph MODEL["领域模型层（值对象 / 实体）"]
+    direction LR
+    M1["RawBar"] --- M2["MergedBar"] --- M3["Fractal"] --- M4["«Move»<br/>Stroke ✓ · Segment ✓ · TrendType ✓ · LevelMove ✓ · SLUnit ✓"] --- M5["Pivot · PivotGroup"] --- M6["DivergenceRecord · Comparison<br/>Leg · Force"] --- M7["BSPoint<br/>BSKind · BSStatus"] --- M8["StateMatrix · MatrixChange · PairDiag<br/>CrossNest · NestNode · ChainNode"]
+  end
+  subgraph DATA["数据层"]
+    direction LR
+    D1["«DataSource»"] --> D2["TushareSource<br/>适配 TSDataSource"]
+    D1 --> D3["LocalCsvSource<br/>cl_testdata"]
+    D4["Resampler<br/>1min→5/30/60min·D·W·M"]
+    D5["BarAggregator<br/>逐根合成，走完才交出"]
+  end
+  APP --> FACADE --> STAGES --> MODEL
+  DATA --> FACADE
+  CFG["ChanConfig<br/>全部约定集中配置"] -.-> STAGES
+  classDef done fill:#eaf1fb,stroke:#2a78d6,stroke-width:2px,color:#0b0b0b;
+  classDef todo fill:#fcfcfb,stroke:#a9a7a0,stroke-dasharray:5 4,color:#52514e;
+  classDef part fill:#f3f7fd,stroke:#2a78d6,stroke-width:2px,stroke-dasharray:5 4,color:#0b0b0b;
+  class S0,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,F1,F2,F3,M1,M2,M3,M4,M5,M6,M7,M8,D1,D2,D3,D4,D5,CFG,A1,A2,A5 done;
+  class A3,A4 part;

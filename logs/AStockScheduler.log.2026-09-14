@@ -1,0 +1,2118 @@
+[2026-09-14 13:23:07,520][INFO][AStockScheduler] AStockScheduler 初始化完成
+[2026-09-14 13:23:07,597][INFO][AStockScheduler] 已添加任务：每3分钟（交易时间内）
+[2026-09-14 13:23:07,597][INFO][AStockScheduler] 已添加任务：每日 9:1 更新持仓分析
+[2026-09-14 13:23:07,597][INFO][AStockScheduler] 已添加任务：每日 15:1 更新持仓分析
+[2026-09-14 13:23:07,597][INFO][AStockScheduler] 已添加任务：每5秒（交易时间内）
+[2026-09-14 13:23:07,599][INFO][AStockScheduler] 调度器启动
+[2026-09-14 13:23:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:23:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:23:07,599][DEBUG][AStockScheduler] 交易时间判断 13:23:07.599279 -> True
+[2026-09-14 13:23:07,600][DEBUG][AStockScheduler] 交易时间判断 13:23:07.599279 -> True
+[2026-09-14 13:23:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:23:07.599279+08:00
+[2026-09-14 13:23:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:23:07.599279+08:00
+[2026-09-14 13:23:09,206][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:24:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:24:07,602][DEBUG][AStockScheduler] 交易时间判断 13:24:07.602030 -> True
+[2026-09-14 13:24:07,602][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:24:07.602030+08:00
+[2026-09-14 13:24:09,246][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:25:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:25:07,612][DEBUG][AStockScheduler] 交易时间判断 13:25:07.611196 -> True
+[2026-09-14 13:25:07,612][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:25:07.611196+08:00
+[2026-09-14 13:25:08,657][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:26:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:26:07,600][DEBUG][AStockScheduler] 交易时间判断 13:26:07.600932 -> True
+[2026-09-14 13:26:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:26:07.600932+08:00
+[2026-09-14 13:26:09,344][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:27:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:27:07,604][DEBUG][AStockScheduler] 交易时间判断 13:27:07.604596 -> True
+[2026-09-14 13:27:07,605][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:27:07.604596+08:00
+[2026-09-14 13:27:08,685][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:28:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:28:07,610][DEBUG][AStockScheduler] 交易时间判断 13:28:07.610404 -> True
+[2026-09-14 13:28:07,610][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:28:07.610404+08:00
+[2026-09-14 13:28:08,669][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:29:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:29:07,602][DEBUG][AStockScheduler] 交易时间判断 13:29:07.601421 -> True
+[2026-09-14 13:29:07,602][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:29:07.601421+08:00
+[2026-09-14 13:29:08,664][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:30:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:30:07,605][DEBUG][AStockScheduler] 交易时间判断 13:30:07.604281 -> True
+[2026-09-14 13:30:07,605][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:30:07.604281+08:00
+[2026-09-14 13:30:09,095][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:31:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:31:07,605][DEBUG][AStockScheduler] 交易时间判断 13:31:07.605342 -> True
+[2026-09-14 13:31:07,606][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:31:07.605342+08:00
+[2026-09-14 13:31:09,286][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:32:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:32:07,604][DEBUG][AStockScheduler] 交易时间判断 13:32:07.604205 -> True
+[2026-09-14 13:32:07,605][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:32:07.604205+08:00
+[2026-09-14 13:32:08,631][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:33:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:33:07,609][DEBUG][AStockScheduler] 交易时间判断 13:33:07.609249 -> True
+[2026-09-14 13:33:07,609][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:33:07.609249+08:00
+[2026-09-14 13:33:09,002][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:33:55,029][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:34:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:34:07,608][DEBUG][AStockScheduler] 交易时间判断 13:34:07.608398 -> True
+[2026-09-14 13:34:07,608][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:34:07.608398+08:00
+[2026-09-14 13:34:09,089][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:35:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:35:07,606][DEBUG][AStockScheduler] 交易时间判断 13:35:07.606157 -> True
+[2026-09-14 13:35:07,606][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:35:07.606157+08:00
+[2026-09-14 13:35:08,683][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:36:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:36:07,600][DEBUG][AStockScheduler] 交易时间判断 13:36:07.600825 -> True
+[2026-09-14 13:36:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:36:07.600825+08:00
+[2026-09-14 13:36:08,599][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:37:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:37:07,611][DEBUG][AStockScheduler] 交易时间判断 13:37:07.611643 -> True
+[2026-09-14 13:37:07,611][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:37:07.611643+08:00
+[2026-09-14 13:37:09,202][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:38:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:38:07,600][DEBUG][AStockScheduler] 交易时间判断 13:38:07.600674 -> True
+[2026-09-14 13:38:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:38:07.600674+08:00
+[2026-09-14 13:38:08,624][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:39:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:39:07,610][DEBUG][AStockScheduler] 交易时间判断 13:39:07.610193 -> True
+[2026-09-14 13:39:07,611][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:39:07.610193+08:00
+[2026-09-14 13:39:09,105][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:40:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:40:07,603][DEBUG][AStockScheduler] 交易时间判断 13:40:07.603438 -> True
+[2026-09-14 13:40:07,604][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:40:07.603438+08:00
+[2026-09-14 13:40:08,716][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:41:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:41:07,606][DEBUG][AStockScheduler] 交易时间判断 13:41:07.606377 -> True
+[2026-09-14 13:41:07,606][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:41:07.606377+08:00
+[2026-09-14 13:41:09,088][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:42:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:42:07,603][DEBUG][AStockScheduler] 交易时间判断 13:42:07.602372 -> True
+[2026-09-14 13:42:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:42:07.602372+08:00
+[2026-09-14 13:42:09,038][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:43:07,559][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:43:07,559][DEBUG][AStockScheduler] 交易时间判断 13:43:07.559018 -> True
+[2026-09-14 13:43:07,560][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:43:07.559018+08:00
+[2026-09-14 13:43:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:43:07,604][DEBUG][AStockScheduler] 交易时间判断 13:43:07.604656 -> True
+[2026-09-14 13:43:07,604][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:43:07.604656+08:00
+[2026-09-14 13:43:09,442][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:44:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:44:07,602][DEBUG][AStockScheduler] 交易时间判断 13:44:07.602401 -> True
+[2026-09-14 13:44:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:44:07.602401+08:00
+[2026-09-14 13:44:08,694][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:45:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:45:07,612][DEBUG][AStockScheduler] 交易时间判断 13:45:07.611433 -> True
+[2026-09-14 13:45:07,612][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:45:07.611433+08:00
+[2026-09-14 13:45:08,762][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:46:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:46:07,603][DEBUG][AStockScheduler] 交易时间判断 13:46:07.603966 -> True
+[2026-09-14 13:46:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:46:07.603966+08:00
+[2026-09-14 13:46:08,820][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:47:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:47:07,607][DEBUG][AStockScheduler] 交易时间判断 13:47:07.607353 -> True
+[2026-09-14 13:47:07,608][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:47:07.607353+08:00
+[2026-09-14 13:47:10,294][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:48:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:48:07,605][DEBUG][AStockScheduler] 交易时间判断 13:48:07.605747 -> True
+[2026-09-14 13:48:07,607][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:48:07.605747+08:00
+[2026-09-14 13:48:08,981][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:49:07,643][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:49:07,675][DEBUG][AStockScheduler] 交易时间判断 13:49:07.643809 -> True
+[2026-09-14 13:49:07,690][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:49:07.643809+08:00
+[2026-09-14 13:49:09,269][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:50:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:50:07,601][DEBUG][AStockScheduler] 交易时间判断 13:50:07.600447 -> True
+[2026-09-14 13:50:07,601][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:50:07.600447+08:00
+[2026-09-14 13:50:09,347][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:51:07,648][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:51:07,678][DEBUG][AStockScheduler] 交易时间判断 13:51:07.648272 -> True
+[2026-09-14 13:51:07,694][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:51:07.648272+08:00
+[2026-09-14 13:51:09,443][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:52:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:52:07,608][DEBUG][AStockScheduler] 交易时间判断 13:52:07.607717 -> True
+[2026-09-14 13:52:07,608][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:52:07.607717+08:00
+[2026-09-14 13:52:08,646][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:53:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:53:07,609][DEBUG][AStockScheduler] 交易时间判断 13:53:07.608486 -> True
+[2026-09-14 13:53:07,609][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:53:07.608486+08:00
+[2026-09-14 13:53:08,699][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:54:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:54:07,600][DEBUG][AStockScheduler] 交易时间判断 13:54:07.600713 -> True
+[2026-09-14 13:54:07,602][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:54:07.600713+08:00
+[2026-09-14 13:54:10,388][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:55:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:55:07,612][DEBUG][AStockScheduler] 交易时间判断 13:55:07.611127 -> True
+[2026-09-14 13:55:07,612][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:55:07.611127+08:00
+[2026-09-14 13:55:08,672][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:55:26,262][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:56:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:56:07,600][DEBUG][AStockScheduler] 交易时间判断 13:56:07.600290 -> True
+[2026-09-14 13:56:07,601][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:56:07.600290+08:00
+[2026-09-14 13:56:09,124][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:57:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:57:07,608][DEBUG][AStockScheduler] 交易时间判断 13:57:07.607089 -> True
+[2026-09-14 13:57:07,608][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:57:07.607089+08:00
+[2026-09-14 13:57:08,758][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:58:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:58:07,608][DEBUG][AStockScheduler] 交易时间判断 13:58:07.607443 -> True
+[2026-09-14 13:58:07,608][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:58:07.607443+08:00
+[2026-09-14 13:58:09,101][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 13:59:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 13:59:07,603][DEBUG][AStockScheduler] 交易时间判断 13:59:07.603076 -> True
+[2026-09-14 13:59:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 13:59:07.603076+08:00
+[2026-09-14 13:59:08,736][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:00:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:00:07,600][DEBUG][AStockScheduler] 交易时间判断 14:00:07.599007 -> True
+[2026-09-14 14:00:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:00:07.599007+08:00
+[2026-09-14 14:00:08,737][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:01:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:01:07,604][DEBUG][AStockScheduler] 交易时间判断 14:01:07.604138 -> True
+[2026-09-14 14:01:07,605][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:01:07.604138+08:00
+[2026-09-14 14:01:08,726][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:02:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:02:07,608][DEBUG][AStockScheduler] 交易时间判断 14:02:07.608617 -> True
+[2026-09-14 14:02:07,609][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:02:07.608617+08:00
+[2026-09-14 14:02:08,730][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:03:07,563][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:03:07,563][DEBUG][AStockScheduler] 交易时间判断 14:03:07.563518 -> True
+[2026-09-14 14:03:07,563][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:03:07.563518+08:00
+[2026-09-14 14:03:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:03:07,609][DEBUG][AStockScheduler] 交易时间判断 14:03:07.609306 -> True
+[2026-09-14 14:03:07,610][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:03:07.609306+08:00
+[2026-09-14 14:03:08,827][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:04:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:04:07,601][DEBUG][AStockScheduler] 交易时间判断 14:04:07.599616 -> True
+[2026-09-14 14:04:07,601][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:04:07.599616+08:00
+[2026-09-14 14:04:08,882][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:05:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:05:07,607][DEBUG][AStockScheduler] 交易时间判断 14:05:07.607283 -> True
+[2026-09-14 14:05:07,608][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:05:07.607283+08:00
+[2026-09-14 14:05:09,623][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:06:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:06:07,603][DEBUG][AStockScheduler] 交易时间判断 14:06:07.603317 -> True
+[2026-09-14 14:06:07,604][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:06:07.603317+08:00
+[2026-09-14 14:06:09,678][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:07:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:07:07,603][DEBUG][AStockScheduler] 交易时间判断 14:07:07.602500 -> True
+[2026-09-14 14:07:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:07:07.602500+08:00
+[2026-09-14 14:07:09,179][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:08:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:08:07,614][DEBUG][AStockScheduler] 交易时间判断 14:08:07.613402 -> True
+[2026-09-14 14:08:07,614][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:08:07.613402+08:00
+[2026-09-14 14:08:09,268][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:09:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:09:07,602][DEBUG][AStockScheduler] 交易时间判断 14:09:07.602909 -> True
+[2026-09-14 14:09:07,604][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:09:07.602909+08:00
+[2026-09-14 14:09:08,776][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:10:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:10:07,600][DEBUG][AStockScheduler] 交易时间判断 14:10:07.600791 -> True
+[2026-09-14 14:10:07,602][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:10:07.600791+08:00
+[2026-09-14 14:10:08,698][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:11:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:11:07,609][DEBUG][AStockScheduler] 交易时间判断 14:11:07.609364 -> True
+[2026-09-14 14:11:07,609][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:11:07.609364+08:00
+[2026-09-14 14:11:09,029][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:12:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:12:07,609][DEBUG][AStockScheduler] 交易时间判断 14:12:07.607797 -> True
+[2026-09-14 14:12:07,610][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:12:07.607797+08:00
+[2026-09-14 14:12:08,891][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:13:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:13:07,608][DEBUG][AStockScheduler] 交易时间判断 14:13:07.606826 -> True
+[2026-09-14 14:13:07,608][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:13:07.606826+08:00
+[2026-09-14 14:13:08,734][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:14:07,631][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:14:07,634][DEBUG][AStockScheduler] 交易时间判断 14:14:07.631131 -> True
+[2026-09-14 14:14:07,635][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:14:07.631131+08:00
+[2026-09-14 14:14:09,055][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:15:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:15:07,612][DEBUG][AStockScheduler] 交易时间判断 14:15:07.612170 -> True
+[2026-09-14 14:15:07,612][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:15:07.612170+08:00
+[2026-09-14 14:15:08,769][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:15:27,995][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:16:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:16:07,607][DEBUG][AStockScheduler] 交易时间判断 14:16:07.606680 -> True
+[2026-09-14 14:16:07,607][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:16:07.606680+08:00
+[2026-09-14 14:16:09,041][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:17:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:17:07,607][DEBUG][AStockScheduler] 交易时间判断 14:17:07.606347 -> True
+[2026-09-14 14:17:07,607][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:17:07.606347+08:00
+[2026-09-14 14:17:08,759][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:18:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:18:07,606][DEBUG][AStockScheduler] 交易时间判断 14:18:07.605305 -> True
+[2026-09-14 14:18:07,606][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:18:07.605305+08:00
+[2026-09-14 14:18:09,037][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:19:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:19:07,604][DEBUG][AStockScheduler] 交易时间判断 14:19:07.603825 -> True
+[2026-09-14 14:19:07,604][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:19:07.603825+08:00
+[2026-09-14 14:19:08,760][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:20:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:20:07,603][DEBUG][AStockScheduler] 交易时间判断 14:20:07.602148 -> True
+[2026-09-14 14:20:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:20:07.602148+08:00
+[2026-09-14 14:20:08,769][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:21:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:21:07,616][DEBUG][AStockScheduler] 交易时间判断 14:21:07.615475 -> True
+[2026-09-14 14:21:07,616][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:21:07.615475+08:00
+[2026-09-14 14:21:08,737][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:22:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:22:07,601][DEBUG][AStockScheduler] 交易时间判断 14:22:07.601802 -> True
+[2026-09-14 14:22:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:22:07.601802+08:00
+[2026-09-14 14:22:09,062][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:23:07,558][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:23:07,559][DEBUG][AStockScheduler] 交易时间判断 14:23:07.558874 -> True
+[2026-09-14 14:23:07,560][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:23:07.558874+08:00
+[2026-09-14 14:23:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:23:07,604][DEBUG][AStockScheduler] 交易时间判断 14:23:07.604469 -> True
+[2026-09-14 14:23:07,605][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:23:07.604469+08:00
+[2026-09-14 14:23:08,737][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:24:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:24:07,603][DEBUG][AStockScheduler] 交易时间判断 14:24:07.603779 -> True
+[2026-09-14 14:24:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:24:07.603779+08:00
+[2026-09-14 14:24:09,587][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:25:07,631][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:25:07,642][DEBUG][AStockScheduler] 交易时间判断 14:25:07.631736 -> True
+[2026-09-14 14:25:07,642][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:25:07.631736+08:00
+[2026-09-14 14:25:08,741][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:26:07,658][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:26:07,674][DEBUG][AStockScheduler] 交易时间判断 14:26:07.658847 -> True
+[2026-09-14 14:26:07,674][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:26:07.658847+08:00
+[2026-09-14 14:26:08,923][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:27:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:27:07,600][DEBUG][AStockScheduler] 交易时间判断 14:27:07.600980 -> True
+[2026-09-14 14:27:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:27:07.600980+08:00
+[2026-09-14 14:27:08,814][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:28:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:28:07,602][DEBUG][AStockScheduler] 交易时间判断 14:28:07.601031 -> True
+[2026-09-14 14:28:07,602][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:28:07.601031+08:00
+[2026-09-14 14:28:08,693][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:29:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:29:07,610][DEBUG][AStockScheduler] 交易时间判断 14:29:07.610985 -> True
+[2026-09-14 14:29:07,612][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:29:07.610985+08:00
+[2026-09-14 14:29:08,704][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:30:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:30:07,607][DEBUG][AStockScheduler] 交易时间判断 14:30:07.606186 -> True
+[2026-09-14 14:30:07,607][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:30:07.606186+08:00
+[2026-09-14 14:30:09,357][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:31:07,647][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:31:07,677][DEBUG][AStockScheduler] 交易时间判断 14:31:07.647345 -> True
+[2026-09-14 14:31:07,677][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:31:07.647345+08:00
+[2026-09-14 14:31:09,110][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:32:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:32:07,603][DEBUG][AStockScheduler] 交易时间判断 14:32:07.602538 -> True
+[2026-09-14 14:32:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:32:07.602538+08:00
+[2026-09-14 14:32:09,394][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:33:07,655][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:33:07,673][DEBUG][AStockScheduler] 交易时间判断 14:33:07.655741 -> True
+[2026-09-14 14:33:07,686][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:33:07.655741+08:00
+[2026-09-14 14:33:09,508][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:34:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:34:07,601][DEBUG][AStockScheduler] 交易时间判断 14:34:07.601097 -> True
+[2026-09-14 14:34:07,602][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:34:07.601097+08:00
+[2026-09-14 14:34:08,771][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:35:07,624][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:35:07,624][DEBUG][AStockScheduler] 交易时间判断 14:35:07.624518 -> True
+[2026-09-14 14:35:07,625][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:35:07.624518+08:00
+[2026-09-14 14:35:08,989][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:35:21,104][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:36:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:36:07,601][DEBUG][AStockScheduler] 交易时间判断 14:36:07.601693 -> True
+[2026-09-14 14:36:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:36:07.601693+08:00
+[2026-09-14 14:36:08,724][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:37:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:37:07,607][DEBUG][AStockScheduler] 交易时间判断 14:37:07.607965 -> True
+[2026-09-14 14:37:07,609][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:37:07.607965+08:00
+[2026-09-14 14:37:08,746][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:38:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:38:07,609][DEBUG][AStockScheduler] 交易时间判断 14:38:07.609351 -> True
+[2026-09-14 14:38:07,609][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:38:07.609351+08:00
+[2026-09-14 14:38:09,000][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:39:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:39:07,605][DEBUG][AStockScheduler] 交易时间判断 14:39:07.605113 -> True
+[2026-09-14 14:39:07,605][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:39:07.605113+08:00
+[2026-09-14 14:39:08,700][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:40:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:40:07,602][DEBUG][AStockScheduler] 交易时间判断 14:40:07.602893 -> True
+[2026-09-14 14:40:07,602][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:40:07.602893+08:00
+[2026-09-14 14:40:08,899][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:41:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:41:07,606][DEBUG][AStockScheduler] 交易时间判断 14:41:07.606903 -> True
+[2026-09-14 14:41:07,606][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:41:07.606903+08:00
+[2026-09-14 14:41:08,634][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:42:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:42:07,609][DEBUG][AStockScheduler] 交易时间判断 14:42:07.608302 -> True
+[2026-09-14 14:42:07,609][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:42:07.608302+08:00
+[2026-09-14 14:42:09,199][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:43:07,553][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:43:07,554][DEBUG][AStockScheduler] 交易时间判断 14:43:07.553648 -> True
+[2026-09-14 14:43:07,554][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:43:07.553648+08:00
+[2026-09-14 14:43:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:43:07,600][DEBUG][AStockScheduler] 交易时间判断 14:43:07.600544 -> True
+[2026-09-14 14:43:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:43:07.600544+08:00
+[2026-09-14 14:43:09,581][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:44:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:44:07,613][DEBUG][AStockScheduler] 交易时间判断 14:44:07.611212 -> True
+[2026-09-14 14:44:07,613][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:44:07.611212+08:00
+[2026-09-14 14:44:08,845][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:45:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:45:07,605][DEBUG][AStockScheduler] 交易时间判断 14:45:07.604232 -> True
+[2026-09-14 14:45:07,605][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:45:07.604232+08:00
+[2026-09-14 14:45:09,868][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:46:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:46:07,603][DEBUG][AStockScheduler] 交易时间判断 14:46:07.603233 -> True
+[2026-09-14 14:46:07,604][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:46:07.603233+08:00
+[2026-09-14 14:46:08,740][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:47:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:47:07,614][DEBUG][AStockScheduler] 交易时间判断 14:47:07.613435 -> True
+[2026-09-14 14:47:07,614][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:47:07.613435+08:00
+[2026-09-14 14:47:09,405][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:48:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:48:07,600][DEBUG][AStockScheduler] 交易时间判断 14:48:07.599316 -> True
+[2026-09-14 14:48:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:48:07.599316+08:00
+[2026-09-14 14:48:08,712][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:49:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:49:07,612][DEBUG][AStockScheduler] 交易时间判断 14:49:07.612155 -> True
+[2026-09-14 14:49:07,613][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:49:07.612155+08:00
+[2026-09-14 14:49:08,753][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:50:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:50:07,600][DEBUG][AStockScheduler] 交易时间判断 14:50:07.600776 -> True
+[2026-09-14 14:50:07,600][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:50:07.600776+08:00
+[2026-09-14 14:50:08,678][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:51:07,647][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:51:07,663][DEBUG][AStockScheduler] 交易时间判断 14:51:07.647637 -> True
+[2026-09-14 14:51:07,679][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:51:07.647637+08:00
+[2026-09-14 14:51:10,076][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:52:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:52:07,601][DEBUG][AStockScheduler] 交易时间判断 14:52:07.601988 -> True
+[2026-09-14 14:52:07,603][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:52:07.601988+08:00
+[2026-09-14 14:52:08,724][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:53:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:53:07,599][DEBUG][AStockScheduler] 交易时间判断 14:53:07.599684 -> True
+[2026-09-14 14:53:07,599][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:53:07.599684+08:00
+[2026-09-14 14:53:08,709][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:54:07,654][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:54:07,685][DEBUG][AStockScheduler] 交易时间判断 14:54:07.654730 -> True
+[2026-09-14 14:54:07,701][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:54:07.654730+08:00
+[2026-09-14 14:54:09,047][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:55:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:55:07,613][DEBUG][AStockScheduler] 交易时间判断 14:55:07.612619 -> True
+[2026-09-14 14:55:07,613][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:55:07.612619+08:00
+[2026-09-14 14:55:08,512][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:55:28,236][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:56:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:56:07,606][DEBUG][AStockScheduler] 交易时间判断 14:56:07.605006 -> True
+[2026-09-14 14:56:07,606][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:56:07.605006+08:00
+[2026-09-14 14:56:08,460][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:57:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:57:07,610][DEBUG][AStockScheduler] 交易时间判断 14:57:07.610300 -> True
+[2026-09-14 14:57:07,611][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:57:07.610300+08:00
+[2026-09-14 14:57:08,748][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:58:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:58:07,611][DEBUG][AStockScheduler] 交易时间判断 14:58:07.609856 -> True
+[2026-09-14 14:58:07,611][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:58:07.609856+08:00
+[2026-09-14 14:58:08,752][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 14:59:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 14:59:07,610][DEBUG][AStockScheduler] 交易时间判断 14:59:07.609268 -> True
+[2026-09-14 14:59:07,610][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 14:59:07.609268+08:00
+[2026-09-14 14:59:08,546][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 15:00:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:00:07,605][DEBUG][AStockScheduler] 交易时间判断 15:00:07.604031 -> False
+[2026-09-14 15:00:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:01:00,010][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:01:00,010][INFO][AStockScheduler] 任务开始执行 @ 2026-09-14 15:01:00.010845+08:00
+[2026-09-14 15:01:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:01:07,608][DEBUG][AStockScheduler] 交易时间判断 15:01:07.606793 -> False
+[2026-09-14 15:01:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:02:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:02:07,603][DEBUG][AStockScheduler] 交易时间判断 15:02:07.603854 -> False
+[2026-09-14 15:02:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:03:07,552][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:03:07,552][DEBUG][AStockScheduler] 交易时间判断 15:03:07.552144 -> False
+[2026-09-14 15:03:07,552][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:03:07,598][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:03:07,598][DEBUG][AStockScheduler] 交易时间判断 15:03:07.598173 -> False
+[2026-09-14 15:03:07,598][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:04:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:04:07,600][DEBUG][AStockScheduler] 交易时间判断 15:04:07.599615 -> False
+[2026-09-14 15:04:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:05:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:05:07,604][DEBUG][AStockScheduler] 交易时间判断 15:05:07.603087 -> False
+[2026-09-14 15:05:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:06:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:06:07,601][DEBUG][AStockScheduler] 交易时间判断 15:06:07.600331 -> False
+[2026-09-14 15:06:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:06:58,525][INFO][AStockScheduler] 任务执行完成
+[2026-09-14 15:07:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:07:07,603][DEBUG][AStockScheduler] 交易时间判断 15:07:07.601723 -> False
+[2026-09-14 15:07:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:08:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:08:07,609][DEBUG][AStockScheduler] 交易时间判断 15:08:07.608412 -> False
+[2026-09-14 15:08:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:09:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:09:07,605][DEBUG][AStockScheduler] 交易时间判断 15:09:07.604532 -> False
+[2026-09-14 15:09:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:10:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:10:07,599][DEBUG][AStockScheduler] 交易时间判断 15:10:07.599479 -> False
+[2026-09-14 15:10:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:11:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:11:07,612][DEBUG][AStockScheduler] 交易时间判断 15:11:07.611266 -> False
+[2026-09-14 15:11:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:12:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:12:07,606][DEBUG][AStockScheduler] 交易时间判断 15:12:07.606804 -> False
+[2026-09-14 15:12:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:13:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:13:07,610][DEBUG][AStockScheduler] 交易时间判断 15:13:07.609507 -> False
+[2026-09-14 15:13:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:14:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:14:07,613][DEBUG][AStockScheduler] 交易时间判断 15:14:07.612046 -> False
+[2026-09-14 15:14:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:15:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:15:07,612][DEBUG][AStockScheduler] 交易时间判断 15:15:07.612405 -> False
+[2026-09-14 15:15:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:16:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:16:07,610][DEBUG][AStockScheduler] 交易时间判断 15:16:07.610677 -> False
+[2026-09-14 15:16:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:17:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:17:07,610][DEBUG][AStockScheduler] 交易时间判断 15:17:07.610393 -> False
+[2026-09-14 15:17:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:18:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:18:07,601][DEBUG][AStockScheduler] 交易时间判断 15:18:07.600464 -> False
+[2026-09-14 15:18:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:19:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:19:07,603][DEBUG][AStockScheduler] 交易时间判断 15:19:07.602047 -> False
+[2026-09-14 15:19:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:20:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:20:07,599][DEBUG][AStockScheduler] 交易时间判断 15:20:07.598197 -> False
+[2026-09-14 15:20:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:21:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:21:07,605][DEBUG][AStockScheduler] 交易时间判断 15:21:07.604551 -> False
+[2026-09-14 15:21:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:22:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:22:07,604][DEBUG][AStockScheduler] 交易时间判断 15:22:07.603341 -> False
+[2026-09-14 15:22:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:23:07,558][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:23:07,558][DEBUG][AStockScheduler] 交易时间判断 15:23:07.558800 -> False
+[2026-09-14 15:23:07,559][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:23:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:23:07,604][DEBUG][AStockScheduler] 交易时间判断 15:23:07.603521 -> False
+[2026-09-14 15:23:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:24:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:24:07,614][DEBUG][AStockScheduler] 交易时间判断 15:24:07.612913 -> False
+[2026-09-14 15:24:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:25:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:25:07,604][DEBUG][AStockScheduler] 交易时间判断 15:25:07.604123 -> False
+[2026-09-14 15:25:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:26:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:26:07,611][DEBUG][AStockScheduler] 交易时间判断 15:26:07.609887 -> False
+[2026-09-14 15:26:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:27:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:27:07,607][DEBUG][AStockScheduler] 交易时间判断 15:27:07.607728 -> False
+[2026-09-14 15:27:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:28:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:28:07,608][DEBUG][AStockScheduler] 交易时间判断 15:28:07.608147 -> False
+[2026-09-14 15:28:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:29:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:29:07,605][DEBUG][AStockScheduler] 交易时间判断 15:29:07.604547 -> False
+[2026-09-14 15:29:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:30:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:30:07,613][DEBUG][AStockScheduler] 交易时间判断 15:30:07.612638 -> False
+[2026-09-14 15:30:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:31:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:31:07,614][DEBUG][AStockScheduler] 交易时间判断 15:31:07.614353 -> False
+[2026-09-14 15:31:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:32:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:32:07,612][DEBUG][AStockScheduler] 交易时间判断 15:32:07.612263 -> False
+[2026-09-14 15:32:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:33:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:33:07,610][DEBUG][AStockScheduler] 交易时间判断 15:33:07.610629 -> False
+[2026-09-14 15:33:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:34:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:34:07,612][DEBUG][AStockScheduler] 交易时间判断 15:34:07.612873 -> False
+[2026-09-14 15:34:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:35:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:35:07,606][DEBUG][AStockScheduler] 交易时间判断 15:35:07.604821 -> False
+[2026-09-14 15:35:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:36:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:36:07,601][DEBUG][AStockScheduler] 交易时间判断 15:36:07.601417 -> False
+[2026-09-14 15:36:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:37:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:37:07,601][DEBUG][AStockScheduler] 交易时间判断 15:37:07.601853 -> False
+[2026-09-14 15:37:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:38:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:38:07,613][DEBUG][AStockScheduler] 交易时间判断 15:38:07.613069 -> False
+[2026-09-14 15:38:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:39:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:39:07,611][DEBUG][AStockScheduler] 交易时间判断 15:39:07.610207 -> False
+[2026-09-14 15:39:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:40:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:40:07,603][DEBUG][AStockScheduler] 交易时间判断 15:40:07.603961 -> False
+[2026-09-14 15:40:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:41:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:41:07,607][DEBUG][AStockScheduler] 交易时间判断 15:41:07.607309 -> False
+[2026-09-14 15:41:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:42:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:42:07,605][DEBUG][AStockScheduler] 交易时间判断 15:42:07.605438 -> False
+[2026-09-14 15:42:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:43:07,554][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:43:07,555][DEBUG][AStockScheduler] 交易时间判断 15:43:07.554228 -> False
+[2026-09-14 15:43:07,555][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:43:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:43:07,603][DEBUG][AStockScheduler] 交易时间判断 15:43:07.602109 -> False
+[2026-09-14 15:43:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:44:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:44:07,612][DEBUG][AStockScheduler] 交易时间判断 15:44:07.610683 -> False
+[2026-09-14 15:44:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:45:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:45:07,610][DEBUG][AStockScheduler] 交易时间判断 15:45:07.609674 -> False
+[2026-09-14 15:45:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:46:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:46:07,615][DEBUG][AStockScheduler] 交易时间判断 15:46:07.614025 -> False
+[2026-09-14 15:46:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:47:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:47:07,603][DEBUG][AStockScheduler] 交易时间判断 15:47:07.603165 -> False
+[2026-09-14 15:47:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:48:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:48:07,611][DEBUG][AStockScheduler] 交易时间判断 15:48:07.611989 -> False
+[2026-09-14 15:48:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:49:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:49:07,606][DEBUG][AStockScheduler] 交易时间判断 15:49:07.605182 -> False
+[2026-09-14 15:49:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:50:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:50:07,599][DEBUG][AStockScheduler] 交易时间判断 15:50:07.599887 -> False
+[2026-09-14 15:50:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:51:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:51:07,606][DEBUG][AStockScheduler] 交易时间判断 15:51:07.606067 -> False
+[2026-09-14 15:51:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:52:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:52:07,608][DEBUG][AStockScheduler] 交易时间判断 15:52:07.606893 -> False
+[2026-09-14 15:52:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:53:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:53:07,612][DEBUG][AStockScheduler] 交易时间判断 15:53:07.612810 -> False
+[2026-09-14 15:53:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:54:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:54:07,602][DEBUG][AStockScheduler] 交易时间判断 15:54:07.602566 -> False
+[2026-09-14 15:54:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:55:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:55:07,599][DEBUG][AStockScheduler] 交易时间判断 15:55:07.599933 -> False
+[2026-09-14 15:55:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:56:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:56:07,604][DEBUG][AStockScheduler] 交易时间判断 15:56:07.603598 -> False
+[2026-09-14 15:56:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:57:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:57:07,602][DEBUG][AStockScheduler] 交易时间判断 15:57:07.602950 -> False
+[2026-09-14 15:57:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:58:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:58:07,600][DEBUG][AStockScheduler] 交易时间判断 15:58:07.600006 -> False
+[2026-09-14 15:58:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 15:59:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 15:59:07,606][DEBUG][AStockScheduler] 交易时间判断 15:59:07.606097 -> False
+[2026-09-14 15:59:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:00:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:00:07,607][DEBUG][AStockScheduler] 交易时间判断 16:00:07.607570 -> False
+[2026-09-14 16:00:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:01:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:01:07,605][DEBUG][AStockScheduler] 交易时间判断 16:01:07.605719 -> False
+[2026-09-14 16:01:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:02:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:02:07,603][DEBUG][AStockScheduler] 交易时间判断 16:02:07.601595 -> False
+[2026-09-14 16:02:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:03:07,552][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:03:07,552][DEBUG][AStockScheduler] 交易时间判断 16:03:07.552890 -> False
+[2026-09-14 16:03:07,552][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:03:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:03:07,599][DEBUG][AStockScheduler] 交易时间判断 16:03:07.599448 -> False
+[2026-09-14 16:03:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:04:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:04:07,611][DEBUG][AStockScheduler] 交易时间判断 16:04:07.609426 -> False
+[2026-09-14 16:04:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:05:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:05:07,615][DEBUG][AStockScheduler] 交易时间判断 16:05:07.615034 -> False
+[2026-09-14 16:05:07,616][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:06:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:06:07,611][DEBUG][AStockScheduler] 交易时间判断 16:06:07.611558 -> False
+[2026-09-14 16:06:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:07:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:07:07,613][DEBUG][AStockScheduler] 交易时间判断 16:07:07.613033 -> False
+[2026-09-14 16:07:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:08:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:08:07,608][DEBUG][AStockScheduler] 交易时间判断 16:08:07.608250 -> False
+[2026-09-14 16:08:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:09:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:09:07,605][DEBUG][AStockScheduler] 交易时间判断 16:09:07.605373 -> False
+[2026-09-14 16:09:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:10:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:10:07,612][DEBUG][AStockScheduler] 交易时间判断 16:10:07.612017 -> False
+[2026-09-14 16:10:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:11:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:11:07,606][DEBUG][AStockScheduler] 交易时间判断 16:11:07.605974 -> False
+[2026-09-14 16:11:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:12:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:12:07,602][DEBUG][AStockScheduler] 交易时间判断 16:12:07.601356 -> False
+[2026-09-14 16:12:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:13:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:13:07,605][DEBUG][AStockScheduler] 交易时间判断 16:13:07.605144 -> False
+[2026-09-14 16:13:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:14:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:14:07,602][DEBUG][AStockScheduler] 交易时间判断 16:14:07.602750 -> False
+[2026-09-14 16:14:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:15:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:15:07,605][DEBUG][AStockScheduler] 交易时间判断 16:15:07.605400 -> False
+[2026-09-14 16:15:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:16:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:16:07,612][DEBUG][AStockScheduler] 交易时间判断 16:16:07.612283 -> False
+[2026-09-14 16:16:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:17:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:17:07,602][DEBUG][AStockScheduler] 交易时间判断 16:17:07.600856 -> False
+[2026-09-14 16:17:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:18:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:18:07,607][DEBUG][AStockScheduler] 交易时间判断 16:18:07.607032 -> False
+[2026-09-14 16:18:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:19:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:19:07,609][DEBUG][AStockScheduler] 交易时间判断 16:19:07.609113 -> False
+[2026-09-14 16:19:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:20:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:20:07,608][DEBUG][AStockScheduler] 交易时间判断 16:20:07.608463 -> False
+[2026-09-14 16:20:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:21:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:21:07,600][DEBUG][AStockScheduler] 交易时间判断 16:21:07.599120 -> False
+[2026-09-14 16:21:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:22:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:22:07,609][DEBUG][AStockScheduler] 交易时间判断 16:22:07.609899 -> False
+[2026-09-14 16:22:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:23:07,547][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:23:07,547][DEBUG][AStockScheduler] 交易时间判断 16:23:07.547058 -> False
+[2026-09-14 16:23:07,547][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:23:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:23:07,609][DEBUG][AStockScheduler] 交易时间判断 16:23:07.609336 -> False
+[2026-09-14 16:23:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:24:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:24:07,602][DEBUG][AStockScheduler] 交易时间判断 16:24:07.602957 -> False
+[2026-09-14 16:24:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:25:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:25:07,608][DEBUG][AStockScheduler] 交易时间判断 16:25:07.607577 -> False
+[2026-09-14 16:25:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:26:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:26:07,614][DEBUG][AStockScheduler] 交易时间判断 16:26:07.613191 -> False
+[2026-09-14 16:26:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:27:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:27:07,607][DEBUG][AStockScheduler] 交易时间判断 16:27:07.607301 -> False
+[2026-09-14 16:27:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:28:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:28:07,612][DEBUG][AStockScheduler] 交易时间判断 16:28:07.611474 -> False
+[2026-09-14 16:28:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:29:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:29:07,606][DEBUG][AStockScheduler] 交易时间判断 16:29:07.606332 -> False
+[2026-09-14 16:29:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:30:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:30:07,611][DEBUG][AStockScheduler] 交易时间判断 16:30:07.610156 -> False
+[2026-09-14 16:30:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:31:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:31:07,600][DEBUG][AStockScheduler] 交易时间判断 16:31:07.599628 -> False
+[2026-09-14 16:31:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:32:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:32:07,607][DEBUG][AStockScheduler] 交易时间判断 16:32:07.607642 -> False
+[2026-09-14 16:32:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:33:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:33:07,603][DEBUG][AStockScheduler] 交易时间判断 16:33:07.602509 -> False
+[2026-09-14 16:33:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:34:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:34:07,600][DEBUG][AStockScheduler] 交易时间判断 16:34:07.600100 -> False
+[2026-09-14 16:34:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:35:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:35:07,614][DEBUG][AStockScheduler] 交易时间判断 16:35:07.614100 -> False
+[2026-09-14 16:35:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:36:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:36:07,607][DEBUG][AStockScheduler] 交易时间判断 16:36:07.606922 -> False
+[2026-09-14 16:36:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:37:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:37:07,601][DEBUG][AStockScheduler] 交易时间判断 16:37:07.601220 -> False
+[2026-09-14 16:37:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:38:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:38:07,613][DEBUG][AStockScheduler] 交易时间判断 16:38:07.612097 -> False
+[2026-09-14 16:38:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:39:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:39:07,614][DEBUG][AStockScheduler] 交易时间判断 16:39:07.612804 -> False
+[2026-09-14 16:39:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:40:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:40:07,600][DEBUG][AStockScheduler] 交易时间判断 16:40:07.598883 -> False
+[2026-09-14 16:40:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:41:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:41:07,603][DEBUG][AStockScheduler] 交易时间判断 16:41:07.602385 -> False
+[2026-09-14 16:41:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:42:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:42:07,604][DEBUG][AStockScheduler] 交易时间判断 16:42:07.604507 -> False
+[2026-09-14 16:42:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:43:07,555][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:43:07,555][DEBUG][AStockScheduler] 交易时间判断 16:43:07.555976 -> False
+[2026-09-14 16:43:07,557][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:43:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:43:07,603][DEBUG][AStockScheduler] 交易时间判断 16:43:07.603021 -> False
+[2026-09-14 16:43:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:44:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:44:07,609][DEBUG][AStockScheduler] 交易时间判断 16:44:07.607823 -> False
+[2026-09-14 16:44:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:45:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:45:07,610][DEBUG][AStockScheduler] 交易时间判断 16:45:07.609635 -> False
+[2026-09-14 16:45:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:46:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:46:07,604][DEBUG][AStockScheduler] 交易时间判断 16:46:07.603075 -> False
+[2026-09-14 16:46:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:47:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:47:07,608][DEBUG][AStockScheduler] 交易时间判断 16:47:07.607593 -> False
+[2026-09-14 16:47:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:48:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:48:07,611][DEBUG][AStockScheduler] 交易时间判断 16:48:07.611174 -> False
+[2026-09-14 16:48:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:49:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:49:07,603][DEBUG][AStockScheduler] 交易时间判断 16:49:07.602127 -> False
+[2026-09-14 16:49:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:50:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:50:07,610][DEBUG][AStockScheduler] 交易时间判断 16:50:07.610617 -> False
+[2026-09-14 16:50:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:51:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:51:07,612][DEBUG][AStockScheduler] 交易时间判断 16:51:07.611265 -> False
+[2026-09-14 16:51:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:52:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:52:07,612][DEBUG][AStockScheduler] 交易时间判断 16:52:07.612671 -> False
+[2026-09-14 16:52:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:53:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:53:07,609][DEBUG][AStockScheduler] 交易时间判断 16:53:07.606833 -> False
+[2026-09-14 16:53:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:54:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:54:07,605][DEBUG][AStockScheduler] 交易时间判断 16:54:07.605328 -> False
+[2026-09-14 16:54:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:55:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:55:07,611][DEBUG][AStockScheduler] 交易时间判断 16:55:07.609689 -> False
+[2026-09-14 16:55:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:56:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:56:07,608][DEBUG][AStockScheduler] 交易时间判断 16:56:07.606449 -> False
+[2026-09-14 16:56:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:57:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:57:07,605][DEBUG][AStockScheduler] 交易时间判断 16:57:07.605906 -> False
+[2026-09-14 16:57:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:58:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:58:07,607][DEBUG][AStockScheduler] 交易时间判断 16:58:07.606479 -> False
+[2026-09-14 16:58:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 16:59:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 16:59:07,606][DEBUG][AStockScheduler] 交易时间判断 16:59:07.606012 -> False
+[2026-09-14 16:59:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:00:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:00:07,612][DEBUG][AStockScheduler] 交易时间判断 17:00:07.612235 -> False
+[2026-09-14 17:00:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:01:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:01:07,609][DEBUG][AStockScheduler] 交易时间判断 17:01:07.608163 -> False
+[2026-09-14 17:01:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:02:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:02:07,608][DEBUG][AStockScheduler] 交易时间判断 17:02:07.608076 -> False
+[2026-09-14 17:02:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:03:07,560][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:03:07,561][DEBUG][AStockScheduler] 交易时间判断 17:03:07.560115 -> False
+[2026-09-14 17:03:07,561][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:03:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:03:07,607][DEBUG][AStockScheduler] 交易时间判断 17:03:07.605903 -> False
+[2026-09-14 17:03:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:04:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:04:07,607][DEBUG][AStockScheduler] 交易时间判断 17:04:07.606026 -> False
+[2026-09-14 17:04:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:05:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:05:07,603][DEBUG][AStockScheduler] 交易时间判断 17:05:07.603756 -> False
+[2026-09-14 17:05:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:06:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:06:07,605][DEBUG][AStockScheduler] 交易时间判断 17:06:07.604204 -> False
+[2026-09-14 17:06:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:07:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:07:07,611][DEBUG][AStockScheduler] 交易时间判断 17:07:07.610577 -> False
+[2026-09-14 17:07:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:08:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:08:07,602][DEBUG][AStockScheduler] 交易时间判断 17:08:07.601703 -> False
+[2026-09-14 17:08:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:09:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:09:07,612][DEBUG][AStockScheduler] 交易时间判断 17:09:07.611516 -> False
+[2026-09-14 17:09:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:10:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:10:07,611][DEBUG][AStockScheduler] 交易时间判断 17:10:07.610073 -> False
+[2026-09-14 17:10:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:11:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:11:07,610][DEBUG][AStockScheduler] 交易时间判断 17:11:07.609416 -> False
+[2026-09-14 17:11:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:12:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:12:07,603][DEBUG][AStockScheduler] 交易时间判断 17:12:07.603151 -> False
+[2026-09-14 17:12:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:13:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:13:07,604][DEBUG][AStockScheduler] 交易时间判断 17:13:07.604828 -> False
+[2026-09-14 17:13:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:14:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:14:07,603][DEBUG][AStockScheduler] 交易时间判断 17:14:07.601894 -> False
+[2026-09-14 17:14:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:15:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:15:07,614][DEBUG][AStockScheduler] 交易时间判断 17:15:07.612545 -> False
+[2026-09-14 17:15:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:16:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:16:07,604][DEBUG][AStockScheduler] 交易时间判断 17:16:07.602917 -> False
+[2026-09-14 17:16:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:17:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:17:07,605][DEBUG][AStockScheduler] 交易时间判断 17:17:07.605175 -> False
+[2026-09-14 17:17:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:18:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:18:07,601][DEBUG][AStockScheduler] 交易时间判断 17:18:07.601775 -> False
+[2026-09-14 17:18:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:19:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:19:07,605][DEBUG][AStockScheduler] 交易时间判断 17:19:07.604240 -> False
+[2026-09-14 17:19:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:20:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:20:07,615][DEBUG][AStockScheduler] 交易时间判断 17:20:07.613871 -> False
+[2026-09-14 17:20:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:21:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:21:07,600][DEBUG][AStockScheduler] 交易时间判断 17:21:07.599103 -> False
+[2026-09-14 17:21:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:22:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:22:07,604][DEBUG][AStockScheduler] 交易时间判断 17:22:07.604967 -> False
+[2026-09-14 17:22:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:23:07,558][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:23:07,558][DEBUG][AStockScheduler] 交易时间判断 17:23:07.558003 -> False
+[2026-09-14 17:23:07,559][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:23:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:23:07,606][DEBUG][AStockScheduler] 交易时间判断 17:23:07.605248 -> False
+[2026-09-14 17:23:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:24:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:24:07,615][DEBUG][AStockScheduler] 交易时间判断 17:24:07.614877 -> False
+[2026-09-14 17:24:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:25:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:25:07,609][DEBUG][AStockScheduler] 交易时间判断 17:25:07.608004 -> False
+[2026-09-14 17:25:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:26:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:26:07,611][DEBUG][AStockScheduler] 交易时间判断 17:26:07.611501 -> False
+[2026-09-14 17:26:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:27:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:27:07,604][DEBUG][AStockScheduler] 交易时间判断 17:27:07.603558 -> False
+[2026-09-14 17:27:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:28:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:28:07,606][DEBUG][AStockScheduler] 交易时间判断 17:28:07.606788 -> False
+[2026-09-14 17:28:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:29:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:29:07,599][DEBUG][AStockScheduler] 交易时间判断 17:29:07.598456 -> False
+[2026-09-14 17:29:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:30:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:30:07,606][DEBUG][AStockScheduler] 交易时间判断 17:30:07.605817 -> False
+[2026-09-14 17:30:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:31:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:31:07,606][DEBUG][AStockScheduler] 交易时间判断 17:31:07.605312 -> False
+[2026-09-14 17:31:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:32:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:32:07,605][DEBUG][AStockScheduler] 交易时间判断 17:32:07.605873 -> False
+[2026-09-14 17:32:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:33:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:33:07,612][DEBUG][AStockScheduler] 交易时间判断 17:33:07.611612 -> False
+[2026-09-14 17:33:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:34:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:34:07,613][DEBUG][AStockScheduler] 交易时间判断 17:34:07.613008 -> False
+[2026-09-14 17:34:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:35:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:35:07,614][DEBUG][AStockScheduler] 交易时间判断 17:35:07.614774 -> False
+[2026-09-14 17:35:07,616][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:36:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:36:07,601][DEBUG][AStockScheduler] 交易时间判断 17:36:07.599781 -> False
+[2026-09-14 17:36:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:37:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:37:07,610][DEBUG][AStockScheduler] 交易时间判断 17:37:07.610839 -> False
+[2026-09-14 17:37:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:38:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:38:07,609][DEBUG][AStockScheduler] 交易时间判断 17:38:07.608285 -> False
+[2026-09-14 17:38:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:39:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:39:07,606][DEBUG][AStockScheduler] 交易时间判断 17:39:07.605467 -> False
+[2026-09-14 17:39:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:40:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:40:07,606][DEBUG][AStockScheduler] 交易时间判断 17:40:07.605156 -> False
+[2026-09-14 17:40:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:41:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:41:07,613][DEBUG][AStockScheduler] 交易时间判断 17:41:07.613330 -> False
+[2026-09-14 17:41:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:42:07,598][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:42:07,598][DEBUG][AStockScheduler] 交易时间判断 17:42:07.598871 -> False
+[2026-09-14 17:42:07,598][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:43:07,553][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:43:07,553][DEBUG][AStockScheduler] 交易时间判断 17:43:07.553943 -> False
+[2026-09-14 17:43:07,553][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:43:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:43:07,615][DEBUG][AStockScheduler] 交易时间判断 17:43:07.615041 -> False
+[2026-09-14 17:43:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:44:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:44:07,606][DEBUG][AStockScheduler] 交易时间判断 17:44:07.604742 -> False
+[2026-09-14 17:44:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:45:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:45:07,613][DEBUG][AStockScheduler] 交易时间判断 17:45:07.613055 -> False
+[2026-09-14 17:45:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:46:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:46:07,603][DEBUG][AStockScheduler] 交易时间判断 17:46:07.602419 -> False
+[2026-09-14 17:46:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:47:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:47:07,604][DEBUG][AStockScheduler] 交易时间判断 17:47:07.604334 -> False
+[2026-09-14 17:47:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:48:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:48:07,603][DEBUG][AStockScheduler] 交易时间判断 17:48:07.601828 -> False
+[2026-09-14 17:48:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:49:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:49:07,601][DEBUG][AStockScheduler] 交易时间判断 17:49:07.600436 -> False
+[2026-09-14 17:49:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:50:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:50:07,607][DEBUG][AStockScheduler] 交易时间判断 17:50:07.607564 -> False
+[2026-09-14 17:50:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:51:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:51:07,611][DEBUG][AStockScheduler] 交易时间判断 17:51:07.611930 -> False
+[2026-09-14 17:51:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:52:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:52:07,601][DEBUG][AStockScheduler] 交易时间判断 17:52:07.600038 -> False
+[2026-09-14 17:52:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:53:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:53:07,611][DEBUG][AStockScheduler] 交易时间判断 17:53:07.610619 -> False
+[2026-09-14 17:53:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:54:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:54:07,609][DEBUG][AStockScheduler] 交易时间判断 17:54:07.609201 -> False
+[2026-09-14 17:54:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:55:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:55:07,609][DEBUG][AStockScheduler] 交易时间判断 17:55:07.607685 -> False
+[2026-09-14 17:55:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:56:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:56:07,609][DEBUG][AStockScheduler] 交易时间判断 17:56:07.609424 -> False
+[2026-09-14 17:56:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:57:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:57:07,612][DEBUG][AStockScheduler] 交易时间判断 17:57:07.612897 -> False
+[2026-09-14 17:57:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:58:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:58:07,611][DEBUG][AStockScheduler] 交易时间判断 17:58:07.611647 -> False
+[2026-09-14 17:58:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 17:59:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 17:59:07,601][DEBUG][AStockScheduler] 交易时间判断 17:59:07.601148 -> False
+[2026-09-14 17:59:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:00:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:00:07,610][DEBUG][AStockScheduler] 交易时间判断 18:00:07.609304 -> False
+[2026-09-14 18:00:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:01:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:01:07,600][DEBUG][AStockScheduler] 交易时间判断 18:01:07.600873 -> False
+[2026-09-14 18:01:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:02:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:02:07,612][DEBUG][AStockScheduler] 交易时间判断 18:02:07.610748 -> False
+[2026-09-14 18:02:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:03:07,560][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:03:07,561][DEBUG][AStockScheduler] 交易时间判断 18:03:07.560546 -> False
+[2026-09-14 18:03:07,561][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:03:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:03:07,607][DEBUG][AStockScheduler] 交易时间判断 18:03:07.607377 -> False
+[2026-09-14 18:03:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:04:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:04:07,609][DEBUG][AStockScheduler] 交易时间判断 18:04:07.609610 -> False
+[2026-09-14 18:04:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:05:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:05:07,611][DEBUG][AStockScheduler] 交易时间判断 18:05:07.610307 -> False
+[2026-09-14 18:05:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:06:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:06:07,613][DEBUG][AStockScheduler] 交易时间判断 18:06:07.611665 -> False
+[2026-09-14 18:06:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:07:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:07:07,610][DEBUG][AStockScheduler] 交易时间判断 18:07:07.609375 -> False
+[2026-09-14 18:07:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:08:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:08:07,600][DEBUG][AStockScheduler] 交易时间判断 18:08:07.598980 -> False
+[2026-09-14 18:08:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:09:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:09:07,613][DEBUG][AStockScheduler] 交易时间判断 18:09:07.612016 -> False
+[2026-09-14 18:09:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:10:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:10:07,601][DEBUG][AStockScheduler] 交易时间判断 18:10:07.601170 -> False
+[2026-09-14 18:10:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:11:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:11:07,607][DEBUG][AStockScheduler] 交易时间判断 18:11:07.606581 -> False
+[2026-09-14 18:11:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:12:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:12:07,607][DEBUG][AStockScheduler] 交易时间判断 18:12:07.604830 -> False
+[2026-09-14 18:12:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:13:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:13:07,600][DEBUG][AStockScheduler] 交易时间判断 18:13:07.600955 -> False
+[2026-09-14 18:13:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:14:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:14:07,612][DEBUG][AStockScheduler] 交易时间判断 18:14:07.612959 -> False
+[2026-09-14 18:14:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:15:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:15:07,610][DEBUG][AStockScheduler] 交易时间判断 18:15:07.608878 -> False
+[2026-09-14 18:15:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:16:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:16:07,604][DEBUG][AStockScheduler] 交易时间判断 18:16:07.602827 -> False
+[2026-09-14 18:16:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:17:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:17:07,602][DEBUG][AStockScheduler] 交易时间判断 18:17:07.601335 -> False
+[2026-09-14 18:17:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:18:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:18:07,613][DEBUG][AStockScheduler] 交易时间判断 18:18:07.611920 -> False
+[2026-09-14 18:18:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:19:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:19:07,613][DEBUG][AStockScheduler] 交易时间判断 18:19:07.612300 -> False
+[2026-09-14 18:19:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:20:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:20:07,606][DEBUG][AStockScheduler] 交易时间判断 18:20:07.604845 -> False
+[2026-09-14 18:20:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:21:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:21:07,600][DEBUG][AStockScheduler] 交易时间判断 18:21:07.600449 -> False
+[2026-09-14 18:21:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:22:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:22:07,605][DEBUG][AStockScheduler] 交易时间判断 18:22:07.603638 -> False
+[2026-09-14 18:22:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:23:07,558][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:23:07,558][DEBUG][AStockScheduler] 交易时间判断 18:23:07.557377 -> False
+[2026-09-14 18:23:07,559][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:23:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:23:07,604][DEBUG][AStockScheduler] 交易时间判断 18:23:07.603537 -> False
+[2026-09-14 18:23:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:24:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:24:07,604][DEBUG][AStockScheduler] 交易时间判断 18:24:07.604735 -> False
+[2026-09-14 18:24:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:25:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:25:07,610][DEBUG][AStockScheduler] 交易时间判断 18:25:07.610209 -> False
+[2026-09-14 18:25:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:26:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:26:07,608][DEBUG][AStockScheduler] 交易时间判断 18:26:07.608655 -> False
+[2026-09-14 18:26:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:27:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:27:07,615][DEBUG][AStockScheduler] 交易时间判断 18:27:07.615164 -> False
+[2026-09-14 18:27:07,616][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:28:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:28:07,610][DEBUG][AStockScheduler] 交易时间判断 18:28:07.610014 -> False
+[2026-09-14 18:28:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:29:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:29:07,614][DEBUG][AStockScheduler] 交易时间判断 18:29:07.613477 -> False
+[2026-09-14 18:29:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:30:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:30:07,610][DEBUG][AStockScheduler] 交易时间判断 18:30:07.608860 -> False
+[2026-09-14 18:30:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:31:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:31:07,602][DEBUG][AStockScheduler] 交易时间判断 18:31:07.601131 -> False
+[2026-09-14 18:31:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:32:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:32:07,611][DEBUG][AStockScheduler] 交易时间判断 18:32:07.610869 -> False
+[2026-09-14 18:32:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:33:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:33:07,614][DEBUG][AStockScheduler] 交易时间判断 18:33:07.614374 -> False
+[2026-09-14 18:33:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:34:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:34:07,610][DEBUG][AStockScheduler] 交易时间判断 18:34:07.609330 -> False
+[2026-09-14 18:34:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:35:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:35:07,613][DEBUG][AStockScheduler] 交易时间判断 18:35:07.613494 -> False
+[2026-09-14 18:35:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:36:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:36:07,613][DEBUG][AStockScheduler] 交易时间判断 18:36:07.613729 -> False
+[2026-09-14 18:36:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:37:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:37:07,612][DEBUG][AStockScheduler] 交易时间判断 18:37:07.612305 -> False
+[2026-09-14 18:37:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:38:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:38:07,600][DEBUG][AStockScheduler] 交易时间判断 18:38:07.600588 -> False
+[2026-09-14 18:38:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:39:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:39:07,606][DEBUG][AStockScheduler] 交易时间判断 18:39:07.606639 -> False
+[2026-09-14 18:39:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:40:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:40:07,614][DEBUG][AStockScheduler] 交易时间判断 18:40:07.613040 -> False
+[2026-09-14 18:40:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:41:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:41:07,610][DEBUG][AStockScheduler] 交易时间判断 18:41:07.610081 -> False
+[2026-09-14 18:41:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:42:07,598][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:42:07,598][DEBUG][AStockScheduler] 交易时间判断 18:42:07.598791 -> False
+[2026-09-14 18:42:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:43:07,562][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:43:07,563][DEBUG][AStockScheduler] 交易时间判断 18:43:07.562617 -> False
+[2026-09-14 18:43:07,563][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:43:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:43:07,611][DEBUG][AStockScheduler] 交易时间判断 18:43:07.611215 -> False
+[2026-09-14 18:43:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:44:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:44:07,610][DEBUG][AStockScheduler] 交易时间判断 18:44:07.608662 -> False
+[2026-09-14 18:44:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:45:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:45:07,600][DEBUG][AStockScheduler] 交易时间判断 18:45:07.599063 -> False
+[2026-09-14 18:45:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:46:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:46:07,610][DEBUG][AStockScheduler] 交易时间判断 18:46:07.610463 -> False
+[2026-09-14 18:46:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:47:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:47:07,609][DEBUG][AStockScheduler] 交易时间判断 18:47:07.609937 -> False
+[2026-09-14 18:47:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:48:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:48:07,599][DEBUG][AStockScheduler] 交易时间判断 18:48:07.599659 -> False
+[2026-09-14 18:48:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:49:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:49:07,611][DEBUG][AStockScheduler] 交易时间判断 18:49:07.609769 -> False
+[2026-09-14 18:49:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:50:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:50:07,611][DEBUG][AStockScheduler] 交易时间判断 18:50:07.610419 -> False
+[2026-09-14 18:50:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:51:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:51:07,607][DEBUG][AStockScheduler] 交易时间判断 18:51:07.605967 -> False
+[2026-09-14 18:51:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:52:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:52:07,615][DEBUG][AStockScheduler] 交易时间判断 18:52:07.614452 -> False
+[2026-09-14 18:52:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:53:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:53:07,610][DEBUG][AStockScheduler] 交易时间判断 18:53:07.609157 -> False
+[2026-09-14 18:53:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:54:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:54:07,613][DEBUG][AStockScheduler] 交易时间判断 18:54:07.612617 -> False
+[2026-09-14 18:54:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:55:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:55:07,611][DEBUG][AStockScheduler] 交易时间判断 18:55:07.610308 -> False
+[2026-09-14 18:55:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:56:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:56:07,612][DEBUG][AStockScheduler] 交易时间判断 18:56:07.612036 -> False
+[2026-09-14 18:56:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:57:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:57:07,611][DEBUG][AStockScheduler] 交易时间判断 18:57:07.611081 -> False
+[2026-09-14 18:57:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:58:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:58:07,604][DEBUG][AStockScheduler] 交易时间判断 18:58:07.604077 -> False
+[2026-09-14 18:58:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 18:59:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 18:59:07,613][DEBUG][AStockScheduler] 交易时间判断 18:59:07.613053 -> False
+[2026-09-14 18:59:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:00:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:00:07,607][DEBUG][AStockScheduler] 交易时间判断 19:00:07.606009 -> False
+[2026-09-14 19:00:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:01:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:01:07,607][DEBUG][AStockScheduler] 交易时间判断 19:01:07.607152 -> False
+[2026-09-14 19:01:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:02:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:02:07,605][DEBUG][AStockScheduler] 交易时间判断 19:02:07.605534 -> False
+[2026-09-14 19:02:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:03:07,559][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:03:07,559][DEBUG][AStockScheduler] 交易时间判断 19:03:07.559562 -> False
+[2026-09-14 19:03:07,559][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:03:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:03:07,606][DEBUG][AStockScheduler] 交易时间判断 19:03:07.606026 -> False
+[2026-09-14 19:03:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:04:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:04:07,608][DEBUG][AStockScheduler] 交易时间判断 19:04:07.608948 -> False
+[2026-09-14 19:04:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:05:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:05:07,610][DEBUG][AStockScheduler] 交易时间判断 19:05:07.610652 -> False
+[2026-09-14 19:05:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:06:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:06:07,604][DEBUG][AStockScheduler] 交易时间判断 19:06:07.604350 -> False
+[2026-09-14 19:06:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:07:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:07:07,612][DEBUG][AStockScheduler] 交易时间判断 19:07:07.612430 -> False
+[2026-09-14 19:07:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:08:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:08:07,612][DEBUG][AStockScheduler] 交易时间判断 19:08:07.612668 -> False
+[2026-09-14 19:08:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:09:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:09:07,603][DEBUG][AStockScheduler] 交易时间判断 19:09:07.603685 -> False
+[2026-09-14 19:09:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:10:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:10:07,604][DEBUG][AStockScheduler] 交易时间判断 19:10:07.604045 -> False
+[2026-09-14 19:10:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:11:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:11:07,605][DEBUG][AStockScheduler] 交易时间判断 19:11:07.604191 -> False
+[2026-09-14 19:11:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:12:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:12:07,610][DEBUG][AStockScheduler] 交易时间判断 19:12:07.608654 -> False
+[2026-09-14 19:12:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:13:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:13:07,604][DEBUG][AStockScheduler] 交易时间判断 19:13:07.604760 -> False
+[2026-09-14 19:13:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:14:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:14:07,600][DEBUG][AStockScheduler] 交易时间判断 19:14:07.600683 -> False
+[2026-09-14 19:14:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:15:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:15:07,601][DEBUG][AStockScheduler] 交易时间判断 19:15:07.599550 -> False
+[2026-09-14 19:15:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:16:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:16:07,603][DEBUG][AStockScheduler] 交易时间判断 19:16:07.603791 -> False
+[2026-09-14 19:16:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:17:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:17:07,601][DEBUG][AStockScheduler] 交易时间判断 19:17:07.600435 -> False
+[2026-09-14 19:17:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:18:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:18:07,601][DEBUG][AStockScheduler] 交易时间判断 19:18:07.600680 -> False
+[2026-09-14 19:18:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:19:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:19:07,610][DEBUG][AStockScheduler] 交易时间判断 19:19:07.609045 -> False
+[2026-09-14 19:19:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:20:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:20:07,606][DEBUG][AStockScheduler] 交易时间判断 19:20:07.606036 -> False
+[2026-09-14 19:20:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:21:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:21:07,606][DEBUG][AStockScheduler] 交易时间判断 19:21:07.605386 -> False
+[2026-09-14 19:21:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:22:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:22:07,606][DEBUG][AStockScheduler] 交易时间判断 19:22:07.605371 -> False
+[2026-09-14 19:22:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:23:07,558][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:23:07,559][DEBUG][AStockScheduler] 交易时间判断 19:23:07.558732 -> False
+[2026-09-14 19:23:07,559][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:23:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:23:07,606][DEBUG][AStockScheduler] 交易时间判断 19:23:07.604775 -> False
+[2026-09-14 19:23:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:24:07,598][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:24:07,599][DEBUG][AStockScheduler] 交易时间判断 19:24:07.598046 -> False
+[2026-09-14 19:24:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:25:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:25:07,609][DEBUG][AStockScheduler] 交易时间判断 19:25:07.609874 -> False
+[2026-09-14 19:25:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:26:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:26:07,605][DEBUG][AStockScheduler] 交易时间判断 19:26:07.605164 -> False
+[2026-09-14 19:26:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:27:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:27:07,609][DEBUG][AStockScheduler] 交易时间判断 19:27:07.609145 -> False
+[2026-09-14 19:27:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:28:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:28:07,605][DEBUG][AStockScheduler] 交易时间判断 19:28:07.604064 -> False
+[2026-09-14 19:28:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:29:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:29:07,605][DEBUG][AStockScheduler] 交易时间判断 19:29:07.605051 -> False
+[2026-09-14 19:29:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:30:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:30:07,611][DEBUG][AStockScheduler] 交易时间判断 19:30:07.611463 -> False
+[2026-09-14 19:30:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:31:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:31:07,602][DEBUG][AStockScheduler] 交易时间判断 19:31:07.601509 -> False
+[2026-09-14 19:31:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:32:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:32:07,608][DEBUG][AStockScheduler] 交易时间判断 19:32:07.608820 -> False
+[2026-09-14 19:32:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:33:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:33:07,608][DEBUG][AStockScheduler] 交易时间判断 19:33:07.607238 -> False
+[2026-09-14 19:33:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:34:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:34:07,608][DEBUG][AStockScheduler] 交易时间判断 19:34:07.607170 -> False
+[2026-09-14 19:34:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:35:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:35:07,601][DEBUG][AStockScheduler] 交易时间判断 19:35:07.601655 -> False
+[2026-09-14 19:35:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:36:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:36:07,613][DEBUG][AStockScheduler] 交易时间判断 19:36:07.612449 -> False
+[2026-09-14 19:36:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:37:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:37:07,609][DEBUG][AStockScheduler] 交易时间判断 19:37:07.608450 -> False
+[2026-09-14 19:37:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:38:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:38:07,600][DEBUG][AStockScheduler] 交易时间判断 19:38:07.599028 -> False
+[2026-09-14 19:38:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:39:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:39:07,608][DEBUG][AStockScheduler] 交易时间判断 19:39:07.606421 -> False
+[2026-09-14 19:39:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:40:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:40:07,601][DEBUG][AStockScheduler] 交易时间判断 19:40:07.601567 -> False
+[2026-09-14 19:40:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:41:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:41:07,612][DEBUG][AStockScheduler] 交易时间判断 19:41:07.611538 -> False
+[2026-09-14 19:41:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:42:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:42:07,608][DEBUG][AStockScheduler] 交易时间判断 19:42:07.608575 -> False
+[2026-09-14 19:42:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:43:07,558][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:43:07,558][DEBUG][AStockScheduler] 交易时间判断 19:43:07.558056 -> False
+[2026-09-14 19:43:07,558][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:43:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:43:07,604][DEBUG][AStockScheduler] 交易时间判断 19:43:07.604561 -> False
+[2026-09-14 19:43:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:44:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:44:07,612][DEBUG][AStockScheduler] 交易时间判断 19:44:07.611596 -> False
+[2026-09-14 19:44:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:45:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:45:07,605][DEBUG][AStockScheduler] 交易时间判断 19:45:07.603590 -> False
+[2026-09-14 19:45:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:46:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:46:07,606][DEBUG][AStockScheduler] 交易时间判断 19:46:07.605532 -> False
+[2026-09-14 19:46:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:47:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:47:07,600][DEBUG][AStockScheduler] 交易时间判断 19:47:07.600516 -> False
+[2026-09-14 19:47:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:48:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:48:07,602][DEBUG][AStockScheduler] 交易时间判断 19:48:07.602212 -> False
+[2026-09-14 19:48:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:49:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:49:07,614][DEBUG][AStockScheduler] 交易时间判断 19:49:07.613867 -> False
+[2026-09-14 19:49:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:50:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:50:07,609][DEBUG][AStockScheduler] 交易时间判断 19:50:07.608085 -> False
+[2026-09-14 19:50:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:51:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:51:07,612][DEBUG][AStockScheduler] 交易时间判断 19:51:07.612675 -> False
+[2026-09-14 19:51:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:52:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:52:07,608][DEBUG][AStockScheduler] 交易时间判断 19:52:07.606544 -> False
+[2026-09-14 19:52:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:53:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:53:07,605][DEBUG][AStockScheduler] 交易时间判断 19:53:07.603928 -> False
+[2026-09-14 19:53:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:54:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:54:07,607][DEBUG][AStockScheduler] 交易时间判断 19:54:07.605987 -> False
+[2026-09-14 19:54:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:55:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:55:07,613][DEBUG][AStockScheduler] 交易时间判断 19:55:07.613812 -> False
+[2026-09-14 19:55:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:56:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:56:07,611][DEBUG][AStockScheduler] 交易时间判断 19:56:07.609710 -> False
+[2026-09-14 19:56:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:57:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:57:07,610][DEBUG][AStockScheduler] 交易时间判断 19:57:07.610320 -> False
+[2026-09-14 19:57:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:58:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:58:07,613][DEBUG][AStockScheduler] 交易时间判断 19:58:07.611997 -> False
+[2026-09-14 19:58:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 19:59:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 19:59:07,606][DEBUG][AStockScheduler] 交易时间判断 19:59:07.605333 -> False
+[2026-09-14 19:59:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:00:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:00:07,610][DEBUG][AStockScheduler] 交易时间判断 20:00:07.610144 -> False
+[2026-09-14 20:00:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:01:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:01:07,611][DEBUG][AStockScheduler] 交易时间判断 20:01:07.610243 -> False
+[2026-09-14 20:01:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:02:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:02:07,611][DEBUG][AStockScheduler] 交易时间判断 20:02:07.610395 -> False
+[2026-09-14 20:02:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:03:07,553][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:03:07,554][DEBUG][AStockScheduler] 交易时间判断 20:03:07.553295 -> False
+[2026-09-14 20:03:07,554][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:03:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:03:07,600][DEBUG][AStockScheduler] 交易时间判断 20:03:07.599340 -> False
+[2026-09-14 20:03:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:04:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:04:07,607][DEBUG][AStockScheduler] 交易时间判断 20:04:07.607730 -> False
+[2026-09-14 20:04:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:05:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:05:07,606][DEBUG][AStockScheduler] 交易时间判断 20:05:07.604897 -> False
+[2026-09-14 20:05:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:06:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:06:07,609][DEBUG][AStockScheduler] 交易时间判断 20:06:07.608042 -> False
+[2026-09-14 20:06:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:07:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:07:07,605][DEBUG][AStockScheduler] 交易时间判断 20:07:07.602600 -> False
+[2026-09-14 20:07:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:08:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:08:07,602][DEBUG][AStockScheduler] 交易时间判断 20:08:07.602300 -> False
+[2026-09-14 20:08:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:09:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:09:07,616][DEBUG][AStockScheduler] 交易时间判断 20:09:07.614716 -> False
+[2026-09-14 20:09:07,616][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:10:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:10:07,608][DEBUG][AStockScheduler] 交易时间判断 20:10:07.608006 -> False
+[2026-09-14 20:10:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:11:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:11:07,613][DEBUG][AStockScheduler] 交易时间判断 20:11:07.611637 -> False
+[2026-09-14 20:11:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:12:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:12:07,609][DEBUG][AStockScheduler] 交易时间判断 20:12:07.607808 -> False
+[2026-09-14 20:12:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:13:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:13:07,602][DEBUG][AStockScheduler] 交易时间判断 20:13:07.602896 -> False
+[2026-09-14 20:13:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:14:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:14:07,603][DEBUG][AStockScheduler] 交易时间判断 20:14:07.601691 -> False
+[2026-09-14 20:14:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:15:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:15:07,601][DEBUG][AStockScheduler] 交易时间判断 20:15:07.598555 -> False
+[2026-09-14 20:15:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:16:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:16:07,602][DEBUG][AStockScheduler] 交易时间判断 20:16:07.601369 -> False
+[2026-09-14 20:16:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:17:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:17:07,608][DEBUG][AStockScheduler] 交易时间判断 20:17:07.607408 -> False
+[2026-09-14 20:17:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:18:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:18:07,614][DEBUG][AStockScheduler] 交易时间判断 20:18:07.614343 -> False
+[2026-09-14 20:18:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:19:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:19:07,611][DEBUG][AStockScheduler] 交易时间判断 20:19:07.611820 -> False
+[2026-09-14 20:19:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:20:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:20:07,607][DEBUG][AStockScheduler] 交易时间判断 20:20:07.604524 -> False
+[2026-09-14 20:20:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:21:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:21:07,602][DEBUG][AStockScheduler] 交易时间判断 20:21:07.601557 -> False
+[2026-09-14 20:21:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:22:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:22:07,604][DEBUG][AStockScheduler] 交易时间判断 20:22:07.603557 -> False
+[2026-09-14 20:22:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:23:07,563][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:23:07,564][DEBUG][AStockScheduler] 交易时间判断 20:23:07.563761 -> False
+[2026-09-14 20:23:07,564][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:23:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:23:07,610][DEBUG][AStockScheduler] 交易时间判断 20:23:07.609379 -> False
+[2026-09-14 20:23:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:24:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:24:07,605][DEBUG][AStockScheduler] 交易时间判断 20:24:07.604527 -> False
+[2026-09-14 20:24:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:25:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:25:07,602][DEBUG][AStockScheduler] 交易时间判断 20:25:07.601516 -> False
+[2026-09-14 20:25:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:26:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:26:07,601][DEBUG][AStockScheduler] 交易时间判断 20:26:07.600286 -> False
+[2026-09-14 20:26:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:27:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:27:07,616][DEBUG][AStockScheduler] 交易时间判断 20:27:07.615408 -> False
+[2026-09-14 20:27:07,616][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:28:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:28:07,607][DEBUG][AStockScheduler] 交易时间判断 20:28:07.606336 -> False
+[2026-09-14 20:28:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:29:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:29:07,611][DEBUG][AStockScheduler] 交易时间判断 20:29:07.611433 -> False
+[2026-09-14 20:29:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:30:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:30:07,607][DEBUG][AStockScheduler] 交易时间判断 20:30:07.605567 -> False
+[2026-09-14 20:30:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:31:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:31:07,609][DEBUG][AStockScheduler] 交易时间判断 20:31:07.609694 -> False
+[2026-09-14 20:31:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:32:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:32:07,602][DEBUG][AStockScheduler] 交易时间判断 20:32:07.601080 -> False
+[2026-09-14 20:32:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:33:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:33:07,604][DEBUG][AStockScheduler] 交易时间判断 20:33:07.604916 -> False
+[2026-09-14 20:33:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:34:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:34:07,603][DEBUG][AStockScheduler] 交易时间判断 20:34:07.602414 -> False
+[2026-09-14 20:34:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:35:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:35:07,612][DEBUG][AStockScheduler] 交易时间判断 20:35:07.611809 -> False
+[2026-09-14 20:35:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:36:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:36:07,608][DEBUG][AStockScheduler] 交易时间判断 20:36:07.607522 -> False
+[2026-09-14 20:36:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:37:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:37:07,604][DEBUG][AStockScheduler] 交易时间判断 20:37:07.604784 -> False
+[2026-09-14 20:37:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:38:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:38:07,610][DEBUG][AStockScheduler] 交易时间判断 20:38:07.610048 -> False
+[2026-09-14 20:38:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:39:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:39:07,610][DEBUG][AStockScheduler] 交易时间判断 20:39:07.610280 -> False
+[2026-09-14 20:39:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:40:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:40:07,604][DEBUG][AStockScheduler] 交易时间判断 20:40:07.603069 -> False
+[2026-09-14 20:40:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:41:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:41:07,601][DEBUG][AStockScheduler] 交易时间判断 20:41:07.600669 -> False
+[2026-09-14 20:41:07,618][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:42:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:42:07,606][DEBUG][AStockScheduler] 交易时间判断 20:42:07.606660 -> False
+[2026-09-14 20:42:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:43:07,558][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:43:07,559][DEBUG][AStockScheduler] 交易时间判断 20:43:07.558140 -> False
+[2026-09-14 20:43:07,559][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:43:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:43:07,605][DEBUG][AStockScheduler] 交易时间判断 20:43:07.604048 -> False
+[2026-09-14 20:43:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:44:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:44:07,602][DEBUG][AStockScheduler] 交易时间判断 20:44:07.601029 -> False
+[2026-09-14 20:44:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:45:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:45:07,611][DEBUG][AStockScheduler] 交易时间判断 20:45:07.610747 -> False
+[2026-09-14 20:45:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:46:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:46:07,603][DEBUG][AStockScheduler] 交易时间判断 20:46:07.602499 -> False
+[2026-09-14 20:46:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:47:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:47:07,608][DEBUG][AStockScheduler] 交易时间判断 20:47:07.606995 -> False
+[2026-09-14 20:47:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:48:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:48:07,605][DEBUG][AStockScheduler] 交易时间判断 20:48:07.605037 -> False
+[2026-09-14 20:48:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:49:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:49:07,602][DEBUG][AStockScheduler] 交易时间判断 20:49:07.602580 -> False
+[2026-09-14 20:49:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:50:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:50:07,613][DEBUG][AStockScheduler] 交易时间判断 20:50:07.612366 -> False
+[2026-09-14 20:50:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:51:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:51:07,613][DEBUG][AStockScheduler] 交易时间判断 20:51:07.612596 -> False
+[2026-09-14 20:51:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:52:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:52:07,601][DEBUG][AStockScheduler] 交易时间判断 20:52:07.600280 -> False
+[2026-09-14 20:52:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:53:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:53:07,604][DEBUG][AStockScheduler] 交易时间判断 20:53:07.604213 -> False
+[2026-09-14 20:53:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:54:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:54:07,601][DEBUG][AStockScheduler] 交易时间判断 20:54:07.600292 -> False
+[2026-09-14 20:54:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:55:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:55:07,611][DEBUG][AStockScheduler] 交易时间判断 20:55:07.611434 -> False
+[2026-09-14 20:55:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:56:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:56:07,602][DEBUG][AStockScheduler] 交易时间判断 20:56:07.600612 -> False
+[2026-09-14 20:56:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:57:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:57:07,606][DEBUG][AStockScheduler] 交易时间判断 20:57:07.605411 -> False
+[2026-09-14 20:57:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:58:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:58:07,610][DEBUG][AStockScheduler] 交易时间判断 20:58:07.609551 -> False
+[2026-09-14 20:58:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 20:59:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 20:59:07,611][DEBUG][AStockScheduler] 交易时间判断 20:59:07.610273 -> False
+[2026-09-14 20:59:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:00:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:00:07,602][DEBUG][AStockScheduler] 交易时间判断 21:00:07.601323 -> False
+[2026-09-14 21:00:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:01:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:01:07,611][DEBUG][AStockScheduler] 交易时间判断 21:01:07.609698 -> False
+[2026-09-14 21:01:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:02:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:02:07,610][DEBUG][AStockScheduler] 交易时间判断 21:02:07.610503 -> False
+[2026-09-14 21:02:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:03:07,549][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:03:07,549][DEBUG][AStockScheduler] 交易时间判断 21:03:07.549227 -> False
+[2026-09-14 21:03:07,549][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:03:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:03:07,610][DEBUG][AStockScheduler] 交易时间判断 21:03:07.610771 -> False
+[2026-09-14 21:03:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:04:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:04:07,604][DEBUG][AStockScheduler] 交易时间判断 21:04:07.604593 -> False
+[2026-09-14 21:04:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:05:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:05:07,604][DEBUG][AStockScheduler] 交易时间判断 21:05:07.604163 -> False
+[2026-09-14 21:05:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:06:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:06:07,609][DEBUG][AStockScheduler] 交易时间判断 21:06:07.609074 -> False
+[2026-09-14 21:06:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:07:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:07:07,603][DEBUG][AStockScheduler] 交易时间判断 21:07:07.603459 -> False
+[2026-09-14 21:07:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:08:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:08:07,613][DEBUG][AStockScheduler] 交易时间判断 21:08:07.613695 -> False
+[2026-09-14 21:08:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:09:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:09:07,608][DEBUG][AStockScheduler] 交易时间判断 21:09:07.607703 -> False
+[2026-09-14 21:09:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:10:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:10:07,605][DEBUG][AStockScheduler] 交易时间判断 21:10:07.604357 -> False
+[2026-09-14 21:10:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:11:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:11:07,604][DEBUG][AStockScheduler] 交易时间判断 21:11:07.603312 -> False
+[2026-09-14 21:11:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:12:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:12:07,615][DEBUG][AStockScheduler] 交易时间判断 21:12:07.615466 -> False
+[2026-09-14 21:12:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:13:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:13:07,603][DEBUG][AStockScheduler] 交易时间判断 21:13:07.602104 -> False
+[2026-09-14 21:13:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:14:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:14:07,615][DEBUG][AStockScheduler] 交易时间判断 21:14:07.613617 -> False
+[2026-09-14 21:14:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:15:07,619][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:15:07,621][DEBUG][AStockScheduler] 交易时间判断 21:15:07.619833 -> False
+[2026-09-14 21:15:07,622][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:16:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:16:07,614][DEBUG][AStockScheduler] 交易时间判断 21:16:07.613365 -> False
+[2026-09-14 21:16:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:17:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:17:07,612][DEBUG][AStockScheduler] 交易时间判断 21:17:07.611314 -> False
+[2026-09-14 21:17:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:18:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:18:07,601][DEBUG][AStockScheduler] 交易时间判断 21:18:07.599827 -> False
+[2026-09-14 21:18:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:19:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:19:07,610][DEBUG][AStockScheduler] 交易时间判断 21:19:07.609561 -> False
+[2026-09-14 21:19:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:20:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:20:07,603][DEBUG][AStockScheduler] 交易时间判断 21:20:07.602090 -> False
+[2026-09-14 21:20:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:21:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:21:07,616][DEBUG][AStockScheduler] 交易时间判断 21:21:07.615546 -> False
+[2026-09-14 21:21:07,616][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:22:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:22:07,613][DEBUG][AStockScheduler] 交易时间判断 21:22:07.612696 -> False
+[2026-09-14 21:22:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:23:07,547][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:23:07,548][DEBUG][AStockScheduler] 交易时间判断 21:23:07.547386 -> False
+[2026-09-14 21:23:07,548][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:23:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:23:07,613][DEBUG][AStockScheduler] 交易时间判断 21:23:07.612627 -> False
+[2026-09-14 21:23:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:24:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:24:07,611][DEBUG][AStockScheduler] 交易时间判断 21:24:07.609657 -> False
+[2026-09-14 21:24:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:25:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:25:07,605][DEBUG][AStockScheduler] 交易时间判断 21:25:07.605740 -> False
+[2026-09-14 21:25:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:26:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:26:07,608][DEBUG][AStockScheduler] 交易时间判断 21:26:07.607243 -> False
+[2026-09-14 21:26:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:27:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:27:07,613][DEBUG][AStockScheduler] 交易时间判断 21:27:07.613502 -> False
+[2026-09-14 21:27:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:28:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:28:07,605][DEBUG][AStockScheduler] 交易时间判断 21:28:07.605073 -> False
+[2026-09-14 21:28:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:29:07,613][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:29:07,613][DEBUG][AStockScheduler] 交易时间判断 21:29:07.613210 -> False
+[2026-09-14 21:29:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:30:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:30:07,607][DEBUG][AStockScheduler] 交易时间判断 21:30:07.607547 -> False
+[2026-09-14 21:30:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:31:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:31:07,607][DEBUG][AStockScheduler] 交易时间判断 21:31:07.607459 -> False
+[2026-09-14 21:31:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:32:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:32:07,603][DEBUG][AStockScheduler] 交易时间判断 21:32:07.603034 -> False
+[2026-09-14 21:32:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:33:07,598][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:33:07,598][DEBUG][AStockScheduler] 交易时间判断 21:33:07.598309 -> False
+[2026-09-14 21:33:07,598][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:34:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:34:07,606][DEBUG][AStockScheduler] 交易时间判断 21:34:07.606363 -> False
+[2026-09-14 21:34:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:35:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:35:07,608][DEBUG][AStockScheduler] 交易时间判断 21:35:07.608501 -> False
+[2026-09-14 21:35:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:36:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:36:07,603][DEBUG][AStockScheduler] 交易时间判断 21:36:07.603878 -> False
+[2026-09-14 21:36:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:37:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:37:07,612][DEBUG][AStockScheduler] 交易时间判断 21:37:07.611739 -> False
+[2026-09-14 21:37:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:38:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:38:07,606][DEBUG][AStockScheduler] 交易时间判断 21:38:07.604983 -> False
+[2026-09-14 21:38:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:39:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:39:07,601][DEBUG][AStockScheduler] 交易时间判断 21:39:07.601451 -> False
+[2026-09-14 21:39:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:40:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:40:07,610][DEBUG][AStockScheduler] 交易时间判断 21:40:07.609632 -> False
+[2026-09-14 21:40:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:41:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:41:07,607][DEBUG][AStockScheduler] 交易时间判断 21:41:07.605990 -> False
+[2026-09-14 21:41:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:42:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:42:07,612][DEBUG][AStockScheduler] 交易时间判断 21:42:07.611031 -> False
+[2026-09-14 21:42:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:43:07,553][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:43:07,553][DEBUG][AStockScheduler] 交易时间判断 21:43:07.553439 -> False
+[2026-09-14 21:43:07,554][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:43:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:43:07,599][DEBUG][AStockScheduler] 交易时间判断 21:43:07.599397 -> False
+[2026-09-14 21:43:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:44:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:44:07,601][DEBUG][AStockScheduler] 交易时间判断 21:44:07.600570 -> False
+[2026-09-14 21:44:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:45:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:45:07,607][DEBUG][AStockScheduler] 交易时间判断 21:45:07.607934 -> False
+[2026-09-14 21:45:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:46:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:46:07,601][DEBUG][AStockScheduler] 交易时间判断 21:46:07.600168 -> False
+[2026-09-14 21:46:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:47:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:47:07,604][DEBUG][AStockScheduler] 交易时间判断 21:47:07.602594 -> False
+[2026-09-14 21:47:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:48:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:48:07,612][DEBUG][AStockScheduler] 交易时间判断 21:48:07.611059 -> False
+[2026-09-14 21:48:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:49:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:49:07,600][DEBUG][AStockScheduler] 交易时间判断 21:49:07.600045 -> False
+[2026-09-14 21:49:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:50:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:50:07,602][DEBUG][AStockScheduler] 交易时间判断 21:50:07.601133 -> False
+[2026-09-14 21:50:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:51:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:51:07,607][DEBUG][AStockScheduler] 交易时间判断 21:51:07.607423 -> False
+[2026-09-14 21:51:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:52:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:52:07,610][DEBUG][AStockScheduler] 交易时间判断 21:52:07.610778 -> False
+[2026-09-14 21:52:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:53:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:53:07,603][DEBUG][AStockScheduler] 交易时间判断 21:53:07.602086 -> False
+[2026-09-14 21:53:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:54:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:54:07,602][DEBUG][AStockScheduler] 交易时间判断 21:54:07.600645 -> False
+[2026-09-14 21:54:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:55:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:55:07,609][DEBUG][AStockScheduler] 交易时间判断 21:55:07.609246 -> False
+[2026-09-14 21:55:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:56:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:56:07,610][DEBUG][AStockScheduler] 交易时间判断 21:56:07.608984 -> False
+[2026-09-14 21:56:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:57:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:57:07,610][DEBUG][AStockScheduler] 交易时间判断 21:57:07.610692 -> False
+[2026-09-14 21:57:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:58:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:58:07,603][DEBUG][AStockScheduler] 交易时间判断 21:58:07.601630 -> False
+[2026-09-14 21:58:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 21:59:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 21:59:07,606][DEBUG][AStockScheduler] 交易时间判断 21:59:07.606974 -> False
+[2026-09-14 21:59:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:00:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:00:07,601][DEBUG][AStockScheduler] 交易时间判断 22:00:07.600237 -> False
+[2026-09-14 22:00:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:01:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:01:07,601][DEBUG][AStockScheduler] 交易时间判断 22:01:07.601025 -> False
+[2026-09-14 22:01:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:02:07,614][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:02:07,614][DEBUG][AStockScheduler] 交易时间判断 22:02:07.614220 -> False
+[2026-09-14 22:02:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:03:07,560][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:03:07,560][DEBUG][AStockScheduler] 交易时间判断 22:03:07.560061 -> False
+[2026-09-14 22:03:07,561][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:03:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:03:07,607][DEBUG][AStockScheduler] 交易时间判断 22:03:07.607456 -> False
+[2026-09-14 22:03:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:04:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:04:07,607][DEBUG][AStockScheduler] 交易时间判断 22:04:07.606263 -> False
+[2026-09-14 22:04:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:05:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:05:07,608][DEBUG][AStockScheduler] 交易时间判断 22:05:07.608709 -> False
+[2026-09-14 22:05:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:06:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:06:07,608][DEBUG][AStockScheduler] 交易时间判断 22:06:07.607008 -> False
+[2026-09-14 22:06:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:07:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:07:07,606][DEBUG][AStockScheduler] 交易时间判断 22:07:07.605488 -> False
+[2026-09-14 22:07:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:08:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:08:07,603][DEBUG][AStockScheduler] 交易时间判断 22:08:07.602302 -> False
+[2026-09-14 22:08:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:09:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:09:07,600][DEBUG][AStockScheduler] 交易时间判断 22:09:07.599026 -> False
+[2026-09-14 22:09:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:10:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:10:07,607][DEBUG][AStockScheduler] 交易时间判断 22:10:07.605898 -> False
+[2026-09-14 22:10:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:11:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:11:07,606][DEBUG][AStockScheduler] 交易时间判断 22:11:07.604952 -> False
+[2026-09-14 22:11:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:12:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:12:07,600][DEBUG][AStockScheduler] 交易时间判断 22:12:07.600944 -> False
+[2026-09-14 22:12:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:13:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:13:07,610][DEBUG][AStockScheduler] 交易时间判断 22:13:07.610619 -> False
+[2026-09-14 22:13:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:14:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:14:07,604][DEBUG][AStockScheduler] 交易时间判断 22:14:07.604065 -> False
+[2026-09-14 22:14:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:15:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:15:07,609][DEBUG][AStockScheduler] 交易时间判断 22:15:07.609220 -> False
+[2026-09-14 22:15:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:16:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:16:07,602][DEBUG][AStockScheduler] 交易时间判断 22:16:07.601514 -> False
+[2026-09-14 22:16:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:17:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:17:07,613][DEBUG][AStockScheduler] 交易时间判断 22:17:07.612069 -> False
+[2026-09-14 22:17:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:18:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:18:07,615][DEBUG][AStockScheduler] 交易时间判断 22:18:07.613860 -> False
+[2026-09-14 22:18:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:19:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:19:07,609][DEBUG][AStockScheduler] 交易时间判断 22:19:07.609019 -> False
+[2026-09-14 22:19:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:20:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:20:07,599][DEBUG][AStockScheduler] 交易时间判断 22:20:07.599567 -> False
+[2026-09-14 22:20:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:21:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:21:07,609][DEBUG][AStockScheduler] 交易时间判断 22:21:07.607532 -> False
+[2026-09-14 22:21:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:22:07,598][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:22:07,599][DEBUG][AStockScheduler] 交易时间判断 22:22:07.598595 -> False
+[2026-09-14 22:22:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:23:07,554][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:23:07,554][DEBUG][AStockScheduler] 交易时间判断 22:23:07.553199 -> False
+[2026-09-14 22:23:07,554][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:23:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:23:07,603][DEBUG][AStockScheduler] 交易时间判断 22:23:07.601939 -> False
+[2026-09-14 22:23:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:24:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:24:07,607][DEBUG][AStockScheduler] 交易时间判断 22:24:07.605972 -> False
+[2026-09-14 22:24:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:25:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:25:07,612][DEBUG][AStockScheduler] 交易时间判断 22:25:07.612205 -> False
+[2026-09-14 22:25:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:26:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:26:07,601][DEBUG][AStockScheduler] 交易时间判断 22:26:07.601822 -> False
+[2026-09-14 22:26:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:27:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:27:07,600][DEBUG][AStockScheduler] 交易时间判断 22:27:07.600915 -> False
+[2026-09-14 22:27:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:28:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:28:07,609][DEBUG][AStockScheduler] 交易时间判断 22:28:07.608796 -> False
+[2026-09-14 22:28:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:29:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:29:07,611][DEBUG][AStockScheduler] 交易时间判断 22:29:07.611711 -> False
+[2026-09-14 22:29:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:30:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:30:07,605][DEBUG][AStockScheduler] 交易时间判断 22:30:07.604495 -> False
+[2026-09-14 22:30:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:31:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:31:07,602][DEBUG][AStockScheduler] 交易时间判断 22:31:07.601469 -> False
+[2026-09-14 22:31:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:32:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:32:07,604][DEBUG][AStockScheduler] 交易时间判断 22:32:07.604777 -> False
+[2026-09-14 22:32:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:33:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:33:07,599][DEBUG][AStockScheduler] 交易时间判断 22:33:07.599979 -> False
+[2026-09-14 22:33:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:34:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:34:07,615][DEBUG][AStockScheduler] 交易时间判断 22:34:07.615207 -> False
+[2026-09-14 22:34:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:35:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:35:07,613][DEBUG][AStockScheduler] 交易时间判断 22:35:07.611780 -> False
+[2026-09-14 22:35:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:36:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:36:07,609][DEBUG][AStockScheduler] 交易时间判断 22:36:07.607881 -> False
+[2026-09-14 22:36:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:37:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:37:07,603][DEBUG][AStockScheduler] 交易时间判断 22:37:07.602560 -> False
+[2026-09-14 22:37:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:38:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:38:07,606][DEBUG][AStockScheduler] 交易时间判断 22:38:07.605327 -> False
+[2026-09-14 22:38:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:39:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:39:07,611][DEBUG][AStockScheduler] 交易时间判断 22:39:07.610277 -> False
+[2026-09-14 22:39:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:40:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:40:07,608][DEBUG][AStockScheduler] 交易时间判断 22:40:07.608170 -> False
+[2026-09-14 22:40:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:41:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:41:07,612][DEBUG][AStockScheduler] 交易时间判断 22:41:07.611350 -> False
+[2026-09-14 22:41:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:42:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:42:07,602][DEBUG][AStockScheduler] 交易时间判断 22:42:07.602970 -> False
+[2026-09-14 22:42:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:43:07,555][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:43:07,556][DEBUG][AStockScheduler] 交易时间判断 22:43:07.555257 -> False
+[2026-09-14 22:43:07,556][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:43:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:43:07,602][DEBUG][AStockScheduler] 交易时间判断 22:43:07.601191 -> False
+[2026-09-14 22:43:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:44:07,608][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:44:07,608][DEBUG][AStockScheduler] 交易时间判断 22:44:07.607494 -> False
+[2026-09-14 22:44:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:45:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:45:07,610][DEBUG][AStockScheduler] 交易时间判断 22:45:07.610363 -> False
+[2026-09-14 22:45:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:46:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:46:07,611][DEBUG][AStockScheduler] 交易时间判断 22:46:07.609730 -> False
+[2026-09-14 22:46:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:47:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:47:07,606][DEBUG][AStockScheduler] 交易时间判断 22:47:07.606670 -> False
+[2026-09-14 22:47:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:48:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:48:07,612][DEBUG][AStockScheduler] 交易时间判断 22:48:07.611547 -> False
+[2026-09-14 22:48:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:49:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:49:07,599][DEBUG][AStockScheduler] 交易时间判断 22:49:07.599747 -> False
+[2026-09-14 22:49:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:50:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:50:07,611][DEBUG][AStockScheduler] 交易时间判断 22:50:07.611507 -> False
+[2026-09-14 22:50:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:51:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:51:07,604][DEBUG][AStockScheduler] 交易时间判断 22:51:07.603485 -> False
+[2026-09-14 22:51:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:52:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:52:07,607][DEBUG][AStockScheduler] 交易时间判断 22:52:07.605851 -> False
+[2026-09-14 22:52:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:53:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:53:07,607][DEBUG][AStockScheduler] 交易时间判断 22:53:07.606011 -> False
+[2026-09-14 22:53:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:54:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:54:07,604][DEBUG][AStockScheduler] 交易时间判断 22:54:07.603725 -> False
+[2026-09-14 22:54:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:55:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:55:07,602][DEBUG][AStockScheduler] 交易时间判断 22:55:07.602763 -> False
+[2026-09-14 22:55:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:56:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:56:07,612][DEBUG][AStockScheduler] 交易时间判断 22:56:07.612535 -> False
+[2026-09-14 22:56:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:57:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:57:07,601][DEBUG][AStockScheduler] 交易时间判断 22:57:07.601313 -> False
+[2026-09-14 22:57:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:58:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:58:07,605][DEBUG][AStockScheduler] 交易时间判断 22:58:07.604478 -> False
+[2026-09-14 22:58:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 22:59:07,604][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 22:59:07,606][DEBUG][AStockScheduler] 交易时间判断 22:59:07.604673 -> False
+[2026-09-14 22:59:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:00:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:00:07,612][DEBUG][AStockScheduler] 交易时间判断 23:00:07.612403 -> False
+[2026-09-14 23:00:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:01:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:01:07,612][DEBUG][AStockScheduler] 交易时间判断 23:01:07.610975 -> False
+[2026-09-14 23:01:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:02:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:02:07,603][DEBUG][AStockScheduler] 交易时间判断 23:02:07.601809 -> False
+[2026-09-14 23:02:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:03:07,565][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:03:07,565][DEBUG][AStockScheduler] 交易时间判断 23:03:07.565937 -> False
+[2026-09-14 23:03:07,565][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:03:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:03:07,612][DEBUG][AStockScheduler] 交易时间判断 23:03:07.611056 -> False
+[2026-09-14 23:03:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:04:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:04:07,606][DEBUG][AStockScheduler] 交易时间判断 23:04:07.606160 -> False
+[2026-09-14 23:04:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:05:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:05:07,602][DEBUG][AStockScheduler] 交易时间判断 23:05:07.602405 -> False
+[2026-09-14 23:05:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:06:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:06:07,611][DEBUG][AStockScheduler] 交易时间判断 23:06:07.611485 -> False
+[2026-09-14 23:06:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:07:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:07:07,602][DEBUG][AStockScheduler] 交易时间判断 23:07:07.602403 -> False
+[2026-09-14 23:07:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:08:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:08:07,599][DEBUG][AStockScheduler] 交易时间判断 23:08:07.599584 -> False
+[2026-09-14 23:08:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:09:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:09:07,602][DEBUG][AStockScheduler] 交易时间判断 23:09:07.601157 -> False
+[2026-09-14 23:09:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:10:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:10:07,612][DEBUG][AStockScheduler] 交易时间判断 23:10:07.611266 -> False
+[2026-09-14 23:10:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:11:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:11:07,606][DEBUG][AStockScheduler] 交易时间判断 23:11:07.606666 -> False
+[2026-09-14 23:11:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:12:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:12:07,607][DEBUG][AStockScheduler] 交易时间判断 23:12:07.605987 -> False
+[2026-09-14 23:12:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:13:07,615][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:13:07,615][DEBUG][AStockScheduler] 交易时间判断 23:13:07.615087 -> False
+[2026-09-14 23:13:07,616][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:14:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:14:07,601][DEBUG][AStockScheduler] 交易时间判断 23:14:07.601524 -> False
+[2026-09-14 23:14:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:15:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:15:07,611][DEBUG][AStockScheduler] 交易时间判断 23:15:07.610325 -> False
+[2026-09-14 23:15:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:16:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:16:07,607][DEBUG][AStockScheduler] 交易时间判断 23:16:07.606420 -> False
+[2026-09-14 23:16:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:17:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:17:07,614][DEBUG][AStockScheduler] 交易时间判断 23:17:07.612716 -> False
+[2026-09-14 23:17:07,615][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:18:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:18:07,608][DEBUG][AStockScheduler] 交易时间判断 23:18:07.607279 -> False
+[2026-09-14 23:18:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:19:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:19:07,612][DEBUG][AStockScheduler] 交易时间判断 23:19:07.612437 -> False
+[2026-09-14 23:19:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:20:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:20:07,603][DEBUG][AStockScheduler] 交易时间判断 23:20:07.602533 -> False
+[2026-09-14 23:20:07,603][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:21:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:21:07,607][DEBUG][AStockScheduler] 交易时间判断 23:21:07.607455 -> False
+[2026-09-14 23:21:07,607][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:22:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:22:07,608][DEBUG][AStockScheduler] 交易时间判断 23:22:07.606999 -> False
+[2026-09-14 23:22:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:23:07,554][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:23:07,554][DEBUG][AStockScheduler] 交易时间判断 23:23:07.554468 -> False
+[2026-09-14 23:23:07,554][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:23:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:23:07,601][DEBUG][AStockScheduler] 交易时间判断 23:23:07.601473 -> False
+[2026-09-14 23:23:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:24:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:24:07,609][DEBUG][AStockScheduler] 交易时间判断 23:24:07.607774 -> False
+[2026-09-14 23:24:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:25:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:25:07,610][DEBUG][AStockScheduler] 交易时间判断 23:25:07.610975 -> False
+[2026-09-14 23:25:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:26:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:26:07,612][DEBUG][AStockScheduler] 交易时间判断 23:26:07.610559 -> False
+[2026-09-14 23:26:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:27:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:27:07,601][DEBUG][AStockScheduler] 交易时间判断 23:27:07.600407 -> False
+[2026-09-14 23:27:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:28:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:28:07,609][DEBUG][AStockScheduler] 交易时间判断 23:28:07.609273 -> False
+[2026-09-14 23:28:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:29:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:29:07,610][DEBUG][AStockScheduler] 交易时间判断 23:29:07.609719 -> False
+[2026-09-14 23:29:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:30:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:30:07,600][DEBUG][AStockScheduler] 交易时间判断 23:30:07.600916 -> False
+[2026-09-14 23:30:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:31:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:31:07,608][DEBUG][AStockScheduler] 交易时间判断 23:31:07.607685 -> False
+[2026-09-14 23:31:07,608][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:32:07,602][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:32:07,604][DEBUG][AStockScheduler] 交易时间判断 23:32:07.602797 -> False
+[2026-09-14 23:32:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:33:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:33:07,611][DEBUG][AStockScheduler] 交易时间判断 23:33:07.610330 -> False
+[2026-09-14 23:33:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:34:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:34:07,600][DEBUG][AStockScheduler] 交易时间判断 23:34:07.599420 -> False
+[2026-09-14 23:34:07,600][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:35:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:35:07,610][DEBUG][AStockScheduler] 交易时间判断 23:35:07.609527 -> False
+[2026-09-14 23:35:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:36:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:36:07,605][DEBUG][AStockScheduler] 交易时间判断 23:36:07.603862 -> False
+[2026-09-14 23:36:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:37:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:37:07,604][DEBUG][AStockScheduler] 交易时间判断 23:37:07.603128 -> False
+[2026-09-14 23:37:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:38:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:38:07,611][DEBUG][AStockScheduler] 交易时间判断 23:38:07.610175 -> False
+[2026-09-14 23:38:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:39:07,607][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:39:07,609][DEBUG][AStockScheduler] 交易时间判断 23:39:07.607800 -> False
+[2026-09-14 23:39:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:40:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:40:07,606][DEBUG][AStockScheduler] 交易时间判断 23:40:07.604822 -> False
+[2026-09-14 23:40:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:41:07,603][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:41:07,604][DEBUG][AStockScheduler] 交易时间判断 23:41:07.603524 -> False
+[2026-09-14 23:41:07,604][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:42:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:42:07,606][DEBUG][AStockScheduler] 交易时间判断 23:42:07.606980 -> False
+[2026-09-14 23:42:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:43:07,563][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:43:07,563][DEBUG][AStockScheduler] 交易时间判断 23:43:07.563682 -> False
+[2026-09-14 23:43:07,563][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:43:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:43:07,609][DEBUG][AStockScheduler] 交易时间判断 23:43:07.609675 -> False
+[2026-09-14 23:43:07,610][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:44:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:44:07,606][DEBUG][AStockScheduler] 交易时间判断 23:44:07.605300 -> False
+[2026-09-14 23:44:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:45:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:45:07,613][DEBUG][AStockScheduler] 交易时间判断 23:45:07.612763 -> False
+[2026-09-14 23:45:07,613][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:46:07,605][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:46:07,605][DEBUG][AStockScheduler] 交易时间判断 23:46:07.605434 -> False
+[2026-09-14 23:46:07,605][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:47:07,612][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:47:07,612][DEBUG][AStockScheduler] 交易时间判断 23:47:07.612151 -> False
+[2026-09-14 23:47:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:48:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:48:07,602][DEBUG][AStockScheduler] 交易时间判断 23:48:07.600723 -> False
+[2026-09-14 23:48:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:49:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:49:07,600][DEBUG][AStockScheduler] 交易时间判断 23:49:07.600028 -> False
+[2026-09-14 23:49:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:50:07,606][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:50:07,606][DEBUG][AStockScheduler] 交易时间判断 23:50:07.606892 -> False
+[2026-09-14 23:50:07,606][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:51:07,609][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:51:07,609][DEBUG][AStockScheduler] 交易时间判断 23:51:07.609194 -> False
+[2026-09-14 23:51:07,609][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:52:07,600][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:52:07,601][DEBUG][AStockScheduler] 交易时间判断 23:52:07.600056 -> False
+[2026-09-14 23:52:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:53:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:53:07,599][DEBUG][AStockScheduler] 交易时间判断 23:53:07.597882 -> False
+[2026-09-14 23:53:07,599][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:54:07,610][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:54:07,611][DEBUG][AStockScheduler] 交易时间判断 23:54:07.610055 -> False
+[2026-09-14 23:54:07,611][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:55:07,599][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:55:07,600][DEBUG][AStockScheduler] 交易时间判断 23:55:07.599433 -> False
+[2026-09-14 23:55:07,601][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:56:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:56:07,601][DEBUG][AStockScheduler] 交易时间判断 23:56:07.599609 -> False
+[2026-09-14 23:56:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:57:07,601][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:57:07,602][DEBUG][AStockScheduler] 交易时间判断 23:57:07.601384 -> False
+[2026-09-14 23:57:07,602][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:58:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:58:07,613][DEBUG][AStockScheduler] 交易时间判断 23:58:07.611897 -> False
+[2026-09-14 23:58:07,614][DEBUG][AStockScheduler] 非交易时间，任务跳过
+[2026-09-14 23:59:07,611][DEBUG][AStockScheduler] 交易日判断 2026-09-14 -> True
+[2026-09-14 23:59:07,612][DEBUG][AStockScheduler] 交易时间判断 23:59:07.611072 -> False
+[2026-09-14 23:59:07,612][DEBUG][AStockScheduler] 非交易时间，任务跳过

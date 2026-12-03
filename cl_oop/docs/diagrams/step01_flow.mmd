@@ -1,0 +1,17 @@
+flowchart TD
+  S(["新的一根原始K线 raw"]) --> E{"已有合并K线？"}
+  E -- 没有 --> N0["成为合并K线 #0<br/>方向 = None"]
+  E -- 有 --> I{"raw 与最后一根合并K线 n<br/>有包含？（边界相等也算）"}
+  I -- 无包含 --> D["高低点必然同升或同降<br/>方向：raw.high > n.high ? 向上 : 向下"]
+  D --> F["n.final = True（定型）<br/>raw 成为新合并K线 n+1"]
+  I -- 有包含 --> Q{"n 是第一根？"}
+  Q -- 是 --> C["方向 = config.first_merge_direction<br/>（实现约定，默认向上）"]
+  Q -- 否 --> G{"g(n) ≥ g(n-1)？<br/>L65 第6段"}
+  G -- 是 --> U["向上：[max d, max g]<br/>高高"]
+  G -- 否 --> W["向下：[min d, min g]<br/>低低"]
+  C --> ABS
+  U --> ABS["n.absorb(raw)：更新高低点及其来源、raw_end<br/>n 仍是最后一根，继续和下一根比（顺序原则 L65 第4段）"]
+  W --> ABS
+  N0 --> R(["返回 MergeEvent"])
+  F --> R
+  ABS --> R

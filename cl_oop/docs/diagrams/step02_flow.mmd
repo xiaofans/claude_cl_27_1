@@ -1,0 +1,10 @@
+flowchart TD
+  S(["收到 MergeEvent"]) --> A{"action == NEW<br/>且合并K线 ≥ 3 根？"}
+  A -- 否 --> X["MERGE 只改变最后一根：<br/>三根组合类型不变，不产生、不消除分型"]
+  A -- 是 --> T["取最后三根：left = #k-2，middle = #k-1，right = #k"]
+  T --> B{"middle.direction, right.direction"}
+  B -- "↑ ↓" --> TOP["顶分型<br/>顶 = middle.high（真实最高价，落在 high_raw）"]
+  B -- "↓ ↑" --> BOT["底分型<br/>底 = middle.low（真实最低价，落在 low_raw）"]
+  B -- "↑ ↑ / ↓ ↓" --> NO["上升K线 / 下降K线，不是分型"]
+  TOP --> K["追加到 fractals，从此不再改变"]
+  BOT --> K

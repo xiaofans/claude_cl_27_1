@@ -1,0 +1,23 @@
+stateDiagram-v2
+  direction TB
+  state "进行中 OPEN" as OPEN
+  state "已结束 ENDED · 暂定" as ENDED
+  state "已结束 ENDED · 已固定" as FIXED
+  state "已确认 CONFIRMED" as CONF
+  [*] --> OPEN : 从上一段的终点出发
+  OPEN --> ENDED : 特征序列分型出现（第一 / 第二种情况）
+  ENDED --> OPEN : 下一段成立前被越过（L71 第7段）；笔的变化推翻了判定
+  ENDED --> FIXED : 下一段成立（≥3 笔、创出新极值，L78 第18段）
+  FIXED --> CONF : 判定时读到的笔都已确认（Step 3 笔确认定理）
+  FIXED --> ENDED : 依据的笔变了（延伸、撤销），退回重算
+  note right of OPEN : 创新极值时终点跟着移动
+  note right of FIXED
+    笔的端点不变，就不会再被改；
+    笔还会变，所以要等笔确认
+    才算"已确认"。
+    后一段的起点被越过时，
+    后一段继续延伸，起点不再是
+    段内极值（L78 第16段）。
+    chan_v3 做法没有"固定"，
+    所以不标已确认。
+  end note

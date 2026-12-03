@@ -1,0 +1,35 @@
+Step 9 递归：不足次级别的连接段不参与构成中枢；多级别K线图只有每层最后一段画虚线
+
+起因：多级别K线图上"1分钟走势"虚线、实线相间，查走势递归。
+
+递归（chanlun_oop/core/recursion.py、trend.py、pivot.py、recursive.py）
+- LevelMove.sub：不到 3 段下一级走势、又不是 3+3+3 分组的连接段（L54 第19段的 g0d1），
+  只连接，不能做上一级中枢的前三段（L18 第5段、L35 第6段）。修正前 12 只股票的 288 个
+  5 分钟中枢里，有 49 个用到了这样的段。
+- LevelMove.split 只标整段由 3+3+3 分组连成的走势（group_spans）。修正前，转折点合并后
+  跨进分组的走势也被标上（1882 段标了 1199，真分组 801）；两个 9 段中枢的分组之间夹着的
+  一段也被当成了分组。
+- move_bounds：中枢从走势类型的起点开始时，起点也算分组点。
+- PivotDetector 判断"段没变"时也看 sub；RecLevel.summary 加 moves_sub。
+
+多级别K线图（viz/templates/echarts_page.html）
+- 走势：实线 = 已确认，淡色实线 = 已结束、待确认，虚线只有每层最后一段（还在走）。
+- 不再单独画 3+3+3 分组；线段一律实线。
+
+测试
+- test_step09_recursive.py：加 test_connector_not_in_pivot_L54_19、
+  test_connector_between_two_groups_not_split（共 14 项）。
+- test_echarts_service.py：检查每层只有最后一段进行中；HTTP 测试不碰真的 tushare
+  （clfree 里有 ts_data_source.py 时，本地没有的代码也只报 404）。
+- 全部 299 项在 Python 3.13、3.8 上通过。
+
+重跑统计，更新文档、图、回放页（docs/data、docs/img、docs/html）
+- Step 9（26 只）：5 分钟中枢 297 → 286，30 分钟 57 → 54；1 分钟级别不变。
+- Step 10：1 分钟级别不变，5 分钟、30 分钟级别的程式有变化。
+- Step 11：1 分钟、5 分钟级别的同级别分解不变，30 分钟级别有变化。
+- 专题 2（98 只）：L25 每笔 +2.3% → +5.1%（随机入场 +5.8%），结论不变；两个例子改写。
+- 文档：step09 第 3.2、3.3、14 节；step10、step11、topic02 的数字（topic02 加第 14 节）；
+  viz 第 3.1 节；README、00。
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_0179MbzeMJLdiygPVmhMgx5f

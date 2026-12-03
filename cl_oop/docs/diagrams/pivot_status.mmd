@@ -1,0 +1,28 @@
+stateDiagram-v2
+  direction TB
+  state "延伸中 EXTENDING" as EXT
+  state "已结束 ENDED" as END
+  state "已确认 CONFIRMED" as CONF
+  [*] --> EXT : 三段已完成的线段有重叠（L18 第5段）
+  EXT --> END : 回试（回抽）那一段结束、没回到区间
+  END --> EXT : 依据的线段变了，回试又碰到区间
+  END --> CONF : 回试那一段已确认
+  EXT --> [*] : 依据的线段变了，三段不再重叠
+  note left of EXT
+    后面的段碰到区间就延伸
+    （L20 中心定理一）。
+    回试还在进行、没碰到区间：
+    第三类买卖点"候选"。
+    前三段都已确认 → 区间已确认
+    （zone_confirmed）：
+    存在和 [ZD, ZG] 都不会再变；
+    紧接着前一个中枢的，
+    还要等第四段确认
+    （是否按 L61 往前组合）。
+  end note
+  note right of CONF
+    依据的线段（含回试那一段）
+    都已确认，以后任何K线
+    都改变不了它；
+    回测只用已确认的。
+  end note

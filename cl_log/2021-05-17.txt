@@ -1,0 +1,155 @@
+2021-05-17 15:30:00 - INFO  - ##############################################################
+
+2021-05-17 15:30:00 - INFO  -  策略思路，缠论日线三买，成交量，macd，深度学习，BERT-pretrained model + few shot meta-learning with texts data,其他， https://github.com/tomcat123a/-chanlun。
+
+2021-05-17 15:30:00 - INFO  - 一天结束
+
+2021-05-17 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621281631, 'order_id': 1621281631, 'time': datetime.datetime(2021, 5, 17, 9, 31), 'amount': 2900, 'price': 16.05})
+
+2021-05-17 15:30:00 - INFO  - 成交记录：UserTrade({'trade_id': 1621281630, 'order_id': 1621281630, 'time': datetime.datetime(2021, 5, 17, 9, 31), 'amount': 900, 'price': 17.5})
+
+2021-05-17 15:30:00 - INFO  - --------------盘后--------------
+
+2021-05-17 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621281631 security=600733.XSHG mode=OrderValue: _value=47935.38540000006 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-17 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 2900)
+
+2021-05-17 09:31:00 - INFO  - order StockOrder(entrust_id=1621281631 security=600733.XSHG mode=OrderValue: _value=47935.38540000006 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-17 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 2900) trade price: 16.05, amount:2900, commission: 23.2725
+
+2021-05-17 09:31:00 - INFO  - 下单检查标的数量：StockOrder(entrust_id=1621281631 security=600733.XSHG mode=OrderValue: _value=47935.38540000006 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-17 09:31:00 error=开仓数量必须是 100 的整数倍，调整为 2900)
+
+2021-05-17 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621281631 security=600733.XSHG mode=OrderValue: _value=47935.38540000006 style=MarketOrderStyle: _limit_price=0.0 side=long action=open margin=False entrust_time=2021-05-17 09:31:00 error=)
+
+2021-05-17 09:31:00 - INFO  - 开仓数量必须是100的整数倍，调整为 2900: Order(security=600733.XSHG mode=OrderValue: _value=47935.38540000006 style=MarketOrderStyle: _limit_price=0.0 side=long margin=False entrust_time=None)
+
+2021-05-17 09:31:00 - INFO  - 002507.XSHE
+
+2021-05-17 09:31:00 - INFO  - 603156.XSHG
+
+2021-05-17 09:31:00 - INFO  - 000567.XSHE
+
+2021-05-17 09:31:00 - INFO  - 000851.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600644.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300769.XSHE
+
+2021-05-17 09:31:00 - INFO  - 601988.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300137.XSHE
+
+2021-05-17 09:31:00 - INFO  - 688208.XSHG
+
+2021-05-17 09:31:00 - INFO  - 603667.XSHG
+
+2021-05-17 09:31:00 - INFO  - 000712.XSHE
+
+2021-05-17 09:31:00 - INFO  - 000557.XSHE
+
+2021-05-17 09:31:00 - INFO  - 300573.XSHE
+
+2021-05-17 09:31:00 - INFO  - 002420.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600085.XSHG
+
+2021-05-17 09:31:00 - INFO  - 601577.XSHG
+
+2021-05-17 09:31:00 - INFO  - 000858.XSHE
+
+2021-05-17 09:31:00 - INFO  - 002651.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600794.XSHG
+
+2021-05-17 09:31:00 - INFO  - 600590.XSHG
+
+2021-05-17 09:31:00 - INFO  - 601398.XSHG
+
+2021-05-17 09:31:00 - INFO  - 002536.XSHE
+
+2021-05-17 09:31:00 - INFO  - 300239.XSHE
+
+2021-05-17 09:31:00 - INFO  - 000045.XSHE
+
+2021-05-17 09:31:00 - INFO  - 002610.XSHE
+
+2021-05-17 09:31:00 - INFO  - 601939.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300627.XSHE
+
+2021-05-17 09:31:00 - INFO  - 002034.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600990.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300687.XSHE
+
+2021-05-17 09:31:00 - INFO  - 601619.XSHG
+
+2021-05-17 09:31:00 - INFO  - 603693.XSHG
+
+2021-05-17 09:31:00 - INFO  - 601886.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300587.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600771.XSHG
+
+2021-05-17 09:31:00 - INFO  - 000889.XSHE
+
+2021-05-17 09:31:00 - INFO  - 688366.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300357.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600481.XSHG
+
+2021-05-17 09:31:00 - INFO  - 688300.XSHG
+
+2021-05-17 09:31:00 - INFO  - 002312.XSHE
+
+2021-05-17 09:31:00 - INFO  - 300059.XSHE
+
+2021-05-17 09:31:00 - INFO  - 300790.XSHE
+
+2021-05-17 09:31:00 - INFO  - 002860.XSHE
+
+2021-05-17 09:31:00 - INFO  - 603681.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300121.XSHE
+
+2021-05-17 09:31:00 - INFO  - 002667.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600917.XSHG
+
+2021-05-17 09:31:00 - INFO  - 600039.XSHG
+
+2021-05-17 09:31:00 - INFO  - 000661.XSHE
+
+2021-05-17 09:31:00 - INFO  - 600436.XSHG
+
+2021-05-17 09:31:00 - INFO  - 300122.XSHE
+
+2021-05-17 09:31:00 - INFO  - 603177.XSHG
+
+2021-05-17 09:31:00 - INFO  - 603126.XSHG
+
+2021-05-17 09:31:00 - INFO  - 603185.XSHG
+
+2021-05-17 09:31:00 - INFO  - 600707.XSHG
+
+2021-05-17 09:31:00 - INFO  - Candidate stocks include:
+
+2021-05-17 09:31:00 - INFO  - 订单已委托：StockOrder(entrust_id=1621281630 security=000516.XSHE mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-17 09:31:00 error=)
+
+2021-05-17 09:31:00 - INFO  - order StockOrder(entrust_id=1621281630 security=000516.XSHE mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-17 09:31:00 error=) trade price: 17.5, amount:900, commission: 23.625
+
+2021-05-17 09:31:00 - INFO  - 订单已提交：StockOrder(entrust_id=1621281630 security=000516.XSHE mode=OrderTargetAmount: _amount=0 style=MarketOrderStyle: _limit_price=0.0 side=long action=close margin=False entrust_time=2021-05-17 09:31:00 error=)
+
+2021-05-17 09:31:00 - INFO  - --------------盘中--------------
+
+2021-05-17 09:00:00 - INFO  - 当前可用资金:463627.4790000006, 持有股票数量:5
+
+2021-05-17 09:00:00 - INFO  - 函数运行时间(before_market_open)：09:00:00
+
+2021-05-17 09:00:00 - INFO  - --------------盘前--------------
+
+2021-05-17 09:00:00 - INFO  - 当前可用资金:463627.4790000006, 持有股票数量:5
+
+2021-05-17 09:00:00 - INFO  - 函数运行时间(before_market_open)：09:00:00
+
+2021-05-17 09:00:00 - INFO  - --------------盘前--------------

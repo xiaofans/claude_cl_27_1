@@ -1,0 +1,196 @@
+classDiagram
+  direction LR
+  class RawBar {
+    <<value object>>
+    +int index
+    +time
+    +float open, high, low, close, volume
+  }
+  class MergedBar {
+    +int index
+    +float high, low
+    +int raw_start, raw_end
+    +int high_raw, low_raw
+    +Direction direction
+    +Direction merge_direction
+    +bool final
+    +absorb(raw, direction)
+  }
+  class Fractal {
+    <<value object>>
+    +FractalType type
+    +MergedBar left, middle, right
+    +price
+    +raw_index
+    +strength
+  }
+  class Move {
+    <<interface>>
+    +start: Fractal
+    +end: Fractal
+    +is_confirmed
+    +direction
+    +high, low
+    +span, raw_span
+    +overlaps(other)
+  }
+  class Stroke {
+    +int index
+    +StrokeMode mode
+    +StrokeStatus status
+    +created_at, confirmed_at
+    +gap, bar_count, raw_count
+    +explain()
+  }
+  class Segment {
+    +int index
+    +int start_at, end_at
+    +SegmentStatus status
+    +SegmentEnd end_info
+    +high, low（段内实际极值）
+    +start_is_extreme
+    +strokes, feature_view()
+    +created_at, confirmed_at
+  }
+  class SegmentEnd {
+    <<value object>>
+    +EndCase case: 第一种 / 第二种
+    +FeatureElement e1, e2, e3
+    +bool gap
+    +second: 第二特征序列分型
+    +next_end
+  }
+  class FeatureElement {
+    <<value object>>
+    +low, high
+    +first, last, count
+  }
+  class Pivot {
+    +int index, first, stop
+    +parts: List~Move~（含离开段）
+    +zg, zd（只由前三段决定）
+    +gg, g, d, dd（Z 走势段）
+    +enter, leave, back_move（回试）
+    +ThirdPoint third
+    +PivotStatus status, zone_confirmed
+    +PivotRelation relation
+    +upgraded, upgrade_zone()
+    +level, is_quasi
+    +explain(), pending()
+  }
+  class ThirdPoint {
+    <<value object>>
+    +kind: 三买 / 三卖
+    +price, point, back
+    +status: 候选 / 已结束 / 已确认
+    +bound: ZG / ZD
+  }
+  class TrendType {
+    +kind: 上涨 / 下跌 / 盘整
+    +pivots, first, last
+    +start_at, end_at, segments
+    +high, low, high_point, low_point
+    +TrendStatus status
+    +notes（截断、不在趋势里的原因）
+    +PivotGroup group
+    +oriented()（L23 方向）
+    +explain()
+  }
+  class PivotGroup {
+    +units: 相邻、彼此扩张的盘整
+    +pivots, gg, dd, zone, drift
+    +upgraded（9 段）
+    +label, explain()
+  }
+  class Force {
+    <<value object>>
+    +dif, dif_at（黄白线极值）
+    +area（同色柱子面积）
+    +height（最长柱子）
+  }
+  class Leg {
+    <<value object>>
+    +start, end: Fractal
+    +direction, first, stop
+    +unit: 线段 / 笔
+  }
+  class Comparison {
+    <<value object>>
+    +layer: 0 中枢 / 1 线段 / 2 笔
+    +kind: 趋势背驰 / 盘整背驰 / 类背驰
+    +state: 还没创新高 / 背驰段 / 不成立
+    +Leg b, c · Force fb, fc
+    +weaker, grade, before
+    +trend, third, zero_ok（第 0 层）
+  }
+  class DivergenceRecord {
+    +pivot（B）, direction, c
+    +last: Comparison, nested
+    +states_at, kinds, history
+    +outcome, depth, successor, final
+    +first_at, closed_at, outcome_at
+  }
+  class BSPoint {
+    +kind: B1 S1 B2 S2 B3 S3 · PB PS（盘整背驰点）
+    +pivot（对应的中枢）, point, price
+    +status: 候选 / 已成立 / 已确认 / 失效 / 撤销
+    +first_at, ended_at, confirmed_at, closed_at
+    +record · basis · third（依据）
+    +info（位置、序号、H1……）
+    +outcome, final, explain()
+  }
+  class MatrixChange {
+    <<value object>>
+    +at（最小周期K线）, level
+    +frm, to, passed: StrokeState
+    +bar, ref（这一笔起止在哪根最小周期K线）
+  }
+  class PairDiag {
+    <<value object>>
+    +higher, lower, h, l
+    +grade: L91 第16段的 1–4
+    +stage: 同向延伸 / 小警告 / 重要警告 / 欲病向已病发展 / …
+  }
+  class CrossNest {
+    <<value object>>
+    +nodes: NestNode（从大到小）
+    +inner: 最小周期的线段层、笔层
+    +depth, signature, text()
+  }
+  class NestNode {
+    <<value object>>
+    +level, record（该级的 DivergenceRecord）
+    +state, inside, span, price
+  }
+  class ChainNode {
+    <<value object>>
+    +level, point（BSPoint）
+    +extreme, ended, lag
+  }
+  RawBar "1..*" --o MergedBar : 合并
+  MergedBar "3" --o Fractal : 构成
+  Move <|.. Stroke
+  Move <|.. Segment
+  Move <|.. TrendType
+  Fractal "2" --o Stroke : 端点
+  Stroke "3..*" --o Segment : 奇数笔
+  Segment *-- SegmentEnd : 怎样结束的
+  SegmentEnd *-- FeatureElement : 分型的三个元素
+  Move "3..*" --o Pivot : 次级别走势
+  Pivot *-- ThirdPoint : 回试不回中枢
+  Pivot "1..*" --o TrendType : 本级别中枢
+  TrendType "1..*" --o PivotGroup : 盘整+盘整 = 扩张（L20、L38）
+  TrendType ..> Pivot : 递归：作为次级别走势（LevelMove）
+  Pivot "1" --o DivergenceRecord : B 的一次离开
+  DivergenceRecord *-- Comparison : 第 0 层 + 区间套
+  Comparison *-- Leg : b、c
+  Comparison *-- Force : 力度
+  TrendType ..> Comparison : 趋势背驰要以 B 结尾的趋势（L37）
+  DivergenceRecord --> BSPoint : 第一类（趋势背驰段）· 盘整背驰点 · 第二类的依据
+  ThirdPoint --> BSPoint : 第三类
+  BSPoint --> BSPoint : 第二类依据第一类（basis）
+  Stroke ..> MatrixChange : 每个周期的 L91 笔状态（Step 9）
+  MatrixChange ..> PairDiag : 相邻两级（L91 第12–16段）
+  CrossNest *-- NestNode : 每一级一层
+  NestNode --> DivergenceRecord : 同一个极值上的离开 c、c′、c″
+  ChainNode --> BSPoint : 事后：同一个极值上各级的背驰点

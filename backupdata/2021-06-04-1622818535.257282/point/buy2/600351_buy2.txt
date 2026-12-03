@@ -1,0 +1,9 @@
+ zd:5.51 zg:5.71 dd:5.12 gg:5.89 leave_d:-1 prev2_leave_force:5.740416423428682 leave_force:1.6129032258064502
+  start_time:1735  leave_start_time:1841  leave_end_time:1918  prev2_end_price:5.12  leave_end_price:5.51
+  size: 3 finished: 0 trend:0 level:1
+tails:[1841, 5.89, 1918, 5.51, -1]
+nowlow            5.51
+high           5.57
+od             0.00
+datetime    1918.00
+Name: 895, dtype: float64

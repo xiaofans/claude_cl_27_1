@@ -1,0 +1,9 @@
+ zd:2.12 zg:2.2 dd:1.74 gg:2.31 leave_d:1 prev2_leave_force:3.3359497645211906 leave_force:2.6348951769962214
+  start_time:441  leave_start_time:1640  leave_end_time:1911  prev2_end_price:2.3  leave_end_price:2.49
+  size: 7 finished: 0 trend:-2 level:1
+tails:[1640, 2.03, 1911, 2.49, 1]
+nowlow            2.46
+high           2.49
+od             0.00
+datetime    1918.00
+Name: 447, dtype: float64

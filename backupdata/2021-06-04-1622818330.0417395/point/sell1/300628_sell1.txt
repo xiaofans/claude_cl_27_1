@@ -1,0 +1,9 @@
+ zd:66.93 zg:69.75 dd:62.45 gg:69.75 leave_d:1 prev2_leave_force:4.174768386137482 leave_force:1.3899641869162256
+  start_time:1551  leave_start_time:1631  leave_end_time:1881  prev2_end_price:69.75  leave_end_price:82.28
+  size: 3 finished: 0 trend:-1 level:1
+tails:[1631, 66.93, 1881, 82.28, 1]
+nowlow           73.94
+high          74.99
+od             0.00
+datetime    1918.00
+Name: 1275, dtype: float64
